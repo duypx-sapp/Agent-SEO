@@ -2,10 +2,15 @@ import "./globals.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-export const metadata = { title: "SEO Operating System", description: "Đội SEO AI nhiều Agent" };
+export const metadata = {
+  title: "SEO Operating System",
+  description: "Đội SEO AI nhiều Agent",
+  icons: { icon: "data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%236366f1%27/><text x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27white%27>S</text></svg>" },
+};
 
 const nav = [
   ["/", "Dashboard"],
+  ["/office", "Văn phòng ảo"],
   ["/audit", "Audit"],
   ["/measurement", "Measurement"],
   ["/learning", "Learning Loop"],

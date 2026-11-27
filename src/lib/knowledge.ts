@@ -83,6 +83,23 @@ export const NEEDS: Record<string, string[]> = {
   seo_qa: ["tone", "compliance", "glossary", "messaging"],
 };
 
+/** Loại tài liệu cần đưa lên đầu theo ý định của từ khoá (vd "học phí" → pricing). */
+const INTENT_BOOST: [RegExp, string[]][] = [
+  [/học phí|giá|chi phí|bao nhiêu|lệ phí|ưu đãi|học bổng/i, ["pricing"]],
+  [/lộ trình|môn học|chương trình|syllabus|nội dung|thời gian học|bao lâu/i, ["curriculum", "career"]],
+  [/việc làm|lương|cơ hội|nghề nghiệp|thăng tiến|sau khi/i, ["outcomes", "career"]],
+  [/so sánh|khác nhau|hay|vs|nên chọn|có nên/i, ["differentiation"]],
+  [/giảng viên|mentor|thầy|cô/i, ["faculty"]],
+  [/là gì|có khó không|có đáng|câu hỏi|điều kiện/i, ["faq", "overview"]],
+];
+
+export function prioritize(agent: string, keyword: string): string[] {
+  const base = NEEDS[agent] ?? ["overview"];
+  if (agent === "seo_qa") return base; // QA ưu tiên tone/compliance, không theo ý định từ khoá
+  const boost = INTENT_BOOST.filter(([re]) => re.test(keyword)).flatMap(([, t]) => t);
+  return [...new Set([...boost, ...base])];
+}
+
 const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n) + "\n…(cắt bớt)" : s);
 
 /**
@@ -94,7 +111,7 @@ export async function knowledgeFor(agent: string, keyword: string, budget = 1400
   if (!product) return "";
   const docs: any[] = await KnowledgeDoc.find({ product }).select("docType title content").lean();
   if (!docs.length) return "";
-  const order = NEEDS[agent] ?? ["overview"];
+  const order = prioritize(agent, keyword);
   const picked: any[] = [];
   for (const t of order) picked.push(...docs.filter((d) => d.docType === t && !picked.includes(d)));
   let used = 0;
