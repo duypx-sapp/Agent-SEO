@@ -8,6 +8,7 @@
     "start": "next start",
     "worker": "tsx --env-file=.env src/worker/index.ts",
     "login": "tsx --env-file=.env src/worker/login.ts",
+    "knowledge": "tsx --env-file=.env src/lib/importKnowledge.ts",
     "test": "tsx --test src/lib/*.test.ts"
   },
   "dependencies": {

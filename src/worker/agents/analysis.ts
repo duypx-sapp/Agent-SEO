@@ -3,7 +3,7 @@ import { Claim, PageDoc } from "@/lib/models";
 import { askClaudeJson } from "../drivers/claudeWeb";
 import { readSerp } from "../drivers/serp";
 import { readPage } from "../drivers/pageReader";
-import { J, brandBlock, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
+import { J, brandFor, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
 
 // ───────────────────────── 1. RESEARCH ─────────────────────────
 const BriefSchema = z.object({
@@ -30,7 +30,7 @@ export async function research(ctx: Ctx) {
 
   const prompt = `Bạn là Research Agent của hệ thống SEO. KHÔNG viết bài. Nhiệm vụ: hiểu thị trường và tạo Research Brief có bằng chứng.
 Từ khoá: "${topic.keyword}"
-${brandBlock(project)}
+${await brandFor(ctx, "research")}
 
 DỮ LIỆU SERP THẬT (đọc từ Google):
 ${J(serp, 6000)}
@@ -112,7 +112,7 @@ Từ khoá: "${topic.keyword}"
 Research: ${J({ intent: brief.payload.searchIntent, questions: brief.payload.questions, entities: brief.payload.entities })}
 Competitor: ${J({ rankingLogic: comp.payload.rankingLogic, weaknesses: comp.payload.weaknesses, patterns: comp.payload.commonPatterns })}
 Website hiện có (url/title): ${J(own, 4000)}
-${brandBlock(project)}
+${await brandFor(ctx, "content_gap")}
 JSON: {"gaps":[{"question":"","whyUnsolved":"","evidence":"","priority":1-5,"businessAngle":""}],"angle":"góc tiếp cận khác biệt cho bài"}`;
   const out = await askClaudeJson(prompt, GapSchema, log);
   await saveArtifact(ctx, "content_gap", "content_gap", out);

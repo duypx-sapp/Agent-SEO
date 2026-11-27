@@ -2,7 +2,7 @@ import { z } from "zod";
 import { PageDoc, QAReview } from "@/lib/models";
 import { askClaudeJson } from "../drivers/claudeWeb";
 import { publishPost } from "../drivers/wordpress";
-import { J, brandBlock, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
+import { J, brandFor, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
 import { nextStep, type Stage } from "@/lib/pipeline";
 import { Measurement } from "@/lib/models";
 
@@ -38,7 +38,7 @@ Research Brief: ${J({ intent: brief.payload.searchIntent, type: brief.payload.in
 Competitor Intelligence: ${J({ rankingLogic: comp.payload.rankingLogic, weaknesses: comp.payload.weaknesses }, 2500)}
 Content Gap: ${J(gap.payload, 3500)}
 KNOWLEDGE PACKAGE (đã kiểm chứng): ${J(pkg.payload.verified, 7000)}
-${brandBlock(project)}${await lessonsFor("writer")}
+${await brandFor(ctx, "writer")}${await lessonsFor("writer")}
 ${prevReview ? `\nBÀI TRƯỚC BỊ SEO QA REJECT (vòng ${topic.qaRound}). Lý do:\n- ${(prevReview as any).issues.join("\n- ")}\nBản trước: ${J(prevDraft?.payload?.html ?? "", 6000)}\nHãy sửa đúng các lý do trên.\n` : ""}
 Trả về HTML sạch (h2/h3/p/ul/ol/table, không <html>/<body>).
 JSON: {"title":"","h1":"","metaDescription":"≤160 ký tự","html":"","usedClaims":["C1"],"schemaType":"Article|FAQPage|HowTo"}`;
@@ -107,6 +107,8 @@ Knowledge package (claim hợp lệ): ${J(pkg.payload.verified.map((c: any) => (
 URL của website đang có thể cạnh tranh cùng intent: ${J(cannibal)}
 Các bài của website (để gợi ý internal link): ${J(own.slice(0, 40).map((p: any) => ({ url: p.url, title: p.title })), 3000)}
 Kiểm tra: (1) search intent có thực sự được giải quyết? (2) entity quan trọng thiếu? (3) đoạn nào viết chỉ để nhồi keyword? (4) claim nào không có evidence trong package? (5) URL nào đang cạnh tranh cùng intent? (6) internal link nên đi đâu? (7) title/H1/schema/meta phù hợp chưa?
+${await brandFor(ctx, "seo_qa")}
+Kiểm tra thêm: bài có đúng tone of voice, thuật ngữ và quy định tuân thủ trong tài liệu nội bộ ở trên không? Vi phạm → reject và nêu rõ.
 Lỗi do hệ thống đã phát hiện: ${J(codeIssues)}
 JSON: {"verdict":"approve|reject","intentSolved":true,"missingEntities":[],"keywordStuffing":[],"unsupportedClaims":[],"cannibalization":[],"internalLinkSuggestions":[{"targetUrl":"","anchor":""}],"titleH1MetaSchemaIssues":[],"issues":["mỗi lý do reject, cụ thể và có thể sửa"]}`;
   const r = await askClaudeJson(prompt, QASchema, log);

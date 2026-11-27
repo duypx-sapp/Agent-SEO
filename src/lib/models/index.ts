@@ -194,3 +194,18 @@ export const Job = def<any>(
     opts
   )
 );
+
+export const KnowledgeDoc = def(
+  "KnowledgeDoc",
+  new Schema(
+    {
+      product: { type: String, index: true }, // acca | cfa | cgma | cma | ifrs | shortcourse
+      file: String,
+      docType: String,
+      title: String,
+      content: String,
+      hash: String,
+    },
+    opts
+  )
+);

@@ -174,3 +174,25 @@ const COLORS: Record<string, string> = {
 export function Badge({ s }: { s: string }) {
   return <span className={`rounded px-2 py-0.5 text-xs font-medium ${COLORS[s] || "bg-slate-100"}`}>{s}</span>;
 }
+
+export function KnowledgeImport() {
+  const r = useRouter();
+  const [msg, setMsg] = useState("");
+  return (
+    <div className="flex items-center gap-3">
+      <button
+        className="rounded bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white"
+        onClick={async () => {
+          setMsg("Đang nạp…");
+          const res = await fetch("/api/knowledge", { method: "POST" });
+          const j = await res.json();
+          setMsg(res.ok ? `+${j.added} mới, ${j.updated} cập nhật, ${j.unchanged} không đổi, ${j.removed} xoá` : j.error);
+          r.refresh();
+        }}
+      >
+        Nạp lại từ thư mục knowledge/
+      </button>
+      {msg && <span className="text-xs text-slate-600">{msg}</span>}
+    </div>
+  );
+}

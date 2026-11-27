@@ -2,6 +2,7 @@ import { z } from "zod";
 import { connectDB } from "@/lib/db";
 import { Artifact, Job, Lesson, Project, Topic } from "@/lib/models";
 import type { AgentName } from "@/lib/pipeline";
+import { knowledgeFor } from "@/lib/knowledge";
 
 export type Ctx = {
   job: any;
@@ -45,6 +46,11 @@ export function brandBlock(project: any) {
   ]
     .filter(Boolean)
     .join("\n\n");
+}
+
+/** Brand Knowledge chung + tài liệu nội bộ của đúng khoá học (theo từ khoá) cho một Agent. */
+export async function brandFor(ctx: Ctx, agent: AgentName): Promise<string> {
+  return brandBlock(ctx.project) + (ctx.topic ? await knowledgeFor(agent, ctx.topic.keyword) : "");
 }
 
 export async function enqueue(agent: AgentName, topic: any, input: any = {}) {
