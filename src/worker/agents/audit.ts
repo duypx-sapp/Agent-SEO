@@ -1,0 +1,107 @@
+import { z } from "zod";
+import { ChangeLog, LinkProposal, PageDoc } from "@/lib/models";
+import { insertLink, pageKey, validateProposals, MAX_LINKS_PER_PAGE, MIN_POS, MAX_POS, type SourcePage } from "@/lib/linkRules";
+import { askClaudeJson } from "../drivers/claudeWeb";
+import { readPage } from "../drivers/pageReader";
+import { setContent } from "../drivers/wordpress";
+import { findTargets } from "@/lib/auditTargets";
+import { J, str, type Ctx } from "./common";
+
+const MAX_SOURCES_PER_RUN = 12;
+
+const ProposalSchema = z.object({
+  links: z
+    .array(z.object({ targetUrl: str, anchor: str, keyword: str, context: str }))
+    .default([]),
+});
+
+/** 2.3 — Phân tích, đề xuất (KHÔNG sửa gì), chờ phê duyệt. */
+export async function auditPropose(ctx: Ctx) {
+  const { project, log } = ctx;
+  const targets = await findTargets(project._id);
+  if (!targets.length) throw new Error("Chưa có URL Top 4–15 — hãy nhập CSV Google Search Console ở trang Audit.");
+  log(`${targets.length} URL đích tiềm năng (Top ${MIN_POS}–${MAX_POS})`);
+
+  const pages = (await PageDoc.find({ projectId: project._id }).lean()) as any[];
+  // ưu tiên đọc các bài chưa link tới nhiều đích
+  const sources = pages.slice(0, MAX_SOURCES_PER_RUN);
+  const loaded = new Map<string, SourcePage>();
+  const batch = new Date().toISOString();
+  const all: any[] = [];
+
+  for (const s of sources) {
+    log(`Đọc bài nguồn: ${s.url}`);
+    const info = await readPage(s.url);
+    if (info.error || !info.paragraphs.length) { log(`  bỏ qua (${info.error || "không có nội dung"})`); continue; }
+    const sp: SourcePage = { url: s.url, title: info.title, paragraphs: info.paragraphs, existingLinks: info.links };
+    loaded.set(pageKey(s.url), sp);
+
+    const cand = targets.filter((t) => pageKey(t.url) !== pageKey(s.url) && !info.links.some((l) => pageKey(l.href) === pageKey(t.url)));
+    if (!cand.length) continue;
+    const prompt = `Bạn là Audit Agent. Tìm đoạn nội dung CÓ NGỮ CẢNH PHÙ HỢP trong bài nguồn để đặt internal link tới các URL đích.
+Yêu cầu: tối đa ${MAX_LINKS_PER_PAGE} link; anchor tự nhiên, đúng ngữ cảnh, không nhồi từ khoá; anchor phải là cụm từ CÓ SẴN NGUYÊN VĂN trong đoạn (KHÔNG sửa nội dung để ép chèn); không dùng đoạn mở đầu (đoạn số 0); không đè lên link hiện có; mỗi URL đích tối đa 1 lần; không link tới chính bài.
+BÀI NGUỒN: ${s.url}
+Các đoạn (đánh số): ${J(info.paragraphs.slice(0, 40).map((t, i) => `${i}: ${t}`), 9000)}
+Link hiện có (không đè): ${J(info.links.slice(0, 40))}
+URL đích (từ khoá đang đứng Top ${MIN_POS}–${MAX_POS}): ${J(cand)}
+Nếu không có chỗ phù hợp, trả links rỗng.
+JSON: {"links":[{"targetUrl":"","anchor":"cụm nguyên văn","keyword":"từ khoá của URL đích","context":"nguyên văn đoạn chứa anchor"}]}`;
+    const out = await askClaudeJson(prompt, ProposalSchema, log);
+    for (const l of out.links) {
+      const t = cand.find((c) => pageKey(c.url) === pageKey(l.targetUrl));
+      all.push({ sourceUrl: s.url, targetUrl: l.targetUrl, anchor: l.anchor, keyword: l.keyword || t?.keyword || "", position: t?.position ?? 0, context: l.context });
+    }
+  }
+
+  const { accepted, rejected } = validateProposals(all, loaded);
+  rejected.forEach((r) => log(`✗ loại: ${r.proposal.anchor} → ${r.proposal.targetUrl} (${r.reason})`));
+  if (accepted.length) await LinkProposal.insertMany(accepted.map((a) => ({ ...a, projectId: project._id, batch })));
+  log(`Đề xuất ${accepted.length} link (loại ${rejected.length}). Chờ phê duyệt ở trang Audit.`);
+}
+
+/** Thực hiện các đề xuất đã duyệt, ghi ChangeLog (before/after) để khôi phục. */
+export async function auditApply(ctx: Ctx) {
+  const { project, log } = ctx;
+  const approved = (await LinkProposal.find({ projectId: project._id, status: "approved" }).lean()) as any[];
+  const bySource = new Map<string, any[]>();
+  approved.forEach((p) => bySource.set(p.sourceUrl, [...(bySource.get(p.sourceUrl) || []), p]));
+
+  for (const [url, props] of bySource) {
+    log(`Sửa ${url} (${props.length} link)`);
+    const applied: any[] = [];
+    try {
+      const r = await setContent(
+        url,
+        (before) => {
+          let html = before;
+          for (const p of props) {
+            const next = insertLink(html, p.anchor, p.targetUrl);
+            if (next) { html = next; applied.push(p); }
+          }
+          return applied.length ? html : null;
+        },
+        log
+      );
+      if (r.after) {
+        await ChangeLog.create({ pageUrl: url, proposalId: applied[0]._id, before: r.before, after: r.after });
+        await LinkProposal.updateMany({ _id: { $in: applied.map((a) => a._id) } }, { status: "applied" });
+      }
+      const skipped = props.filter((p) => !applied.includes(p));
+      if (skipped.length) await LinkProposal.updateMany({ _id: { $in: skipped.map((a) => a._id) } }, { status: "failed" });
+    } catch (e: any) {
+      log(`✗ lỗi khi sửa ${url}: ${e.message}`);
+      await LinkProposal.updateMany({ _id: { $in: props.map((a) => a._id) } }, { status: "failed" });
+    }
+  }
+}
+
+export async function auditRollback(ctx: Ctx) {
+  const { job, log } = ctx;
+  const change: any = await ChangeLog.findById(job.input?.changeLogId);
+  if (!change || change.rolledBack) throw new Error("ChangeLog không tồn tại hoặc đã rollback");
+  await setContent(change.pageUrl, () => change.before, log);
+  change.rolledBack = true;
+  await change.save();
+  await LinkProposal.updateMany({ sourceUrl: change.pageUrl, status: "applied" }, { status: "rolled_back" });
+  log(`Đã khôi phục ${change.pageUrl}`);
+}
