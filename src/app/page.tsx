@@ -54,7 +54,7 @@ export default async function Dashboard() {
       </section>
 
       <section>
-        <h2 className="mb-2 font-semibold">8 Agent</h2>
+        <h2 className="mb-2 font-semibold">{AGENTS.length} Agent</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {AGENTS.map((a) => {
             const j = lastByAgent[a];

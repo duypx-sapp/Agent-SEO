@@ -1,4 +1,6 @@
 import { withPage, jitter } from "../browser";
+import { isBridge, bridgeCall, PageInfoSchema } from "@/lib/bridge";
+import { NeedsHuman } from "@/lib/errors";
 
 export type PageInfo = {
   url: string;
@@ -14,7 +16,19 @@ export type PageInfo = {
 };
 
 /** Mở một URL (đối thủ hoặc bài của mình) và trích cấu trúc. */
-export async function readPage(url: string): Promise<PageInfo> {
+export async function readPage(
+  url: string,
+  opts: { light?: boolean; log?: (m: string) => void } = {}
+): Promise<PageInfo> {
+  if (isBridge()) {
+    try {
+      const r = await bridgeCall("page", { url, light: !!opts.light }, PageInfoSchema, opts.log ?? (() => {}));
+      return { ...r, url: r.url || url };
+    } catch (e: any) {
+      if (e instanceof NeedsHuman) throw e;
+      return { url, title: "", h1: "", headings: [], wordCount: 0, paragraphs: [], links: [], schemaTypes: [], error: String(e.message).slice(0, 200) };
+    }
+  }
   return withPage(async (page) => {
     try {
       await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30_000 });

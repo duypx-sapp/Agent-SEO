@@ -3,6 +3,8 @@ import { Claim, PageDoc } from "@/lib/models";
 import { askClaudeJson } from "../drivers/claudeWeb";
 import { readSerp } from "../drivers/serp";
 import { readPage } from "../drivers/pageReader";
+import { skillName, SEMANTIC_RESEARCH } from "@/lib/semanticSeo";
+import { categoryOf } from "@/lib/categories";
 import { J, brandFor, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
 
 // ───────────────────────── 1. RESEARCH ─────────────────────────
@@ -16,10 +18,26 @@ const BriefSchema = z.object({
   trends: str,
   internalFindings: str,
   summary: str,
+  // Bước 1–2 của skill content-seo-semantic (title + outline) — Writer bám theo
+  semantic: z
+    .object({
+      centralIntent: z.string().default(""),
+      intentKind: z.string().default(""),
+      secondaryIntents: strs,
+      titleOptions: z.array(z.object({ title: str, analysis: z.string().default("") })).default([]),
+      recommendedTitle: z.string().default(""),
+      rootAttributes: strs,
+      uniqueAttributes: strs,
+      rareAttributes: strs,
+      intents: z.array(z.object({ intent: str, type: str, priority: z.coerce.number().default(3) })).default([]), // bản đồ intent đầy đủ
+      outline: z.string().default(""),
+    })
+    .optional(),
 });
 
 export async function research(ctx: Ctx) {
   const { topic, project, log } = ctx;
+  if (!categoryOf(topic.category)) throw new Error("Chủ đề chưa có danh mục blog (CMA/CFA/ACCA/IFRS/CGMA/Tài chính cho Lãnh đạo): chọn danh mục rồi chạy lại Research");
   log(`Mở Google đọc SERP cho "${topic.keyword}"`);
   const serp = await readSerp(topic.keyword, log);
   const own = await PageDoc.find({ projectId: project._id }).limit(200).lean();
@@ -29,7 +47,7 @@ export async function research(ctx: Ctx) {
     .map((p: any) => ({ url: p.url, title: p.title, queries: (p.queries || []).slice(0, 5) }));
 
   const prompt = `Bạn là Research Agent của hệ thống SEO. KHÔNG viết bài. Nhiệm vụ: hiểu thị trường và tạo Research Brief có bằng chứng.
-Từ khoá: "${topic.keyword}"
+Từ khoá: "${topic.keyword}" | Danh mục blog: ${categoryOf(topic.category)!.label}
 ${await brandFor(ctx, "research")}
 
 DỮ LIỆU SERP THẬT (đọc từ Google):
@@ -40,8 +58,9 @@ ${J(ownRelated, 3000)}${await lessonsFor("research")}
 
 Hãy phân tích: search intent → query liên quan → entity quan trọng → câu hỏi người dùng (từ PAA/related) → nguồn đáng tin → xu hướng → phát hiện từ dữ liệu nội bộ.
 Chỉ dựa vào dữ liệu trên và kiến thức chắc chắn; nếu không chắc, nói rõ. JSON dạng:
-{"searchIntent":"","intentType":"informational|commercial|transactional|navigational","queries":[],"entities":[{"name":"","why":""}],"questions":[],"sources":[{"url":"","note":""}],"trends":"","internalFindings":"","summary":""}`;
-  const brief = await askClaudeJson(prompt, BriefSchema, log);
+{"searchIntent":"","intentType":"informational|commercial|transactional|navigational","queries":[],"entities":[{"name":"","why":""}],"questions":[],"sources":[{"url":"","note":""}],"trends":"","internalFindings":"","summary":"","semantic":{"centralIntent":"","intentKind":"Boolean|Definition|Grouping|Comparison|How-to","secondaryIntents":[],"titleOptions":[{"title":"","analysis":""}],"recommendedTitle":"","rootAttributes":[],"uniqueAttributes":[],"rareAttributes":[],"intents":[{"intent":"điều người dùng muốn biết","type":"Boolean|Definition|Grouping|Comparison|How-to","priority":1}],"outline":"văn bản outline: MAIN CONTENT (H2/H3 dạng câu hỏi, ghi loại câu hỏi) rồi SUPPLEMENTARY CONTENT (1 H2 + tối đa 4 H3)"}}`;
+  const skill = skillName();
+  const brief = await askClaudeJson(prompt + (skill ? SEMANTIC_RESEARCH : ""), BriefSchema, log, { skill });
   await saveArtifact(ctx, "research", "research_brief", { ...brief, serp, ownRelated });
 }
 
@@ -77,7 +96,7 @@ export async function competitor(ctx: Ctx) {
   const pages = [];
   for (const o of top) {
     log(`Mở đối thủ #${o.position}: ${o.url}`);
-    const p = await readPage(o.url);
+    const p = await readPage(o.url, { light: true, log });
     pages.push({ position: o.position, ...p, paragraphs: undefined, linkCount: p.links.length, sampleLinks: p.links.slice(0, 15) });
   }
   const prompt = `Bạn là Competitor Agent. Hỏi: "Tại sao những website này đang thắng?" Mục tiêu KHÔNG phải "đối thủ 3.000 chữ thì mình 4.000 chữ" mà là tìm LOGIC phía sau thứ hạng.
@@ -144,7 +163,7 @@ JSON: {"claims":[{"claim":"","source":"","date":"","evidence":"","confidence":0.
   const verified = new Map<string, Set<string>>();
   for (const url of [...new Set(out.claims.map((c) => c.source).filter((s) => /^https?:\/\//.test(s)))].slice(0, 8)) {
     log(`Mở nguồn để đối chiếu: ${url}`);
-    const p = await readPage(url);
+    const p = await readPage(url, { log });
     verified.set(url, words([p.title, p.h1, ...p.paragraphs].join(" ")));
   }
   const groups = new Map<string, number>();

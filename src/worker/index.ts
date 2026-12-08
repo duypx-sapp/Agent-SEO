@@ -1,4 +1,5 @@
 import { connectDB } from "@/lib/db";
+import { cancelStaleRequests, isBridge } from "@/lib/bridge";
 import { Job, Measurement, Topic } from "@/lib/models";
 import { nextStep, type Stage } from "@/lib/pipeline";
 import { closeContext, NeedsHuman, sleep } from "./browser";
@@ -7,10 +8,16 @@ import { research, competitor, contentGap, factCheck } from "./agents/analysis";
 import { writer, seoQa, publish } from "./agents/content";
 import { auditPropose, auditApply, auditRollback } from "./agents/audit";
 import { measure } from "./agents/measurement";
+import { postAudit, postAuditApply } from "./agents/postAudit";
+import { enrichDraft } from "./agents/enrich";
+import { syncSearchData } from "./agents/searchSync";
 
 const handlers: Record<string, (c: Ctx) => Promise<void>> = {
   research, competitor, content_gap: contentGap, fact_check: factCheck, writer, seo_qa: seoQa,
   publish, audit: auditPropose, audit_apply: auditApply, audit_rollback: auditRollback, measurement: measure,
+  // post_audit có chủ đề = làm giàu bài vừa qua QA; không có chủ đề = audit bài đã đăng theo URL/GSC
+  gsc_sync: syncSearchData,
+  post_audit: (c) => (c.topic ? enrichDraft(c) : postAudit(c)), post_audit_apply: postAuditApply,
 };
 
 async function runJob(job: any) {
@@ -32,7 +39,8 @@ async function runJob(job: any) {
       const qa = await latestArtifact(t._id, "qa_report");
       verdict = qa?.payload?.verdict;
     }
-    const step = nextStep(t.stage as Stage, t.qaRound, verdict);
+    const enrichOn = (process.env.ENRICH || "on").toLowerCase() !== "off";
+    const step = nextStep(t.stage as Stage, t.qaRound, verdict, { enrich: enrichOn && !t.enriched, enriched: !!t.enriched });
     t.stage = step.stage;
     t.qaRound = step.qaRound;
     t.status = step.status === "needs_human" ? "needs_human" : step.stage === "ready_to_publish" ? "idle" : "idle";
@@ -58,7 +66,9 @@ async function sweepMeasurements() {
 }
 
 async function main() {
+  if (process.argv.includes("--chrome")) process.env.AGENT_MODE = "chrome";
   await connectDB();
+  if (isBridge()) { await cancelStaleRequests(); console.log("Chế độ CHROME: việc trình duyệt/AI giao cho phiên Claude Code (/seo-worker)."); }
   // job treo từ lần chạy trước → đưa về hàng đợi
   await Job.updateMany({ status: "running" }, { status: "queued" });
   console.log("Worker sẵn sàng. Đang chờ job…");

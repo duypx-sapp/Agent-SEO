@@ -1,12 +1,12 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { AGENT_DESC, AGENT_LABEL } from "@/lib/pipeline";
 import type { AgentState, OfficeState, Status } from "@/lib/office";
 import { AGENT_META, type AgentMeta } from "@/lib/officeMeta";
 
 const META = AGENT_META;
-const BOSS = { x: 820, y: 385 };
+const BOSS = { x: 820, y: 240 };
 
 const STATUS: Record<Status, { label: string; color: string; bubble: string }> = {
   working: { label: "Đang làm", color: "#22c55e", bubble: "#dcfce7" },
@@ -47,72 +47,192 @@ const CSS = `
 @keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
 @keyframes scr{0%{opacity:.35}100%{opacity:1}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.px text{font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;shape-rendering:geometricPrecision}
 @media (prefers-reduced-motion:reduce){.hl,.hr,.blink,.zz,.pulse,.scr,.bob,.bobfast{animation:none}}
 `;
+
+// ───────────── Pixel-art 2D, phong cách tàu Axiom (WALL-E) ─────────────
+// Mỗi ký tự = 1 ô pixel. K viền, B thân (màu của agent), H highlight, E mắt (theo trạng thái),
+// T xích/bánh, W trắng, G lửa đẩy, Y vàng, S da, U đồng phục.
+type Kind = "wall" | "eve" | "mo" | "dome" | "tall";
+
+const SPRITES: Record<Kind, string[]> = {
+  wall: [
+    "..KKK..KKK..",
+    ".KEEEKKEEEK.",
+    ".KEEEKKEEEK.",
+    "..KKK..KKK..",
+    "....K..K....",
+    ".KKKKKKKKKK.",
+    ".KBBBBBBBBK.",
+    ".KBHHBBBBBK.",
+    ".KBBBBBBBBK.",
+    ".KKKKKKKKKK.",
+    "KKTTK..KTTKK",
+    "KTTTTKKTTTTK",
+    ".KKKK..KKKK.",
+  ],
+  eve: [
+    "...KKKKKK...",
+    "..KWWWWWWK..",
+    ".KWWWWWWWWK.",
+    "KWWKKKKKKWWK",
+    "KWKEEKKEEKWK",
+    "KWWKKKKKKWWK",
+    ".KWWWWWWWWK.",
+    ".KWWWBBWWWK.",
+    "..KWWWWWWK..",
+    "...KKKKKK...",
+    "....K..K....",
+    ".....GG.....",
+  ],
+  mo: [
+    "....KKKK....",
+    "...KBBBBK...",
+    "..KBBBBBBK..",
+    ".KBKKKKKKBK.",
+    ".KBKWEEWKBK.",
+    ".KBKKKKKKBK.",
+    ".KBBBBBBBBK.",
+    "KKBBBHHBBBKK",
+    "KYYKBBBBKYYK",
+    ".KKKKKKKKKK.",
+    "..KTTKKTTK..",
+    "..KKKKKKKK..",
+  ],
+  dome: [
+    ".....KK.....",
+    ".....EE.....",
+    "..KKKKKKKK..",
+    ".KBBBBBBBBK.",
+    ".KBKKKKKKBK.",
+    ".KBKEEEEKBK.",
+    ".KBKKKKKKBK.",
+    ".KBBBBBBBBK.",
+    ".KBBHHBBBBK.",
+    "..KKKKKKKK..",
+    "..KTK..KTK..",
+    ".KTTK..KTTK.",
+    "..KK....KK..",
+  ],
+  tall: [
+    "..KKKKKKKK..",
+    ".KBBBBBBBBK.",
+    ".KBKEEEEKBK.",
+    ".KBBBBBBBBK.",
+    "..KKKKKKKK..",
+    "....KBBK....",
+    "...KKKKKK...",
+    ".KKBBBBBBKK.",
+    "KBBBBHBBBBBK",
+    "KBBBBBBBBBBK",
+    ".KKKKKKKKKK.",
+    "KKTTK..KTTKK",
+    ".KKKK..KKKK.",
+  ],
+};
+
+// Sếp (người duy nhất): thuyền trưởng McCrea
+const CAPTAIN: string[] = [
+  "....KKKK....",
+  "...KHHHHK...",
+  "..KHHYYHHK..",
+  "..KHHHHHHK..",
+  ".KKKKKKKKKK.",
+  "..KSSSSSSK..",
+  "..KSKSSKSK..",
+  "..KSSSSSSK..",
+  "...KSKKSK...",
+  "..KUUUUUUK..",
+  ".KUUUYUUUUK.",
+  ".KUUUUUUUUK.",
+  ".KUUUUUUUUK.",
+  "..KKUUUUKK..",
+  "..KKK..KKK..",
+];
+
+const KIND: Record<string, Kind> = {
+  research: "wall", competitor: "eve", content_gap: "mo",
+  fact_check: "dome", writer: "tall", seo_qa: "eve",
+  audit: "mo", post_audit: "dome", measurement: "wall",
+};
+
+const ROOM_ACCENT: Record<AgentMeta["room"], string> = {
+  research: "#22d3ee", content: "#f472b6", growth: "#a3e635", audit: "#fbbf24",
+};
+
+function Sprite({ rows, pal, p = 4, base = 26 }: { rows: string[]; pal: Record<string, string>; p?: number; base?: number }) {
+  const w = rows[0].length;
+  const x0 = -(w * p) / 2;
+  const y0 = base - rows.length * p;
+  const out: ReactNode[] = [];
+  rows.forEach((row, y) => {
+    let x = 0;
+    while (x < row.length) {
+      const ch = row[x];
+      let n = 1;
+      while (x + n < row.length && row[x + n] === ch) n++;
+      const fill = pal[ch];
+      if (ch !== "." && fill) out.push(<rect key={`${y}-${x}`} x={x0 + x * p} y={y0 + y * p} width={n * p} height={p} fill={fill} />);
+      x += n;
+    }
+  });
+  return <g>{out}</g>;
+}
 
 function Screen({ status }: { status: Status }) {
   const c = STATUS[status].color;
   return (
     <g transform="translate(24,-10)">
-      <rect x="0" y="0" width="46" height="30" rx="4" fill={status === "stuck" ? "#7f1d1d" : status === "help" ? "#7c2d12" : "#0f172a"} stroke="#475569" />
+      <rect x="0" y="0" width="46" height="30" fill={status === "stuck" ? "#7f1d1d" : status === "help" ? "#7c2d12" : "#06101f"} stroke="#67e8f9" strokeWidth="2" />
       {status === "working" && [0, 1, 2, 3].map((i) => (
-        <rect key={i} className="scr" style={{ animationDelay: `${i * 0.22}s` }} x="5" y={5 + i * 6} width={14 + ((i * 11) % 22)} height="2.5" rx="1" fill={c} />
+        <rect key={i} className="scr" style={{ animationDelay: `${i * 0.22}s` }} x="5" y={5 + i * 6} width={14 + ((i * 11) % 22)} height="3" fill={c} />
       ))}
       {status === "waiting" && [0, 1, 2].map((i) => (
-        <circle key={i} className="pulse" style={{ animationDelay: `${i * 0.25}s` }} cx={15 + i * 8} cy="15" r="2.5" fill={c} />
+        <rect key={i} className="pulse" style={{ animationDelay: `${i * 0.25}s` }} x={11 + i * 9} y="12" width="5" height="5" fill={c} />
       ))}
-      {status === "help" && <text x="23" y="22" textAnchor="middle" fontSize="18" fontWeight="700" fill={c}>!</text>}
-      {status === "stuck" && <text x="23" y="22" textAnchor="middle" fontSize="18" fontWeight="700" fill="#fca5a5">×</text>}
-      {status === "idle" && <rect x="16" y="14" width="14" height="2" rx="1" fill="#334155" />}
+      {status === "help" && <text x="23" y="23" textAnchor="middle" fontSize="18" fontWeight="700" fill={c}>!</text>}
+      {status === "stuck" && <text x="23" y="23" textAnchor="middle" fontSize="18" fontWeight="700" fill="#fca5a5">×</text>}
+      {status === "idle" && <rect x="16" y="14" width="14" height="3" fill="#334155" />}
       <rect x="19" y="30" width="8" height="5" fill="#64748b" />
-      <rect x="12" y="35" width="22" height="3" rx="1.5" fill="#64748b" />
+      <rect x="12" y="35" width="22" height="3" fill="#64748b" />
     </g>
   );
 }
 
-function Person({ m, status, boss }: { m: { skin: string; hair: string; shirt: string }; status: Status; boss?: boolean }) {
-  const awake = status !== "idle";
+function Robot({ kind, color, status }: { kind: Kind; color: string; status: Status }) {
   const working = status === "working";
+  const eye = status === "idle" ? "#475569" : STATUS[status].color;
+  const pal = { K: "#0f172a", B: color, H: "rgba(255,255,255,.45)", E: eye, T: "#64748b", W: "#f8fafc", G: "#7dd3fc", Y: "#facc15" };
   return (
     <g>
-      <ellipse cx="0" cy="14" rx="28" ry="10" fill="#475569" opacity=".35" />
+      <rect x="-20" y="26" width="40" height="4" fill="#000" opacity=".35" />
       <g className={working ? "bob" : undefined}>
-        <rect x="-17" y="-8" width="34" height="36" rx="12" fill={m.shirt} />
-        {boss && <path d="M0,-6 L-4,6 L0,22 L4,6 Z" fill="#dc2626" />}
-        <circle cy="-22" r="15" fill={m.skin} />
-        <path d="M-15,-23 A15,15 0 0 1 15,-23 Q8,-31 0,-29 Q-8,-31 -15,-23Z" fill={m.hair} />
-        {awake ? (
-          <g className="blink">
-            <circle cx="-6" cy="-21" r="2" fill="#1e293b" />
-            <circle cx="6" cy="-21" r="2" fill="#1e293b" />
-          </g>
-        ) : (
-          <path d="M-9,-21 q3,3 6,0 M3,-21 q3,3 6,0" stroke="#1e293b" strokeWidth="1.6" fill="none" strokeLinecap="round" />
-        )}
-        {boss && <g fill="none" stroke="#1e293b" strokeWidth="1.2"><circle cx="-6" cy="-21" r="4.5" /><circle cx="6" cy="-21" r="4.5" /><path d="M-1.5,-21 h3" /></g>}
-        {status === "stuck" ? (
-          <path d="M-4,-11 q4,-4 8,0" stroke="#1e293b" strokeWidth="1.5" fill="none" strokeLinecap="round" />
-        ) : working ? (
-          <path d="M-4,-14 q4,4 8,0" stroke="#1e293b" strokeWidth="1.5" fill="none" strokeLinecap="round" />
-        ) : (
-          <path d="M-3,-13 h6" stroke="#1e293b" strokeWidth="1.5" strokeLinecap="round" />
-        )}
-        {status === "stuck" && <path d="M18,-30 q3,5 0,8 q-3,-3 0,-8Z" fill="#60a5fa" />}
-        {status === "help" && (
-          <g className="bobfast">
-            <rect x="19" y="-30" width="6" height="26" rx="3" fill={m.shirt} />
-            <circle cx="22" cy="-33" r="4.5" fill={m.skin} />
-          </g>
-        )}
+        <Sprite rows={SPRITES[kind]} pal={pal} base={10} />
       </g>
-      {!boss && (
-        <>
-          <rect x="-20" y="4" width="7" height="20" rx="3" fill={m.shirt} />
-          <rect x="1" y="4" width="7" height="20" rx="3" fill={m.shirt} />
-          <circle className={working ? "hl" : undefined} cx="-16" cy="27" r="4.5" fill={m.skin} />
-          <circle className={working ? "hr" : undefined} cx="5" cy="27" r="4.5" fill={m.skin} />
-        </>
+      {status === "help" && (
+        <g className="bobfast" fill="#fb923c">
+          <rect x="28" y="-36" width="5" height="9" /><rect x="28" y="-24" width="5" height="5" />
+        </g>
       )}
+      {status === "stuck" && (
+        <g fill="#94a3b8">
+          <rect className="zz" x="-8" y="-40" width="6" height="6" />
+          <rect className="zz" style={{ animationDelay: "1s" }} x="4" y="-42" width="5" height="5" />
+        </g>
+      )}
+    </g>
+  );
+}
+
+function Captain({ status }: { status: Status }) {
+  const pal = { K: "#0f172a", S: "#e8bb94", H: "#1e3a8a", Y: "#facc15", U: "#1d4ed8" };
+  return (
+    <g>
+      <rect x="-20" y="26" width="40" height="4" fill="#000" opacity=".35" />
+      <g className={status === "working" ? "bob" : undefined}>
+        <Sprite rows={CAPTAIN} pal={pal} base={14} />
+      </g>
     </g>
   );
 }
@@ -123,10 +243,10 @@ function Pile({ n, names }: { n: number; names: string }) {
     <g transform="translate(-66,16)">
       <title>{`Đang chờ trên bàn: ${names}`}</title>
       {[0, 1, 2].slice(0, Math.min(3, n)).map((i) => (
-        <rect key={i} x={i * 1.5} y={-i * 3} width="26" height="18" rx="2" fill="#fff" stroke="#cbd5e1" transform={`rotate(${i * 3 - 3} 13 9)`} />
+        <rect key={i} x={i * 2} y={-i * 4} width="26" height="18" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="2" />
       ))}
-      <circle cx="26" cy="-4" r="8" fill="#6366f1" />
-      <text x="26" y="-1" textAnchor="middle" fontSize="9" fontWeight="700" fill="#fff">{n}</text>
+      <rect x="20" y="-14" width="16" height="14" fill="#6366f1" stroke="#0f172a" strokeWidth="2" />
+      <text x="28" y="-4" textAnchor="middle" fontSize="10" fontWeight="700" fill="#fff">{n}</text>
     </g>
   );
 }
@@ -136,12 +256,13 @@ function Bubble({ text, status }: { text: string; status: Status }) {
   const h = 14 + lines.length * 15;
   const s = STATUS[status];
   return (
-    <g transform={`translate(0,${-48 - h})`}>
-      <rect x="-100" y="0" width="200" height={h} rx="9" fill={s.bubble} stroke={s.color} />
-      <path d={`M-6,${h} L0,${h + 7} L6,${h}Z`} fill={s.bubble} stroke={s.color} />
-      <path d={`M-5,${h - 0.5} L5,${h - 0.5}`} stroke={s.bubble} strokeWidth="2" />
+    <g transform={`translate(0,${-52 - h})`}>
+      <rect x="-100" y="0" width="200" height={h} fill={s.bubble} stroke="#0f172a" strokeWidth="3" />
+      <rect x="-97" y="3" width="6" height={h - 6} fill={s.color} />
+      <rect x="-6" y={h - 1} width="12" height="6" fill="#0f172a" />
+      <rect x="-3" y={h - 1} width="6" height="3" fill={s.bubble} />
       {lines.map((l, i) => (
-        <text key={i} x="0" y={15 + i * 15} textAnchor="middle" fontSize="12" fill="#1e293b" fontStyle={status === "idle" ? "italic" : "normal"}>{l}</text>
+        <text key={i} x="3" y={15 + i * 15} textAnchor="middle" fontSize="12" fill="#0f172a" fontStyle={status === "idle" ? "italic" : "normal"}>{l}</text>
       ))}
     </g>
   );
@@ -149,6 +270,7 @@ function Bubble({ text, status }: { text: string; status: Status }) {
 
 function Desk({ m, a, selected, onSelect }: { m: AgentMeta; a: AgentState; selected: boolean; onSelect: () => void }) {
   const s = STATUS[a.status];
+  const accent = ROOM_ACCENT[m.room];
   return (
     <g
       transform={`translate(${m.x} ${m.y})`}
@@ -159,40 +281,56 @@ function Desk({ m, a, selected, onSelect }: { m: AgentMeta; a: AgentState; selec
       onClick={onSelect}
       onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect())}
     >
-      {selected && <rect x="-104" y="-112" width="208" height="222" rx="14" fill="none" stroke="#6366f1" strokeWidth="2" strokeDasharray="6 4" />}
-      <rect x="-104" y="-112" width="208" height="222" rx="14" fill="transparent" />
+      {selected && <rect x="-104" y="-112" width="208" height="222" fill="none" stroke="#22d3ee" strokeWidth="3" strokeDasharray="8 6" />}
+      <rect x="-104" y="-112" width="208" height="222" fill="transparent" />
       <Bubble text={a.doing} status={a.status} />
-      <Person m={m} status={a.status} />
-      <rect x="-72" y="10" width="144" height="46" rx="8" fill="#c8a46e" stroke="#a8854f" />
-      <rect x="-72" y="10" width="144" height="6" rx="3" fill="#dcbb86" />
-      <rect x="-26" y="24" width="34" height="8" rx="2" fill="#334155" />
+      <Robot kind={KIND[m.key] ?? "dome"} color={m.shirt} status={a.status} />
+      <rect x="-72" y="10" width="144" height="46" fill="#e2e8f0" stroke="#64748b" strokeWidth="3" />
+      <rect x="-72" y="10" width="144" height="6" fill="#f8fafc" />
+      <rect x="-72" y="46" width="144" height="4" fill={accent} />
+      <rect x="-26" y="24" width="34" height="8" fill="#475569" />
       <Screen status={a.status} />
       <Pile n={a.pile.length} names={a.pile.map((p) => p.keyword).join(", ")} />
       {a.status === "idle" && (
         <g>
           {[0, 1, 2].map((i) => (
-            <text key={i} className="zz" style={{ animationDelay: `${i * 0.85}s` }} x={16} y={-44} fontSize={11 + i * 2} fontWeight="700" fill="#64748b">z</text>
+            <text key={i} className="zz" style={{ animationDelay: `${i * 0.85}s` }} x={22} y={-34} fontSize={11 + i * 2} fontWeight="700" fill="#94a3b8">z</text>
           ))}
         </g>
       )}
-      <text x="0" y="76" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1e293b">{m.name} · {m.role}</text>
+      <text x="0" y="76" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#e2e8f0">{m.name} · {m.role}</text>
       <g transform="translate(0,90)">
-        <rect x="-52" y="-9" width="104" height="17" rx="8.5" fill={s.color} opacity=".16" />
-        <circle cx="-40" cy="-1" r="3.5" fill={s.color} className={a.status === "working" ? "pulse" : undefined} />
-        <text x="6" y="3.5" textAnchor="middle" fontSize="11" fill="#334155">{s.label}</text>
+        <rect x="-52" y="-9" width="104" height="17" fill={s.color} opacity=".25" />
+        <rect x="-46" y="-4" width="7" height="7" fill={s.color} className={a.status === "working" ? "pulse" : undefined} />
+        <text x="6" y="3.5" textAnchor="middle" fontSize="11" fill="#e2e8f0">{s.label}</text>
       </g>
     </g>
   );
 }
 
+// Biểu tượng "cây non trong chiếc ủng" — thứ được chuyển giữa các agent
+const BOOT_SPROUT: string[] = [
+  "..LL...LD...",
+  ".LLLD.DLL...",
+  ".LLDDDDL....",
+  "...LDD......",
+  "....DD......",
+  "...GGGG.....",
+  "...RSRR.....",
+  "...RRRR.....",
+  "...RSRRRR...",
+  "..RRRRRRRRG.",
+  "..GGGGGGGGG.",
+];
+const BOOT_PAL: Record<string, string> = { L: "#4ade80", D: "#1e9e6b", R: "#9a3f35", S: "#5c2420", G: "#6b7390" };
+
 function Link2({ d, active, id }: { d: string; active: boolean; id: string }) {
   return (
     <g>
-      <path id={id} d={d} fill="none" stroke={active ? "#6366f1" : "#94a3b8"} strokeWidth="2" strokeDasharray="5 5" opacity={active ? 0.9 : 0.5} markerEnd="url(#arrow)" />
+      <path id={id} d={d} fill="none" stroke={active ? "#22d3ee" : "#475569"} strokeWidth="3" strokeDasharray="6 6" opacity={active ? 0.95 : 0.6} markerEnd="url(#arrow)" />
       {active && (
         <g>
-          <rect width="11" height="14" x="-5.5" y="-7" rx="1.5" fill="#fff" stroke="#6366f1" />
-          <path d="M-3,-3 h6 M-3,0 h6 M-3,3 h4" stroke="#6366f1" strokeWidth="1" />
+          <g className="bob"><Sprite rows={BOOT_SPROUT} pal={BOOT_PAL} p={2} base={11} /></g>
           <animateMotion dur="2.6s" repeatCount="indefinite" rotate="0"><mpath href={`#${id}`} /></animateMotion>
         </g>
       )}
@@ -200,25 +338,32 @@ function Link2({ d, active, id }: { d: string; active: boolean; id: string }) {
   );
 }
 
-function Room({ x, y, w, h, label, cx, tone }: { x: number; y: number; w: number; h: number; label: string; cx: number; tone: string }) {
+function Room({ x, y, w, h, label, cx, tone, accent }: { x: number; y: number; w: number; h: number; label: string; cx: number; tone: string; accent: string }) {
+  const lw = label.length * 8.4 + 28;
   return (
     <g>
-      <rect x={x} y={y} width={w} height={h} rx="18" fill={tone} stroke="#cbd5e1" strokeWidth="2" />
-      <rect x={x} y={y} width={w} height={h} rx="18" fill="url(#floor)" opacity=".5" />
-      <rect x={cx - label.length * 4.2 - 14} y={y - 18} width={label.length * 8.4 + 28} height="22" rx="11" fill="#1e293b" />
-      <text x={cx} y={y - 3} textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#fff">{label}</text>
+      <rect x={x} y={y} width={w} height={h} fill={tone} stroke="#e2e8f0" strokeWidth="4" />
+      <rect x={x + 4} y={y + 4} width={w - 8} height={h - 8} fill="url(#floor)" />
+      <rect x={x + 4} y={y + 4} width={w - 8} height="4" fill={accent} opacity=".8" />
+      <rect x={x + 4} y={y + h - 8} width={w - 8} height="4" fill={accent} opacity=".35" />
+      <rect x={cx - lw / 2} y={y - 20} width={lw} height="24" fill={accent} stroke="#0f172a" strokeWidth="3" />
+      <text x={cx} y={y - 3} textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0b1020">{label}</text>
     </g>
   );
 }
 
+// Cây non trong chiếc ủng — kỷ vật của EVE
 function Plant({ x, y }: { x: number; y: number }) {
+  const rows = [".GG..GG.", "..GGGG..", "...SS...", "...SS...", "..BBBB..", "..BBBB..", "..BBBBBB", "..KKKKKK"];
   return (
-    <g transform={`translate(${x} ${y})`} aria-hidden="true">
-      <circle cx="0" cy="-8" r="9" fill="#22c55e" /><circle cx="-6" cy="-3" r="6" fill="#16a34a" /><circle cx="6" cy="-3" r="6" fill="#4ade80" />
-      <path d="M-7,2 h14 l-2,10 h-10Z" fill="#b45309" />
+    <g transform={`translate(${x} ${y - 4})`} aria-hidden="true">
+      <Sprite rows={rows} pal={{ G: "#4ade80", S: "#15803d", B: "#a16207", K: "#0f172a" }} p={3} base={0} />
     </g>
   );
 }
+
+// Sao nền (cố định, không random để tránh lệch SSR)
+const STARS: [number, number][] = [[60, 14], [140, 40], [260, 18], [380, 36], [520, 12], [610, 42], [700, 20], [790, 44], [880, 16], [950, 38], [330, 8], [980, 62]];
 
 export function Office() {
   const [data, setData] = useState<OfficeState | null>(null);
@@ -274,25 +419,37 @@ export function Office() {
         </div>
       )}
 
+      {data && !data.demo && data.bridge.pending > 0 && !data.bridge.executorOnline && (
+        <div className="rounded border border-amber-300 bg-amber-50 p-2 text-sm text-amber-900">
+          Có <b>{data.bridge.pending}</b> việc đang chờ trình duyệt nhưng chưa có phiên Claude Code nào nhận. Mở terminal: <code>claude --chrome</code>, rồi gõ <code>/seo-worker</code>.
+        </div>
+      )}
+      {data && !data.demo && data.bridge.executorOnline && (
+        <div className="rounded border border-green-300 bg-green-50 p-2 text-xs text-green-900">Phiên Claude Code (Chrome) đang trực — nhận việc qua <code>/seo-worker</code>.</div>
+      )}
+
       <div className="grid gap-3 lg:grid-cols-[1fr_340px]">
-        <div className="overflow-hidden rounded-xl border bg-slate-100 shadow-sm">
-          <svg viewBox="0 0 1000 705" className="block w-full" role="group" aria-label="Văn phòng SEO với 8 nhân viên Agent">
+        <div className="overflow-hidden rounded-xl border-4 border-slate-900 bg-[#0b1020] shadow-sm">
+          <svg viewBox="0 0 1000 950" className="px block w-full" shapeRendering="crispEdges" role="group" aria-label="Văn phòng SEO trên tàu Axiom với 9 robot Agent và sếp">
             <defs>
-              <pattern id="floor" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28,0 H0 V28" fill="none" stroke="#e2e8f0" strokeWidth="1" /></pattern>
-              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10Z" fill="#6366f1" /></marker>
+              <pattern id="floor" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28,0 H0 V28" fill="none" stroke="#ffffff" strokeOpacity=".07" strokeWidth="2" /></pattern>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10Z" fill="#22d3ee" /></marker>
             </defs>
-            <rect width="1000" height="705" fill="#e2e8f0" />
-            <Room x={20} y={70} w={620} h={250} label="PHÒNG NGHIÊN CỨU" cx={330} tone="#eef2ff" />
-            <Room x={20} y={345} w={620} h={300} label="PHÒNG NỘI DUNG & CHẤT LƯỢNG" cx={330} tone="#fdf2f8" />
-            <Room x={665} y={70} w={315} h={605} label="TĂNG TRƯỞNG & CÁC SẾP" cx={822} tone="#ecfdf5" />
-            <Plant x={45} y={300} /><Plant x={582} y={303} /><Plant x={45} y={635} /><Plant x={610} y={635} /><Plant x={950} y={105} /><Plant x={950} y={660} />
+            <rect width="1000" height="950" fill="#0b1020" />
+            {STARS.map(([sx, sy], i) => <rect key={i} className={i % 3 === 0 ? "pulse" : undefined} x={sx} y={sy} width={i % 2 ? 3 : 4} height={i % 2 ? 3 : 4} fill="#e2e8f0" opacity=".8" />)}
+            <text x="500" y="30" textAnchor="middle" fontSize="13" fontWeight="700" fill="#67e8f9">★ AXIOM · TRUNG TÂM ĐIỀU KHIỂN SEO ★</text>
+            <Room x={20} y={70} w={620} h={250} label="PHÒNG NGHIÊN CỨU" cx={330} tone="#10203c" accent={ROOM_ACCENT.research} />
+            <Room x={20} y={345} w={620} h={300} label="PHÒNG NỘI DUNG & CHẤT LƯỢNG" cx={330} tone="#26163a" accent={ROOM_ACCENT.content} />
+            <Room x={665} y={70} w={315} h={530} label="TĂNG TRƯỞNG & CÁC SẾP" cx={822} tone="#12291f" accent={ROOM_ACCENT.growth} />
+            <Room x={20} y={690} w={620} h={250} label="PHÒNG AUDIT BÀI ĐÃ ĐĂNG" cx={330} tone="#2b2210" accent={ROOM_ACCENT.audit} />
+            <Plant x={45} y={300} /><Plant x={622} y={303} /><Plant x={45} y={635} /><Plant x={610} y={635} /><Plant x={950} y={105} /><Plant x={950} y={560} /><Plant x={622} y={900} /><Plant x={45} y={900} />
 
             <Link2 id="l1" d="M186,228 H244" active={flow("research", "competitor")} />
             <Link2 id="l2" d="M396,228 H454" active={flow("competitor", "content_gap")} />
             <Link2 id="l3" d="M606,228 H626 V310 H110 V415" active={flow("content_gap", "fact_check")} />
             <Link2 id="l4" d="M186,538 H244" active={flow("fact_check", "writer")} />
             <Link2 id="l5" d="M396,538 H454" active={flow("writer", "seo_qa")} />
-            <Link2 id="l6" d="M606,538 H700 V418 H748" active={(data?.boss.publish.length ?? 0) > 0 || flow("seo_qa", "writer")} />
+            <Link2 id="l6" d="M606,538 H700 V273 H748" active={(data?.boss.publish.length ?? 0) > 0 || flow("seo_qa", "writer")} />
 
             {META.map((m) => {
               const a = byKey.get(m.key);
@@ -307,23 +464,26 @@ export function Office() {
               onClick={() => setSel(sel === "boss" ? null : "boss")}
               onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setSel(sel === "boss" ? null : "boss"))}
             >
-              {sel === "boss" && <rect x="-104" y="-108" width="208" height="170" rx="14" fill="none" stroke="#6366f1" strokeWidth="2" strokeDasharray="6 4" />}
-              <rect x="-104" y="-108" width="208" height="170" rx="14" fill="transparent" />
-              <g transform="translate(0,-78)">
-                <rect x="-62" y="-14" width="124" height="20" rx="10" fill={(data?.boss.publish.length ?? 0) ? "#16a34a" : "#94a3b8"} />
+              {sel === "boss" && <rect x="-104" y="-108" width="208" height="170" fill="none" stroke="#22d3ee" strokeWidth="3" strokeDasharray="8 6" />}
+              <rect x="-104" y="-108" width="208" height="170" fill="transparent" />
+              <g transform="translate(0,-88)">
+                <rect x="-62" y="-14" width="124" height="20" fill={(data?.boss.publish.length ?? 0) ? "#16a34a" : "#64748b"} stroke="#0f172a" strokeWidth="2" />
                 <text y="0" textAnchor="middle" fontSize="11" fontWeight="700" fill="#fff">✓ {data?.boss.publish.length ?? 0} bài chờ đăng</text>
                 <g transform="translate(0,26)">
-                  <rect x="-62" y="-14" width="124" height="20" rx="10" fill={(data?.boss.attention.length ?? 0) ? "#ea580c" : "#94a3b8"} />
+                  <rect x="-62" y="-14" width="124" height="20" fill={(data?.boss.attention.length ?? 0) ? "#ea580c" : "#64748b"} stroke="#0f172a" strokeWidth="2" />
                   <text y="0" textAnchor="middle" fontSize="11" fontWeight="700" fill="#fff">! {data?.boss.attention.length ?? 0} việc cần xem</text>
                 </g>
               </g>
-              <Person m={{ skin: "#e8bb94", hair: "#222", shirt: "#1e293b" }} status={bossN ? "working" : "idle"} boss />
-              <rect x="-72" y="10" width="144" height="46" rx="8" fill="#7c5a36" stroke="#5c4226" />
-              <rect x="-72" y="10" width="144" height="6" rx="3" fill="#9a7447" />
-              <rect x="-26" y="24" width="34" height="8" rx="2" fill="#334155" />
-              <text x="0" y="76" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1e293b">Bạn · Giám đốc</text>
+              <Captain status={bossN ? "working" : "idle"} />
+              <rect x="-72" y="10" width="144" height="46" fill="#334155" stroke="#0f172a" strokeWidth="3" />
+              <rect x="-72" y="10" width="144" height="6" fill="#64748b" />
+              <rect x="-72" y="46" width="144" height="4" fill="#facc15" />
+              <rect x="-26" y="24" width="34" height="8" fill="#0f172a" />
+              <text x="0" y="76" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#e2e8f0">Bạn · Thuyền trưởng</text>
             </g>
-            <text x="822" y="692" textAnchor="middle" fontSize="11" fill="#64748b">↺ Measurement đẩy bài học ngược về Research</text>
+            <text x="822" y="625" textAnchor="middle" fontSize="11" fill="#94a3b8">↺ Measurement đẩy bài học ngược về Research</text>
+            <text x="822" y="800" textAnchor="middle" fontSize="11" fill="#94a3b8">Hằng tuần: nhập GSC → Agent đề xuất →</text>
+            <text x="822" y="816" textAnchor="middle" fontSize="11" fill="#94a3b8">bạn duyệt → Agent sửa → theo dõi thứ hạng</text>
           </svg>
         </div>
 

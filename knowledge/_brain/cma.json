@@ -1,0 +1,714 @@
+{
+  "product": "cma",
+  "label": "CMA",
+  "version": "Bộ tài liệu BU CMA tháng 06–07/2026 (product-overview v1.2, curriculum v2.1, outcomes v2.1, pricing v2.1, differentiation v1.3, messaging v3.0, FAQ v3.0, ICP v4.0 07/2026); tất cả còn ghi Reviewed by: [Chờ sign-off]",
+  "builtFrom": [
+    "cma/1-product-overview-cma-v2.md",
+    "cma/2-product-curriculum-v2.md",
+    "cma/3-product-outcomes-v2.md",
+    "cma/4-product-differentiation-v2.md",
+    "cma/5-product-pricing-v2.md",
+    "cma/6-icp-profile-cma-v4-0-1.md",
+    "cma/7-customer-journey-cma-v1.md",
+    "cma/8-messaging-framework-cma-v2.md",
+    "cma/9-content-pillars-v2-1.md",
+    "cma/10-sales-script-framework-cma-v2.md",
+    "cma/11-objection-library-cma-v2.md",
+    "cma/12-faq-sales-cma-v2.md",
+    "cma/13-tone-and-voice.md"
+  ],
+  "identity": {
+    "oneLiner": "CMA Hoa Kỳ (Certified Management Accountant) do IMA cấp: chứng chỉ quản trị tài chính/kế toán quản trị nội bộ, 2 Part thi, SAPP là đối tác đào tạo IMA cấp độ Vàng.",
+    "whatItIs": "Danh vị nghề nghiệp quốc tế cho nhà quản lý tài chính và kế toán quản trị, xác thực năng lực hoạch định, phân tích hiệu suất, ra quyết định tài chính chiến lược (FP&A, Finance Business Partner, Finance Manager, Controller). Khác ACCA/CPA thiên về kỹ thuật kế toán, báo cáo ra ngoài, kiểm toán. Nhận danh vị sau khi đỗ 2 Part và đủ 2 năm kinh nghiệm.",
+    "awardingBody": "IMA (Institute of Management Accountants), Hoa Kỳ, thành lập 1919",
+    "audience": [
+      "Nhân sự tài chính - kế toán đang đi làm muốn dịch chuyển/thăng tiến sang FP&A, Finance Manager, Controller, CFO track tại MNC/FDI",
+      "Kế toán tổng hợp, kiểm toán viên, nhân sự ngân hàng muốn chuyển sang tài chính doanh nghiệp/FP&A (nhóm lõi theo ICP v4.0: A4 Pivotter)",
+      "Kế toán trưởng/Finance Manager đang quản lý team muốn lên CFO/Finance Director",
+      "Sinh viên năm 3-4 và fresher dưới 2 năm kinh nghiệm muốn tạo lợi thế sớm (thi trước, đủ kinh nghiệm sau trong 7 năm)",
+      "CFO/GĐTC 12+ năm muốn chứng thực credential quốc tế hoặc học framework (phải qualify thi bằng hay chỉ học kiến thức)"
+    ],
+    "notFor": [
+      "Người muốn đầu tư/quản lý quỹ (buy-side, investment banking, asset management): tài liệu chuyển hướng sang CFA (làn 4b), không ép vào CMA",
+      "Sinh viên năm 1-2 chưa có deadline tuyển dụng (A0): chỉ nuôi dưỡng/định hướng, chưa phải nhóm sẵn sàng đăng ký Full CMA",
+      "Người chỉ cần kiến thức ứng dụng, không cần danh vị (A6-Ứng dụng): không giả định muốn thi bằng",
+      "Không viết ai cũng có thể học: CMA có điều kiện đầu vào của IMA"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "topic": "positioning",
+      "statement": "Định nghĩa 1 câu: CMA là chứng chỉ quốc tế chuẩn mực của IMA cho nhà quản lý tài chính, tập trung vào hoạch định, phân tích và ra quyết định tài chính chiến lược trong môi trường doanh nghiệp toàn cầu.",
+      "quote": "CMA Hoa Kỳ là chứng chỉ quốc tế chuẩn mực của IMA dành cho nhà quản lý tài chính muốn làm chủ tư duy hoạch định, phân tích và ra quyết định tài chính chiến lược trong môi trường doanh nghiệp toàn cầu.",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F2",
+      "topic": "other",
+      "statement": "IMA là hiệp hội kế toán quản trị hàng đầu thế giới, thành lập 1919 tại Hoa Kỳ, hơn 140.000 thành viên tại 150+ quốc gia.",
+      "quote": "hiệp hội kế toán quản trị hàng đầu thế giới, thành lập 1919 tại Hoa Kỳ, với hơn 140.000 thành viên tại 150+ quốc gia",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F3",
+      "topic": "positioning",
+      "statement": "SAPP là đối tác đào tạo IMA cấp độ Vàng (Gold Partner).",
+      "quote": "SAPP là đối tác đào tạo IMA cấp độ Vàng.",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F4",
+      "topic": "exam",
+      "statement": "Mỗi Part gồm 100 câu MCQ (75% điểm) và 2 CBQ (25% điểm); cấu trúc có CBQ áp dụng từ kỳ May-Jun 2026.",
+      "quote": "100 MCQ (75%) + 2 CBQ (25%) — áp dụng từ kỳ May-Jun 2026",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F5",
+      "topic": "exam",
+      "statement": "Thời gian làm bài 4 giờ cho mỗi Part (MCQ và CBQ trong cùng một buổi thi).",
+      "quote": "4 giờ/Part (MCQ và CBQ trong cùng 1 buổi thi)",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F6",
+      "topic": "exam",
+      "statement": "Điểm đỗ 360/500. Tài liệu yêu cầu kiểm tra lại với IMA trước mỗi mùa tuyển sinh.",
+      "quote": "Điểm đỗ | 360/500",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F7",
+      "topic": "exam",
+      "statement": "Kỳ thi có 3 cửa sổ mỗi năm: Jan-Feb, May-Jun, Sep-Oct.",
+      "quote": "3 cửa sổ thi/năm: Jan-Feb · May-Jun · Sep-Oct",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F8",
+      "topic": "exam",
+      "statement": "Thi lại không giới hạn số lần nhưng mỗi Part tối đa 1 lần mỗi cửa sổ thi; phải đỗ cả 2 Part trong vòng 3 năm.",
+      "quote": "Số lần thi lại | Không giới hạn số lần, tuy nhiên mỗi Part chỉ được thi tối đa 1 lần/cửa sổ thi | | Thời hạn hoàn thành | Đỗ cả 2 Parts trong vòng 3 năm",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F9",
+      "topic": "curriculum",
+      "statement": "Part 1 (Financial Planning, Performance, and Analytics) có 6 mảng: External Financial Reporting Decisions 15%, Planning Budgeting and Forecasting 20%, Performance Management 20%, Cost Management 15%, Internal Controls 15%, Technology and Analytics 15%.",
+      "quote": "External Financial Reporting Decisions | 15% | | Planning, Budgeting and Forecasting | 20% | | Performance Management | 20% | | Cost Management | 15% | | Internal Controls | 15% | | Technology and Analytics | 15%",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F10",
+      "topic": "curriculum",
+      "statement": "Part 2 (Strategic Financial Management) có 6 mảng: Financial Statement Analysis 20%, Corporate Finance 20%, Business Decision Analysis 25%, Enterprise Risk Management 10%, Capital Investment Decisions 15%, Professional Ethics 10%.",
+      "quote": "Financial Statement Analysis | 20% | | Corporate Finance | 20% | | Business Decision Analysis | 25% | | Enterprise Risk Management | 10% | | Capital Investment Decisions | 15% | | Professional Ethics | 10%",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F11",
+      "topic": "duration",
+      "statement": "Tổng thời lượng học tại SAPP: Part 1 là 130,5 giờ, Part 2 là 124,5 giờ.",
+      "quote": "Part 1: 130,5 giờ · Part 2: 124,5 giờ",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F12",
+      "topic": "duration",
+      "statement": "Thời gian hoàn thành (học và thi 2 Part) là 12-18 tháng theo curriculum, FAQ, pricing và messaging. Mâu thuẫn với F13.",
+      "quote": "Thời gian hoàn thành | 12–18 tháng (bao gồm học và thi 2 Parts)",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F13",
+      "topic": "duration",
+      "statement": "Product-overview (và customer-journey) nêu 6-9 tháng học và 2 kỳ thi, mâu thuẫn với 12-18 tháng ở F12. Chưa dùng con số này trong bài viết cho đến khi xác nhận.",
+      "quote": "Sau 6–9 tháng học và 2 kỳ thi CMA",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F14",
+      "topic": "duration",
+      "statement": "Với Recorded Online, ước tính 5-7 giờ học mỗi tuần trong 12-18 tháng.",
+      "quote": "Ước tính 5–7 giờ/tuần trong 12–18 tháng",
+      "source": "cma/12-faq-sales-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F15",
+      "topic": "requirements",
+      "statement": "Điều kiện bằng cấp để đăng ký thi theo curriculum (nguồn sự thật điều kiện thi): bằng đại học từ trường được IMA công nhận hoặc chứng chỉ nghề nghiệp thay thế. ICP v4.0 và FAQ B4 thêm trường hợp đang trong quá trình lấy bằng, curriculum không nhắc điều này.",
+      "quote": "Có bằng đại học từ trường được IMA công nhận hoặc có chứng chỉ nghề nghiệp được chấp nhận thay thế.",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F16",
+      "topic": "requirements",
+      "statement": "Phải là thành viên IMA hiện hành để thi (có thể đăng ký song song khi đăng ký thi).",
+      "quote": "Phải là thành viên IMA hiện hành (có thể đăng ký song song khi đăng ký thi).",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F17",
+      "topic": "requirements",
+      "statement": "Để nhận danh vị CMA cần tối thiểu 2 năm kinh nghiệm liên tục trong kế toán quản trị/quản lý tài chính; có thể hoàn thành trước hoặc trong vòng 7 năm sau khi đỗ 2 Part, nên có thể thi trước khi đủ 2 năm.",
+      "quote": "Tối thiểu 2 năm kinh nghiệm liên tục trong lĩnh vực kế toán quản trị hoặc quản lý tài chính (management accounting/financial management). Kinh nghiệm có thể hoàn thành trước hoặc trong vòng 7 năm sau khi đỗ 2 Parts.",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F18",
+      "topic": "requirements",
+      "statement": "Duy trì danh vị bằng 30 giờ CPE mỗi năm (gồm 2 giờ đạo đức); không phải thi thêm. Mức phí thành viên IMA hàng năm chưa được xác nhận.",
+      "quote": "Duy trì 30 giờ CPE/năm (bao gồm 2 giờ đạo đức) sau khi nhận danh vị.",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F19",
+      "topic": "pricing",
+      "statement": "Bảng giá trong pricing: Recorded Online full 2 Part học phí gốc 46 triệu, sau ưu đãi 30-32 triệu VNĐ (ưu đãi đổi theo chiến dịch). Mâu thuẫn với F21 (66 triệu cho cả hai hình thức). Guard rail cấm ghi giá cụ thể trong content marketing.",
+      "quote": "Recorded Online (RO) — Full 2 Parts | 46.000.000 VNĐ | 30–32 triệu VNĐ",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F20",
+      "topic": "pricing",
+      "statement": "Bảng giá trong pricing: Blended/Hybrid full 2 Part học phí gốc 66 triệu, sau ưu đãi 40-44 triệu VNĐ.",
+      "quote": "Blended/Hybrid (BL/HL) — Full 2 Parts | 66.000.000 VNĐ | 40–44 triệu VNĐ",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F21",
+      "topic": "pricing",
+      "statement": "FAQ E1, pricing §3 và differentiation nêu học phí gốc niêm yết 2026 là 66 triệu cho Full 2 Parts (Recorded Online hoặc Blended/Hybrid), mâu thuẫn với F19 (RO gốc 46 triệu).",
+      "quote": "Full 2 Parts (Recorded Online hoặc Blended/Hybrid) | 66.000.000 VNĐ",
+      "source": "cma/12-faq-sales-cma-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F22",
+      "topic": "pricing",
+      "statement": "Lệ phí IMA cho người đi làm (membership + entrance + 2 Part): Regular 1.685 USD, mức ARCP dành cho học viên SAPP 1.169,50 USD. Học viên tự nộp cho IMA. FAQ D5/E1 lại ghi mức phí IMA là cần xác nhận.",
+      "quote": "Tổng (2 Parts) | $1,685.00 | $1,169.50",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F23",
+      "topic": "pricing",
+      "statement": "Lệ phí IMA cho sinh viên (2 Part): Regular 1.186 USD, mức ARCP cho học viên SAPP 755,80 USD (tiết kiệm 430,20 USD, 36%).",
+      "quote": "Tổng (2 Parts) | $1,186.00 | $755.80",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F24",
+      "topic": "pricing",
+      "statement": "Mức phí ưu đãi ARCP của IMA dành cho học viên tại đối tác (gồm SAPP) áp dụng đến 30/6/2027; cần xác nhận gia hạn sau mốc này.",
+      "quote": "Áp dụng đến 30/6/2027.",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F25",
+      "topic": "pricing",
+      "statement": "Học phí SAPP không bao gồm lệ phí IMA (phí thành viên, entrance fee, lệ phí thi mỗi Part): hai khoản riêng, học viên nộp lệ phí IMA trực tiếp.",
+      "quote": "Học phí SAPP và lệ phí IMA là hai khoản riêng biệt",
+      "source": "cma/12-faq-sales-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F26",
+      "topic": "pricing",
+      "statement": "Trả góp thẻ tín dụng 0% lãi kỳ hạn 3, 6 hoặc 9 tháng qua ngân hàng liên kết (điều kiện thẻ đủ hạn mức); ngoài ra có phân kỳ nội bộ 0% lãi, tỷ lệ chưa xác nhận.",
+      "quote": "Kỳ hạn: 3, 6, hoặc 9 tháng qua các ngân hàng thương mại liên kết",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F27",
+      "topic": "policy",
+      "statement": "Bảo hành chất lượng đầu ra: học lại miễn phí 1 lần nếu đủ điều kiện (tham gia tối thiểu 80% số buổi, hoàn thành khảo thí, dự thi trong vòng 3 tháng sau khi kết thúc khóa, mock test từ 72/100) mà không đỗ lần đầu. Luôn nói kèm điều kiện, không nói bảo hành 100%.",
+      "quote": "Áp dụng khi tham gia tối thiểu 80% số buổi học, hoàn thành đầy đủ khảo thí, dự thi chính thức gần nhất trong vòng không quá 3 tháng từ ngày kết thúc khóa và tham gia mock test đạt từ 72/100. Nếu không đỗ lần đầu, học viên được hỗ trợ học lại miễn phí 1 lần.",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F28",
+      "topic": "policy",
+      "statement": "Hoàn học phí chỉ trong các trường hợp trọng yếu; tiền đặt cọc giữ ưu đãi/giữ chỗ không hoàn. FAQ F3 lại yêu cầu xác nhận chính sách hoàn tiền với Finance/Legal trước khi tư vấn.",
+      "quote": "Tiền đặt cọc giữ ưu đãi/giữ chỗ không được hoàn trả.",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F29",
+      "topic": "outcomes",
+      "statement": "Pass rate toàn cầu: Part 1 khoảng 35-45%, Part 2 khoảng 50-55%, dao động theo kỳ; luôn dùng dải, không dùng một con số cố định.",
+      "quote": "Pass rate Part 1 — Toàn cầu | ~35–45% (dao động theo kỳ) | IMA / Gleim CMA Review data | | Pass rate Part 2 — Toàn cầu | ~50–55% (dao động theo kỳ)",
+      "source": "cma/12-faq-sales-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F30",
+      "topic": "outcomes",
+      "statement": "Tuyên bố SAPP cao hơn trung bình toàn cầu 15-30% được FAQ mô tả là dự kiến, chưa xác thực bằng dữ liệu cohort; không rõ là điểm phần trăm hay tương đối. Không dùng như số liệu đã kiểm chứng.",
+      "quote": "Số cao hơn trung bình toàn cầu 15–30% là dự kiến dựa trên hệ thống đào tạo",
+      "source": "cma/12-faq-sales-cma-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F31",
+      "topic": "curriculum",
+      "statement": "Hệ sinh thái học liệu SAPP: video bài giảng 150+ giờ, 3.000+ câu hỏi luyện tập, 12 mock test, 40+ giờ revision, cộng tư vấn chiến lược thi cử.",
+      "quote": "bài giảng chính thức (150+ giờ video), hệ thống luyện tập (3.000+ câu hỏi), mock test (12 bài), revision (40+ giờ)",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F32",
+      "topic": "curriculum",
+      "statement": "SAPP có 1.000+ trang tài liệu bổ trợ tiếng Việt (knowledge base, từ điển, công thức, case study) tích hợp trong LMS.",
+      "quote": "1.000+ trang — knowledge base, từ điển, công thức, case study",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F33",
+      "topic": "curriculum",
+      "statement": "Hai hình thức học: Recorded Online (hoàn toàn trên LMS, không lịch cố định) và Blended/Hybrid (lớp đồng bộ + LMS; Part 1 87 giờ, Part 2 84 giờ học cùng giảng viên).",
+      "quote": "Recorded Online | Bận rộn, ở xa, cần linh hoạt thời gian | Hoàn toàn trên LMS; đầy đủ học liệu + kênh hỗ trợ chuyên môn",
+      "source": "cma/2-product-curriculum-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F34",
+      "topic": "exam",
+      "statement": "CBQ (Case-Based Questions) thay Essay từ kỳ May-Jun 2026: 2 tình huống kinh doanh khoảng 250 từ, tối đa 7 câu hỏi mỗi case theo 5 dạng, chiếm 25% điểm.",
+      "quote": "2 tình huống kinh doanh ~250 từ với tối đa 7 câu hỏi/case theo 5 dạng (kéo thả, trắc nghiệm, điền số...), chiếm 25% điểm.",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F35",
+      "topic": "outcomes",
+      "statement": "Ước tính thị trường VN 2025 khi dịch chuyển từ kế toán tổng hợp sang FP&A Analyst tập đoàn FDI: lương trước 10-20 triệu, sau 30-50 triệu, gap +15-30 triệu/tháng. Chỉ là ước tính khi dịch chuyển thành công, không phải tăng lương tại chỗ, không phải cam kết. Các file khác ghi gap khác (xem gaps).",
+      "quote": "Kế toán tổng hợp | 10–20 triệu | FP&A Analyst (tập đoàn FDI) | 30–50 triệu | +15–30 triệu",
+      "source": "cma/3-product-outcomes-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F36",
+      "topic": "outcomes",
+      "statement": "Ước tính thị trường VN 2025 khi dịch chuyển từ kế toán trưởng SME sang Finance Manager MNC/FDI: 30-50 triệu lên 70-100 triệu, gap +40-70 triệu/tháng. Tone-and-voice và FAQ ghi các mức lương khác nhau cho cùng vị trí.",
+      "quote": "Kế toán trưởng (SME) | 30–50 triệu | Finance Manager (MNC/FDI) | 70–100 triệu | +40–70 triệu",
+      "source": "cma/3-product-outcomes-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F37",
+      "topic": "outcomes",
+      "statement": "IMA 2023 Global Salary Survey: CMA premium +11% so với non-CMA cùng vị trí ở Asia-Pacific (nhóm early career 20s-30s: +19-41%; 62% CMA cho biết chứng chỉ tăng thu nhập). Dùng dải và ghi nguồn.",
+      "quote": "CMA premium so với non-CMA cùng vị trí (Asia-Pacific) | +11%",
+      "source": "cma/3-product-outcomes-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F38",
+      "topic": "outcomes",
+      "statement": "SAPP chưa có dữ liệu xác thực về pass rate tuyệt đối, tỷ lệ thăng tiến/dịch chuyển, mức tăng thu nhập và thời gian hoàn vốn của học viên; chờ cohort đầu tiên.",
+      "quote": "Pass rate tuyệt đối của SAPP, tỷ lệ thăng tiến/dịch chuyển, mức tăng thu nhập và thời gian hoàn vốn chưa có dữ liệu xác thực",
+      "source": "cma/1-product-overview-cma-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F39",
+      "topic": "outcomes",
+      "statement": "Vị trí đích sau khi có danh vị CMA theo tài liệu: Finance Manager, FP&A Manager, Controller, CFO track tại tập đoàn FDI và doanh nghiệp đa quốc gia (khả năng ứng tuyển/bổ nhiệm, không cam kết).",
+      "quote": "Đủ điều kiện ứng tuyển hoặc được bổ nhiệm vào vị trí Finance Manager, FP&A Manager, Controller, hoặc CFO track tại các tập đoàn FDI và doanh nghiệp đa quốc gia.",
+      "source": "cma/3-product-outcomes-v2.md",
+      "status": "current"
+    },
+    {
+      "id": "F40",
+      "topic": "other",
+      "statement": "Tài liệu nội bộ nói 75%+ học viên CMA đến SAPP khi tiếng Anh chuyên ngành chưa tự tin; messaging và customer-journey lại ghi 70%+. Chính objection-library ghi mục cần validate bằng dữ liệu advisory thực tế. Không dùng như thống kê công khai.",
+      "quote": "75%+ học viên CMA đến với SAPP khi tiếng Anh chuyên ngành chưa tự tin.",
+      "source": "cma/9-content-pillars-v2-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F41",
+      "topic": "pricing",
+      "statement": "Nếu trượt 1 Part và học lại tại SAPP (đủ điều kiện bảo hành) thì học phí SAPP bằng 0, chỉ tốn thêm lệ phí thi lại 1 Part khoảng 436 USD (đi làm) hoặc 284,90 USD (sinh viên), tương đương khoảng 11,1 triệu và 7,3 triệu VNĐ (tỷ giá tham khảo 25.500).",
+      "quote": "chỉ tốn thêm lệ phí thi lại 1 Part (ARCP: $436 Professional / $284.90 Student ≈ 11,1 triệu / 7,3 triệu VNĐ)",
+      "source": "cma/5-product-pricing-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F42",
+      "topic": "exam",
+      "statement": "Content-pillars tính mốc cao điểm là 8 tuần trước kỳ thi IMA tại các tháng Jan, Apr, Jul, Oct, còn messaging-framework (phụ lục C) nhắc kỳ thi các tháng Feb, May, Aug, Nov; cả hai không khớp 3 cửa sổ thi Jan-Feb, May-Jun, Sep-Oct ở F7. Không dùng lịch tháng từ hai file này.",
+      "quote": "T-8 tuần trước kỳ thi IMA (Jan, Apr, Jul, Oct)",
+      "source": "cma/9-content-pillars-v2-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F43",
+      "topic": "outcomes",
+      "statement": "Kịch bản OBJ-04 ghi thi tại Prometric rồi nhận ACMA/CGMA designation sau 12-18 tháng; các file khác chỉ nói danh vị CMA do IMA cấp. Nhắc ACMA/CGMA trong kịch bản có vẻ sai hoặc nhầm template CGMA; không dùng.",
+      "quote": "thi tại Prometric → nhận ACMA/CGMA designation. Toàn bộ 12–18 tháng.",
+      "source": "cma/11-objection-library-cma-v2.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F44",
+      "topic": "exam",
+      "statement": "Objection-library và FAQ C4 mô tả CBQ là câu hỏi có cấu trúc, không phải tự luận mở; differentiation lại nói CBQ không có đáp án duy nhất, cách tiếp cận và lý luận được chấm điểm, và FAQ liệt kê cả dạng short-response. Chưa rõ mức độ phải viết khi thi.",
+      "quote": "CBQ (từ May 2026) cũng là câu hỏi có cấu trúc — không phải tự luận mở.",
+      "source": "cma/11-objection-library-cma-v2.md",
+      "status": "needs_confirm"
+    }
+  ],
+  "entities": [
+    { "name": "CMA", "type": "chứng chỉ", "definition": "Certified Management Accountant, danh vị quốc tế cho nhà quản lý tài chính và kế toán quản trị, do IMA cấp." },
+    { "name": "IMA", "type": "tổ chức cấp", "definition": "Institute of Management Accountants, thành lập 1919 tại Hoa Kỳ, 140.000+ thành viên tại 150+ quốc gia." },
+    { "name": "IMA Gold Partner", "type": "cấp đối tác", "definition": "Cấp đối tác Vàng của SAPP với IMA; Smart Train là Platinum, FTMS là Silver theo tài liệu so sánh." },
+    { "name": "Part 1", "type": "phần thi", "definition": "Financial Planning, Performance, and Analytics: hoạch định tài chính, quản lý hiệu suất và phân tích." },
+    { "name": "Part 2", "type": "phần thi", "definition": "Strategic Financial Management: quản trị tài chính chiến lược, phân tích quyết định và quản trị rủi ro." },
+    { "name": "MCQ", "type": "dạng câu hỏi", "definition": "100 câu trắc nghiệm mỗi Part, chiếm 75% điểm." },
+    { "name": "CBQ", "type": "dạng câu hỏi", "definition": "Case-Based Questions: 2 tình huống kinh doanh, chiếm 25% điểm, thay Essay từ kỳ May-Jun 2026." },
+    { "name": "Essay", "type": "dạng câu hỏi (cũ)", "definition": "2 câu tự luận chiếm 25% điểm, áp dụng đến hết kỳ Jan-Feb 2026." },
+    { "name": "LOS", "type": "thuật ngữ", "definition": "Learning Outcome Statement, đơn vị kiến thức nhỏ nhất trong syllabus, dùng chia nhỏ video bài giảng." },
+    { "name": "CPE", "type": "thuật ngữ", "definition": "Continuing Professional Education, 30 giờ mỗi năm (gồm 2 giờ đạo đức) để duy trì danh vị." },
+    { "name": "IMA Membership", "type": "điều kiện", "definition": "Phí thành viên IMA hàng năm, bắt buộc để đăng ký thi và duy trì danh vị." },
+    { "name": "ARCP Fee", "type": "chính sách phí", "definition": "Mức phí ưu đãi IMA dành cho học viên của đối tác được công nhận (gồm SAPP), áp dụng đến 30/6/2027." },
+    { "name": "Prometric", "type": "địa điểm thi", "definition": "Trung tâm thi CBE (Computer-Based Exam) nơi diễn ra kỳ thi CMA." },
+    { "name": "Recorded Online (RO)", "type": "hình thức học", "definition": "Học hoàn toàn trên LMS, không lịch cố định." },
+    { "name": "Blended/Hybrid (BL/HL)", "type": "hình thức học", "definition": "Lớp học cùng giảng viên kết hợp LMS, lịch cố định." },
+    { "name": "FP&A", "type": "vị trí nghề", "definition": "Financial Planning and Analysis, vai trò đích phổ biến của người dịch chuyển sang tài chính doanh nghiệp." },
+    { "name": "Finance Business Partner", "type": "vị trí nghề", "definition": "Vai trò tài chính cố vấn chiến lược cho bộ phận kinh doanh, không chỉ báo cáo số liệu." },
+    { "name": "Smart Train", "type": "đối thủ", "definition": "Đối tác IMA Platinum tại Việt Nam, đối thủ chính theo tài liệu; thâm niên ghi 16 năm (differentiation) hoặc 14+ năm (FAQ), chưa thống nhất." },
+    { "name": "FTMS Global", "type": "đối thủ", "definition": "Trung tâm đa chứng chỉ, IMA Silver Learning Partner, dùng tài liệu Becker." }
+  ],
+  "attributes": {
+    "root": [
+      "CMA do IMA (Hoa Kỳ) cấp, dành cho kế toán quản trị và quản lý tài chính",
+      "2 Part thi, thi trên máy tại Prometric, điểm đỗ 360/500",
+      "Cần thành viên IMA và bằng cấp để thi; 2 năm kinh nghiệm để nhận danh vị",
+      "Duy trì bằng 30 giờ CPE mỗi năm",
+      "Khác ACCA/CPA: CMA thiên quản trị nội bộ/FP&A, ACCA/CPA thiên báo cáo ra ngoài và kiểm toán"
+    ],
+    "unique": [
+      "Recorded Online không lịch cố định (điểm khác biệt chính của SAPP theo tài liệu)",
+      "CBQ Practice Bank cập nhật từ tháng 3/2026 theo dạng thi mới",
+      "1.000+ trang tài liệu tiếng Việt tích hợp trong LMS",
+      "12 mock test mô phỏng kỳ thi thật, tài liệu khẳng định có chữa bài 1-on-1 theo barem (chưa kiểm chứng ngoài tài liệu nội bộ)",
+      "Đối tác IMA Gold nên học viên có mức phí ARCP",
+      "Bảo hành học lại miễn phí 1 lần nếu đủ điều kiện"
+    ],
+    "rare": [
+      "Thi trước, hoàn thành kinh nghiệm sau trong vòng 7 năm",
+      "Thứ tự thi 2 Part tùy ý (curriculum)",
+      "Kinh nghiệm kiểm toán, tư vấn tài chính, FP&A đều được tính",
+      "Corporate sponsorship và Corporate Package cho cả team (chuyển B2B Sales)",
+      "Học theo từng chuyên đề thay vì thi Full CMA cho CFO muốn học kiến thức",
+      "Học phí Part lẻ: tài liệu chưa có số liệu"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "Sinh viên năm 3-4 và fresher dưới 2 năm kinh nghiệm (A1, A2)",
+      "pains": ["Học phí so với túi tiền sinh viên, cần phụ huynh đồng ý (A1)", "Chưa đủ 2 năm kinh nghiệm", "Phân vân CMA, CFA hay ACCA", "Khó sắp lịch khi vừa đi làm vừa học (A2)"],
+      "goals": ["CV nổi bật trước Big4/FDI/MNC", "Thi sớm, hoàn thành kinh nghiệm trong 7 năm sau khi đỗ"],
+      "objections": ["Tôi chưa đủ 2 năm kinh nghiệm thì sao", "CMA hay CFA hay ACCA", "Học phí cao, cần hỏi bố mẹ"]
+    },
+    {
+      "segment": "Người leo dọc trong FP&A (A3 Climber), không quản lý team",
+      "pains": ["Bị bỏ qua vòng thăng tiến vì thiếu credential", "Quỹ thời gian eo hẹp do OT", "Tiếng Anh học thuật (với bậc Analyst)"],
+      "goals": ["Hoàn thiện hồ sơ thăng tiến lên Senior/Finance Manager"],
+      "objections": ["Tôi đang làm FP&A rồi, học thêm được gì", "Lịch cuối quý dày", "Pass rate và giảng viên của SAPP thế nào (bậc Senior)"]
+    },
+    {
+      "segment": "Người dịch chuyển sang FP&A/tài chính doanh nghiệp (A4 Pivotter, lõi CMA)",
+      "pains": ["Sợ bị công nghệ thay thế (kế toán thủ công)", "Khoảng cách thu nhập", "Tiếng Anh chuyên ngành", "Lo chỉ có CMA mà thiếu kinh nghiệm corporate finance"],
+      "goals": ["Dịch chuyển sang FP&A/Finance Manager tại MNC/FDI", "Được nhìn nhận hiểu cả kỹ thuật lẫn quản trị"],
+      "objections": ["Học xong có làm được FP&A thật không", "Hơn 40 triệu là khoản lớn", "Tiếng Anh tôi yếu"]
+    },
+    {
+      "segment": "Kế toán trưởng/Finance Manager đang quản lý team (A5 Ceilingbreaker)",
+      "pains": ["Thời gian: quản lý team và gia đình", "Tiếng Anh mai một", "Thiếu framework tài chính chiến lược để lên CFO"],
+      "goals": ["Lên CFO/Finance Director", "Credential quốc tế cho JD yêu cầu CMA"],
+      "objections": ["Tôi không có thời gian", "Công ty có hỗ trợ học phí không", "Sợ thi rớt mất thời gian"]
+    },
+    {
+      "segment": "Mọi nhóm: objection chung theo objection-library §9",
+      "pains": ["Tiếng Anh yếu hoặc mai một (OBJ-01)", "Học phí có xứng đáng không (OBJ-02, nhóm P1/P2)", "Không có thời gian (OBJ-03, nhóm P3/P4)", "Sợ không thi đậu (OBJ-06)"],
+      "goals": ["Biết rủi ro thi và chi phí thi lại được kiểm soát thế nào", "Tự trải nghiệm LMS/học thử trước khi cam kết"],
+      "objections": ["Hay để sau rồi tính / chưa phải lúc (OBJ-05)", "Tôi cần suy nghĩ thêm (OBJ-07, umbrella: phải hỏi ra blocker thật)", "Tôi biết người tự học cũng đỗ (§8.4)", "CMA vs CFA, CMA vs ACCA, SAPP vs Smart Train (§8)"]
+    },
+    {
+      "segment": "CFO/GĐTC 12+ năm (A6 Validator)",
+      "pains": ["Thiếu tín hiệu công nhận quốc tế khi làm việc với investor", "Tiếng Anh mai một", "Sợ thi rớt mất mặt"],
+      "goals": ["Chứng thực uy tín quốc tế, hoặc áp dụng framework vào doanh nghiệp"],
+      "objections": ["Tôi cần bằng hay chỉ cần kiến thức", "CMA có áp dụng được ngay không"]
+    }
+  ],
+  "intents": [
+    { "intent": "CMA là gì? Chứng chỉ CMA Hoa Kỳ do tổ chức nào cấp?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F1", "F2"], "notes": "Dùng định nghĩa từ F1; nhấn CMA là quản trị nội bộ, không phải bằng kế toán thêm." },
+    { "intent": "IMA là tổ chức nào, CMA có được công nhận quốc tế và tại Việt Nam không?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F2", "F3", "cma/12-faq-sales-cma-v2.md"], "notes": "Công nhận 140+ quốc gia (IMA 2025). Tại VN tài liệu thừa nhận nhận thức thấp hơn ACCA, JD MNC ngày càng ghi CMA preferred (chưa có số liệu kiểm chứng)." },
+    { "intent": "Học CMA gồm những gì, Part 1 và Part 2 học nội dung nào?", "type": "Grouping", "funnel": "TOFU", "answerWith": ["F9", "F10"], "notes": "Dùng tỷ trọng syllabus IMA; kiểm tra lại mỗi mùa tuyển sinh." },
+    { "intent": "Kỳ thi CMA có cấu trúc thế nào (MCQ, CBQ, thời gian, điểm đỗ)?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F4", "F5", "F6", "F34"], "notes": "Nêu rõ thay đổi Essay sang CBQ từ May-Jun 2026." },
+    { "intent": "CBQ trong kỳ thi CMA là gì, khác Essay thế nào?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F34", "F4"], "notes": "FAQ C4 liệt kê 5 dạng (multiple-choice, fill-in-the-blank, hotspot, drag-and-drop, short-response), glossary liệt kê khác đôi chút." },
+    { "intent": "Một năm có mấy kỳ thi CMA, có thi lại được không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F7", "F8"], "notes": "Nhắc hạn 3 năm để đỗ cả 2 Part." },
+    { "intent": "Điều kiện thi CMA là gì, cần bằng gì và đăng ký IMA ra sao?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F15", "F16"], "notes": "F15 cần xác nhận trường hợp sinh viên đang học; không khẳng định chắc chắn eligibility của từng người." },
+    { "intent": "Chưa đủ 2 năm kinh nghiệm có thi CMA được không? Khi nào nhận danh vị?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F17", "F16"], "notes": "Thi trước, hoàn thành kinh nghiệm trong 7 năm sau khi đỗ." },
+    { "intent": "Duy trì danh vị CMA cần làm gì, CPE là gì?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F18"], "notes": "Phí thành viên IMA hàng năm chưa xác nhận." },
+    { "intent": "Học CMA mất bao lâu, bao nhiêu giờ mỗi tuần?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F11", "F12", "F13", "F14", "F8"], "notes": "Tài liệu mâu thuẫn 12-18 tháng và 6-9 tháng; ưu tiên 12-18 tháng nhưng cần xác nhận trước khi đăng." },
+    { "intent": "CMA có khó không, tỷ lệ đỗ bao nhiêu?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F29", "F30"], "notes": "Chỉ nêu dải pass rate toàn cầu; không nêu pass rate SAPP (chưa xác thực)." },
+    { "intent": "Học phí CMA tại SAPP là bao nhiêu?", "type": "Definition", "funnel": "BOFU", "answerWith": ["F19", "F20", "F21"], "notes": "Tài liệu cấm ghi giá cụ thể trong content marketing; chỉ dẫn về tư vấn 1:1. Số liệu mâu thuẫn." },
+    { "intent": "Tổng chi phí thi CMA gồm những khoản nào, lệ phí IMA là bao nhiêu?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F22", "F23", "F24", "F25"], "notes": "Lệ phí IMA do học viên tự nộp; cần xác nhận mức hiện hành trước khi đăng." },
+    { "intent": "CMA có trả góp không, trả góp 0% thế nào?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F26"], "notes": "Không nêu số tiền cụ thể trong content marketing." },
+    { "intent": "Thi trượt CMA thì sao, SAPP có bảo hành học lại không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F27", "F8"], "notes": "Luôn kèm điều kiện, không dùng cụm bảo hành 100%." },
+    { "intent": "Lương và vị trí sau khi có CMA, CMA có giúp tăng lương, thăng tiến không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F35", "F36", "F37", "F39", "F38"], "notes": "Chỉ dùng như ước tính thị trường có nguồn, không cam kết tăng lương; số liệu giữa các file mâu thuẫn." },
+    { "intent": "CMA khác ACCA ở điểm nào, nên chọn CMA hay ACCA?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cma/12-faq-sales-cma-v2.md", "cma/8-messaging-framework-cma-v2.md"], "notes": "So sánh theo domain, không dùng tốt hơn/thay thế." },
+    { "intent": "CMA khác CFA ở điểm nào, nên chọn cái nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cma/12-faq-sales-cma-v2.md"], "notes": "CMA: corporate finance/FP&A; CFA: đầu tư, thị trường vốn; CMA 2 Part, CFA 3 Level." },
+    { "intent": "CMA và CPA Việt Nam khác nhau thế nào, đã có CPA có cần CMA không?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cma/12-faq-sales-cma-v2.md", "cma/5-product-pricing-v2.md"], "notes": "Định vị là layer bổ sung; thời gian CPA VN 2-3 năm chỉ có trong pricing, chưa có nguồn." },
+    { "intent": "Học CMA ở SAPP khác Smart Train hay FTMS ở đâu?", "type": "Comparison", "funnel": "BOFU", "answerWith": ["cma/4-product-differentiation-v2.md"], "notes": "Không công kích đối thủ; thông tin đối thủ cần xác nhận mỗi quý và có chỗ mâu thuẫn." },
+    { "intent": "Tự học CMA bằng UWorld, Gleim, Becker có được không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["cma/4-product-differentiation-v2.md", "cma/12-faq-sales-cma-v2.md"], "notes": "Thừa nhận tự học khả thi với người tiếng Anh tốt, kỷ luật; điểm cần là luyện CBQ có chữa bài." },
+    { "intent": "Tiếng Anh yếu có học và thi CMA được không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F32", "F40", "F4"], "notes": "Kỳ thi bằng tiếng Anh; SAPP có tài liệu tiếng Việt hỗ trợ. Không dùng số 75% như thống kê chính thức." },
+    { "intent": "Nên học Recorded Online hay Blended/Hybrid?", "type": "Comparison", "funnel": "BOFU", "answerWith": ["F33", "F11", "F19", "F20"], "notes": "Qualify theo lịch làm việc cố định hay không và nhu cầu tương tác giảng viên." },
+    { "intent": "Sinh viên năm 3-4 có nên học CMA ngay không?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F17", "F15", "F23"], "notes": "Sinh viên năm 1-2 chưa deadline tuyển dụng thì chỉ nên định hướng." },
+    { "intent": "Ai chưa nên học CMA, CMA không phù hợp với ai?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["cma/6-icp-profile-cma-v4-0-1.md", "F15"], "notes": "Cơ sở: ICP v4.0 (buy-side/quỹ nên chọn CFA; A0 chưa sẵn sàng; A6 chỉ cần kiến thức). Không có tiêu chí loại trừ chính thức khác." },
+    { "intent": "Công ty có thể tài trợ học phí CMA không, cả team học CMA thế nào?", "type": "How-to", "funnel": "BOFU", "answerWith": ["cma/12-faq-sales-cma-v2.md", "cma/6-icp-profile-cma-v4-0-1.md"], "notes": "Corporate sponsorship cho cá nhân; mua cho cả team chuyển B2B Sales." },
+    { "intent": "Thi trượt một Part thì phải trả thêm bao nhiêu lệ phí thi lại?", "type": "Definition", "funnel": "BOFU", "answerWith": ["F41", "F27"], "notes": "Mức USD cần xác nhận lệ phí IMA hiện hành; sales script nói 10+ triệu, pricing ghi khoảng 11,1 triệu." },
+    { "intent": "Nên học và thi Part 1 hay Part 2 trước, thứ tự thi thế nào?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F9", "F10", "cma/2-product-curriculum-v2.md", "F7"], "notes": "Curriculum: 2 Part độc lập, thi thứ tự bất kỳ; FAQ D2: mỗi Part 3-6 tháng học. Gợi ý theo nền tảng (kế toán nên dồn Part 2, FP&A dồn Cost Management và Internal Controls) nằm ở curriculum mục 7." },
+    { "intent": "CMA hay MBA/Master in Finance cho người muốn lên Finance Manager?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cma/7-customer-journey-cma-v1.md", "F12"], "notes": "Journey chỉ nêu lập luận MBA dài hơn, đắt hơn, không focus corporate finance nội bộ, kèm số 6-9 tháng đang mâu thuẫn (F13); chưa có dữ liệu so sánh kiểm chứng." },
+    { "intent": "Lộ trình học CMA tại SAPP gồm các giai đoạn nào?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F31", "F11", "cma/2-product-curriculum-v2.md"], "notes": "4 giai đoạn: chuẩn bị đầu vào, học kiến thức chính thức, ôn thi và mock test, tư vấn chiến lược thi cử." }
+  ],
+  "comparisons": [
+    {
+      "vs": "ACCA",
+      "axes": [
+        { "axis": "Domain", "thisProduct": "Quản trị tài chính nội bộ: FP&A, management accounting, business partnering", "other": "Kỹ thuật kế toán tài chính: reporting, audit, tax, compliance" },
+        { "axis": "Số kỳ thi và thời gian", "thisProduct": "2 Part, 12-18 tháng", "other": "13+ môn, 3-5 năm (theo FAQ G2; chưa có nguồn gốc ngoài tài liệu)" },
+        { "axis": "Phù hợp với", "thisProduct": "FP&A Analyst, Finance Manager MNC, Controller", "other": "Kiểm toán viên, kế toán trưởng báo cáo ra ngoài" }
+      ],
+      "stance": "Hai credential đo hai chiều khác nhau, bổ sung cho nhau; không nói CMA tốt hơn hoặc thay thế ACCA.",
+      "quote": "ACCA chứng nhận kỹ thuật báo cáo. CMA chứng nhận năng lực quản trị nội bộ.",
+      "source": "cma/12-faq-sales-cma-v2.md"
+    },
+    {
+      "vs": "CFA",
+      "axes": [
+        { "axis": "Domain", "thisProduct": "Corporate finance, management accounting, FP&A trong doanh nghiệp", "other": "Investment management, portfolio, capital markets" },
+        { "axis": "Số kỳ thi", "thisProduct": "2 Part", "other": "3 Level" },
+        { "axis": "Phù hợp với", "thisProduct": "Finance Manager, FP&A, CFO trong doanh nghiệp", "other": "Fund manager, equity analyst, investment banking" }
+      ],
+      "stance": "Chọn theo mục tiêu: corporate finance chọn CMA, đầu tư/quản lý quỹ chọn CFA.",
+      "quote": "Nếu mục tiêu là Corporate Finance / Finance Manager trong doanh nghiệp — CMA. Nếu đang trong investment banking / asset management — CFA.",
+      "source": "cma/12-faq-sales-cma-v2.md"
+    },
+    {
+      "vs": "CPA Việt Nam",
+      "axes": [
+        { "axis": "Vai trò", "thisProduct": "Quản trị nội bộ và FP&A", "other": "Kỹ thuật báo cáo ra ngoài" }
+      ],
+      "stance": "Hai layer bổ trợ, không cạnh tranh; CMA là layer bổ sung cho người đã có CPA VN.",
+      "quote": "CPA VN = kỹ thuật báo cáo ra ngoài. CMA = quản trị nội bộ và FP&A. Hai layer bổ trợ, không cạnh tranh.",
+      "source": "cma/12-faq-sales-cma-v2.md"
+    },
+    {
+      "vs": "Smart Train (đơn vị đào tạo CMA)",
+      "axes": [
+        { "axis": "Cấp đối tác IMA", "thisProduct": "Gold", "other": "Platinum, duy nhất tại VN (theo differentiation)" },
+        { "axis": "Thâm niên", "thisProduct": "Năm thứ 4 trong phân khúc CMA", "other": "16 năm (differentiation) hoặc 14+ năm (FAQ), chưa thống nhất" },
+        { "axis": "Hình thức học", "thisProduct": "Recorded Online không lịch cố định, hoặc Blended/Hybrid", "other": "Hybrid Learning lớp cố định cuối tuần" },
+        { "axis": "Học phí gốc full 2 Part", "thisProduct": "66 triệu (theo differentiation)", "other": "63 triệu, sau ưu đãi ghi nhận khoảng 40,9 triệu (4/2026)" }
+      ],
+      "stance": "Thừa nhận thâm niên và cấp Platinum của họ; SAPP cạnh tranh bằng sự linh hoạt (Recorded Online), CBQ Practice Bank cập nhật 2026 và tài liệu tiếng Việt. Không nói xấu đối thủ.",
+      "quote": "Không cạnh tranh về thâm niên hay số lượng học viên. Cạnh tranh bằng tính linh hoạt tuyệt đối",
+      "source": "cma/4-product-differentiation-v2.md"
+    },
+    {
+      "vs": "FTMS Global (đơn vị đào tạo đa chứng chỉ)",
+      "axes": [
+        { "axis": "Cấp đối tác IMA", "thisProduct": "Gold", "other": "Silver Learning Partner" },
+        { "axis": "Tài liệu và mock test", "thisProduct": "12 mock test, 1.000+ trang tiếng Việt, không kèm tài liệu gốc", "other": "Tặng kèm Becker, unlimited practice test; không có tài liệu tiếng Việt (theo differentiation)" },
+        { "axis": "Học phí gốc", "thisProduct": "66 triệu", "other": "60-64 triệu (xác nhận nội bộ 6/2026)" }
+      ],
+      "stance": "FTMS phù hợp người muốn học nhiều chứng chỉ và tiếng Anh vững; SAPP khác ở Recorded Online và tài liệu tiếng Việt. Thông tin FTMS chỉ xác nhận nội bộ, content-pillars mô tả FTMS khác với differentiation (xem gaps).",
+      "quote": "FTMS là lựa chọn tốt với người muốn học nhiều chứng chỉ tại một chỗ và tiếng Anh chuyên ngành đã vững.",
+      "source": "cma/4-product-differentiation-v2.md"
+    },
+    {
+      "vs": "Tự học qua e-learning quốc tế (UWorld, Gleim, HOCK, Becker)",
+      "axes": [
+        { "axis": "Chi phí", "thisProduct": "Có học phí chương trình SAPP", "other": "Khoảng 500-1.500 USD, không kèm dịch vụ" },
+        { "axis": "Chữa bài CBQ và bảo hành", "thisProduct": "Có mock test, bảo hành học lại có điều kiện", "other": "Không có chữa bài CBQ có hướng dẫn, không có bảo hành" }
+      ],
+      "stance": "Tự học là lựa chọn hợp lý cho người tiếng Anh vững, kỷ luật tốt; rủi ro cao hơn với người chưa có kinh nghiệm thi chứng chỉ quốc tế, nhất là dạng CBQ mới.",
+      "quote": "Tự học qua UWorld hay Gleim là lựa chọn hợp lý với người tiếng Anh vững và kỷ luật tự học tốt",
+      "source": "cma/4-product-differentiation-v2.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "Con đường quốc tế ngắn nhất để nhân sự tài chính vượt trần kế toán kỹ thuật lên FP&A, Finance Business Partner, Finance Manager: 2 kỳ thi, hệ sinh thái học liệu thiết kế cho người đi làm bận rộn, Recorded Online, tài liệu tiếng Việt, đối tác IMA Gold. (Các câu so sánh cấp bậc kiểu cao nhất, duy nhất mâu thuẫn với dữ liệu Smart Train Platinum; không dùng.)",
+    "tagline": "Ngôn ngữ tài chính của những người ra quyết định. (Chờ Marketing Lead duyệt chính thức; phương án thay: CMA — Tư duy chiến lược. Số liệu thực chiến.)",
+    "pillars": [
+      { "name": "Đúng Chứng Chỉ", "summary": "CMA là credential quản trị tài chính nội bộ (FP&A, hoạch định, kiểm soát chi phí), khác layer với ACCA/CPA." },
+      { "name": "Đúng Hệ Thống", "summary": "Hệ sinh thái 150+ giờ video, 3.000+ câu luyện tập, 12 mock test, 40+ giờ revision, CBQ Practice Bank; tuyên bố pass rate cao hơn global cần xác thực." },
+      { "name": "Đúng Thời Điểm", "summary": "Thiết kế cho người đi làm: Recorded Online học theo lịch của người học; Blended/Hybrid cho người cần lịch cố định." },
+      { "name": "Đúng Kết Quả", "summary": "Dịch chuyển vị trí được mô tả bằng gap lương thị trường có nguồn và dải, không phải cam kết cá nhân." }
+    ],
+    "proofPoints": [
+      { "point": "SAPP là đối tác IMA cấp độ Vàng (không nói số 1 hay tốt nhất)", "quote": "Đối tác IMA cấp độ Vàng (Gold Partner) — ghi nhận năng lực triển khai chương trình theo chuẩn quốc tế", "source": "cma/1-product-overview-cma-v2.md" },
+      { "point": "IMA được công nhận tại 140+ quốc gia (IMA Global Recognition 2025)", "quote": "Được công nhận tại 140+ quốc gia", "source": "cma/1-product-overview-cma-v2.md" },
+      { "point": "Hệ sinh thái học liệu SAPP: 150+ giờ video, 3.000+ câu, 12 mock test, 40+ giờ revision", "quote": "bài giảng chính thức (150+ giờ video), hệ thống luyện tập (3.000+ câu hỏi), mock test (12 bài), revision (40+ giờ)", "source": "cma/1-product-overview-cma-v2.md" },
+      { "point": "62% CMA cho biết chứng chỉ tăng thu nhập (IMA 2023 Global Salary Survey)", "quote": "CMAs cho biết chứng chỉ tăng thu nhập | 62%", "source": "cma/3-product-outcomes-v2.md" },
+      { "point": "FP&A là vị trí tăng lương nhanh nhất khối tài chính doanh nghiệp VN: 20-25% mỗi năm (Robert Walters và Navigos 2025)", "quote": "FP&A — tốc độ tăng lương nhanh nhất khối TC doanh nghiệp VN | 20–25%/năm", "source": "cma/3-product-outcomes-v2.md" }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Xưng anh/chị, không dùng bạn",
+      "Đồng hành, thực chiến, trung thực, tôn trọng kinh nghiệm người đọc",
+      "Nói bằng ngôn ngữ người đi làm: JD, FP&A, MNC, mock test, pass rate",
+      "Thừa nhận rào cản thật (tiếng Anh, thời gian, ngân sách) rồi đưa giải pháp cụ thể ngay",
+      "Dùng số liệu cụ thể kèm nguồn và dải thay vì tính từ trống rỗng",
+      "Gọi là chương trình, lộ trình, credential",
+      "Với P3/P4 bận: đưa demo Recorded Online trước khi nói nội dung chương trình",
+      "Khi nghe tôi cần suy nghĩ thêm: hỏi blocker cụ thể (tiếng Anh, thời gian, học phí, khả năng thi, fit) thay vì pitch thêm",
+      "Kết bằng next step cụ thể và có thời hạn thật (cohort, ngày giữ chỗ)"
+    ],
+    "dont": [
+      "Giải thích FP&A là gì hay tại sao credential quan trọng với người đã có kinh nghiệm",
+      "Dùng rất, vô cùng, cực kỳ, bộc lộ toàn bộ tiềm năng",
+      "Hứa kết quả không đảm bảo, tạo urgency giả",
+      "Gọi là khóa học, học nhanh học dễ, ai cũng có thể học",
+      "So sánh tốt hơn ACCA/CFA, nói xấu đối thủ",
+      "Pitch chương trình trước khi qualify; dùng ROI lương cho sinh viên (nói về lợi thế CV khi vào Big4/FDI)",
+      "Dùng cụm ACCA không đủ, ACCA chỉ là kỹ thuật, CMA cao cấp hơn ACCA",
+      "Dùng alumni story hoặc số liệu SAPP chưa xác nhận"
+    ],
+    "notes": "Tài liệu tone-and-voice (v1.0, 16/06/2026) có trạng thái Pending sign-off. Tone theo kênh: Facebook Ads direct và benefit-first; LinkedIn professional và insight-led; email cá nhân hóa, một điểm chính mỗi email; sales dạng peer diagnostic, hỏi nhiều hơn nói. Với blog SEO, ưu tiên phong cách Facebook post dài hoặc LinkedIn article (conversational/insight-led)."
+  },
+  "compliance": {
+    "mustSay": [
+      "Bảo hành học lại luôn kèm đủ điều kiện (80% buổi học, hoàn thành khảo thí, dự thi trong 3 tháng, mock test từ 72/100)",
+      "Số liệu thị trường và lương luôn kèm nguồn, năm và dải; nêu là ước tính khi dịch chuyển thành công",
+      "Pass rate toàn cầu luôn dùng dải (35-45% Part 1, 50-55% Part 2)",
+      "Lệ phí IMA do học viên tự nộp, tách khỏi học phí SAPP",
+      "Mức phí ARCP hiệu lực đến 30/6/2027 (nếu nhắc ARCP)"
+    ],
+    "mustNotSay": [
+      "Cam kết đỗ thi, cam kết lên Finance Manager, hứa mức tăng lương cụ thể",
+      "Bảo hành 100% không kèm điều kiện",
+      "Giá học phí cụ thể trong content marketing chính thức",
+      "CMA tốt hơn/thay thế ACCA, CPA, CFA",
+      "Nói xấu Smart Train, FTMS hoặc đối thủ nào bằng tên",
+      "Ai cũng có thể học; gọi là khóa học; dùng bạn",
+      "Urgency giả (còn X slot, ưu đãi hết hôm nay) khi không thật",
+      "Pass rate tuyệt đối của SAPP; số liệu thăng tiến/tăng thu nhập của alumni SAPP",
+      "Cross-sell sản phẩm SAPP khác trong content CMA",
+      "Gọi SAPP là số 1/tốt nhất/cấp cao nhất"
+    ],
+    "disclaimers": [
+      "Gap lương là ước tính khi dịch chuyển vị trí thành công, không phải tăng lương tại chỗ và không phải cam kết",
+      "Pass rate toàn cầu dao động theo kỳ thi",
+      "Học phí SAPP và lệ phí IMA là hai khoản riêng",
+      "Điều kiện thi và danh vị theo quy định IMA; xác nhận trên ima.org"
+    ],
+    "rules": [
+      { "rule": "Không viết giá học phí cụ thể trong content marketing chính thức", "quote": "Không viết giá học phí cụ thể trong content marketing chính thức", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không hứa hẹn kết quả cụ thể không thể đảm bảo", "quote": "Không hứa hẹn kết quả cụ thể không thể đảm bảo", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không so sánh trực tiếp CMA với ACCA/CPA/CFA theo kiểu tốt hơn", "quote": "Không so sánh trực tiếp CMA với ACCA / CPA / CFA theo kiểu tốt hơn", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không viết ai cũng có thể học", "quote": "Không viết ai cũng có thể học", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không gọi là khóa học", "quote": "Không gọi là khóa học", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không tạo urgency giả", "quote": "Không tạo urgency giả", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Luôn xưng anh/chị, không dùng bạn", "quote": "Luôn xưng anh/chị — không bạn", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không nói xấu Smart Train", "quote": "Không nói xấu Smart Train", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không cross-sell sản phẩm SAPP khác trong content CMA", "quote": "Không cross-sell sản phẩm SAPP khác trong content CMA", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không nói bảo hành 100% không kèm điều kiện", "quote": "Nói bảo hành 100% không kèm điều kiện", "source": "cma/8-messaging-framework-cma-v2.md" },
+      { "rule": "Không nói CMA tốt hơn ACCA hoặc thay thế ACCA", "quote": "Không được nói CMA tốt hơn ACCA", "source": "cma/12-faq-sales-cma-v2.md" },
+      { "rule": "Không công bố pass rate tuyệt đối của SAPP khi chưa có dữ liệu cohort đủ cỡ mẫu", "quote": "Không công bố pass rate tuyệt đối của SAPP cho đến khi có dữ liệu cohort đủ cỡ mẫu.", "source": "cma/3-product-outcomes-v2.md" },
+      { "rule": "Luôn nêu dải khi nói pass rate toàn cầu", "quote": "Luôn nêu dải (35–45% / 50–55%) khi so sánh với global.", "source": "cma/3-product-outcomes-v2.md" },
+      { "rule": "Số liệu lương thị trường dùng dưới dạng ước tính kỳ vọng có nguồn", "quote": "Phần A (dữ liệu thị trường) được phép dùng trong tư vấn với điều kiện ghi rõ nguồn và dùng dưới dạng ước tính kỳ vọng, không phải cam kết.", "source": "cma/3-product-outcomes-v2.md" },
+      { "rule": "Số liệu thị trường phải kèm nguồn và qualifier", "quote": "Số liệu thị trường phải kèm nguồn và qualifier", "source": "cma/9-content-pillars-v2-1.md" },
+      { "rule": "Không giảm giá ngoài chính sách để chốt deal", "quote": "Không giảm giá ngoài chính sách để chốt deal", "source": "cma/5-product-pricing-v2.md" },
+      { "rule": "Không xác nhận chắc chắn eligibility qua chat/email khi chưa nghe đủ thông tin", "quote": "Không được xác nhận eligibility chắc chắn qua chat/email trước khi nghe đủ thông tin thực tế", "source": "cma/12-faq-sales-cma-v2.md" },
+      { "rule": "Không dùng cụm ACCA không đủ, ACCA chỉ là kỹ thuật, CMA cao cấp hơn ACCA", "quote": "Cụm từ tuyệt đối không dùng: ACCA không đủ, ACCA chỉ là kỹ thuật, CMA cao cấp hơn ACCA.", "source": "cma/11-objection-library-cma-v2.md" },
+      { "rule": "Không dùng alumni story chưa được xác nhận; thay bằng dữ liệu thị trường có nguồn", "quote": "Không dùng alumni story chưa được xác nhận.", "source": "cma/9-content-pillars-v2-1.md" },
+      { "rule": "Không gọi IMA Gold Partner là số 1 hay tốt nhất", "quote": "không nói số 1 hay tốt nhất", "source": "cma/8-messaging-framework-cma-v2.md" }
+    ]
+  },
+  "visual": {
+    "palette": [],
+    "style": "",
+    "imagery": [],
+    "avoid": [],
+    "typography": "",
+    "source": ""
+  },
+  "related": [
+    { "product": "ACCA", "relation": "Hay bị so sánh; tài liệu định vị hai credential khác layer, bổ sung cho nhau (ACCA kỹ thuật/báo cáo, CMA quản trị nội bộ)." },
+    { "product": "CFA", "relation": "Hay bị so sánh ở nhóm sinh viên/fresher; CFA hướng đầu tư, quản lý quỹ. Lead có đích đến buy-side được chuyển sang tư vấn CFA (làn 4b)." },
+    { "product": "CGMA", "relation": "ICP v4.0 nhắc CGMA là lựa chọn entry cho nhóm A5 khi nền tảng quản lý vững." }
+  ],
+  "docIndex": [
+    { "file": "cma/1-product-overview-cma-v2.md", "docType": "Tổng quan sản phẩm", "covers": ["Định nghĩa CMA/IMA", "Tagline, pitch, positioning", "4 nhóm ICP P1-P4", "Proof points cốt lõi", "Hệ sinh thái học liệu"], "useFor": ["research", "writer", "fact_check"] },
+    { "file": "cma/2-product-curriculum-v2.md", "docType": "Chương trình và quy chế thi", "covers": ["Syllabus Part 1/2", "Điều kiện thi và nhận danh vị", "Quy chế thi, CBQ", "Cấu trúc đào tạo SAPP", "Chính sách bảo lưu/bảo hành"], "useFor": ["research", "content_gap", "fact_check", "writer", "seo_qa"] },
+    { "file": "cma/3-product-outcomes-v2.md", "docType": "Kết quả đầu ra", "covers": ["Kỹ năng đầu ra", "Gap lương thị trường VN", "IMA Global Salary Survey", "Pass rate", "Timeline kết quả", "CPE"], "useFor": ["research", "fact_check", "writer", "seo_qa"] },
+    { "file": "cma/4-product-differentiation-v2.md", "docType": "Phân tích cạnh tranh", "covers": ["So sánh Smart Train, FTMS, tự học", "Điểm yếu của SAPP", "3 điểm khác biệt"], "useFor": ["competitor", "content_gap", "writer"] },
+    { "file": "cma/5-product-pricing-v2.md", "docType": "Học phí và chính sách", "covers": ["Lệ phí IMA (ARCP)", "Học phí SAPP", "Payment plan", "Bảo lưu, hoàn tiền, bảo hành", "ROI"], "useFor": ["fact_check", "seo_qa", "writer"] },
+    { "file": "cma/6-icp-profile-cma-v4-0-1.md", "docType": "ICP, 7 hình mẫu A0-A6", "covers": ["Chân dung, pain, trigger, friction", "Ranh giới giữa hình mẫu", "Bối cảnh vĩ mô (IFRS, AI, FDI)"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "cma/7-customer-journey-cma-v1.md", "docType": "Hành trình khách hàng", "covers": ["5 giai đoạn nhận thức", "Điểm rò rỉ funnel"], "useFor": ["research", "content_gap"] },
+    { "file": "cma/8-messaging-framework-cma-v2.md", "docType": "Khung thông điệp và guard rail", "covers": ["Core message, 4 pillar", "Proof Point Library", "Guard Rails 3 lớp"], "useFor": ["writer", "seo_qa", "fact_check"] },
+    { "file": "cma/9-content-pillars-v2-1.md", "docType": "Chiến lược nội dung", "covers": ["5 trụ nội dung", "Cluster chủ đề", "Ma trận kênh", "Checklist QC"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "cma/10-sales-script-framework-cma-v2.md", "docType": "Kịch bản tư vấn", "covers": ["Quy trình advisory 4 bước", "Câu hỏi qualify"], "useFor": ["content_gap"] },
+    { "file": "cma/11-objection-library-cma-v2.md", "docType": "Thư viện xử lý objection", "covers": ["Objection theo ICP", "Competitive objections", "Điểm rò rỉ funnel"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "cma/12-faq-sales-cma-v2.md", "docType": "FAQ Sales", "covers": ["CMA là gì, điều kiện, kỳ thi", "Học phí, ưu đãi, chính sách", "So sánh ACCA/CFA/Smart Train"], "useFor": ["research", "competitor", "fact_check", "writer"] },
+    { "file": "cma/13-tone-and-voice.md", "docType": "Giọng văn", "covers": ["Brand personality", "Từ nên dùng và tránh", "Xử lý barrier tiếng Anh", "Guard Rails ngôn ngữ"], "useFor": ["writer", "seo_qa"] }
+  ],
+  "gaps": [
+    "Mâu thuẫn thời gian hoàn thành: 12-18 tháng (curriculum, FAQ, pricing, messaging) so với 6-9 tháng (product-overview câu 3, customer-journey); timeline outcomes ghi Part 1 sau 3-5 tháng, FAQ D2/H2 ghi 3-6 tháng mỗi Part.",
+    "Mâu thuẫn học phí gốc: pricing bảng ghi RO 46 triệu và BL/HL 66 triệu; FAQ E1, pricing §3 và differentiation ghi 66 triệu cho Full 2 Part (cả hai hình thức). Học phí sau ưu đãi: 30-32 và 40-44 triệu (pricing) so với 30-45 triệu (differentiation); mọi giá đều bị cấm đăng trong content marketing.",
+    "Mâu thuẫn thâm niên Smart Train: 16 năm (differentiation) so với 14+ năm (FAQ G1, objection §8.1, guard rail GR-BV-02). Messaging nói Gold là cấp cao nhất trong phân khúc trong khi Smart Train là Platinum; product-overview gọi SAPP là duy nhất tại VN là đối tác Gold. Không dùng câu so sánh cấp bậc kiểu cao nhất hoặc duy nhất.",
+    "Mâu thuẫn số liệu lương cho cùng vị trí: outcomes/pricing (kế toán tổng hợp 10-20 triệu, FP&A FDI 30-50, KTT SME 30-50, Finance Manager 70-100) so với FAQ E2 (FP&A 20-35, Finance Manager 40-70, gap +8-15/+15-30), objection-library (kế toán 15-25, FP&A 25-40, FM 40-70), tone-and-voice (KTT SME 15-25, FM 55-100) và sales-script (gap 15-60). Chưa có số nào đã kiểm chứng độc lập.",
+    "Mâu thuẫn mô tả đối thủ: differentiation nói FTMS có Becker unlimited mock test và Becker cũng được SAPP dùng trong LMS (kịch bản D) nhưng cũng nói SAPP không kèm tài liệu gốc; content-pillars mô tả FTMS chỉ 1 mock test không chữa bài và Smart Train không có LMS/video. Thông tin đối thủ cần xác nhận mỗi quý.",
+    "Pass rate SAPP: PP-03 ghi cao hơn global 15-30% từ dữ liệu nội bộ, trong khi FAQ D3 và product-overview nói đây là dự kiến, chưa xác thực. Không rõ là điểm phần trăm hay tương đối. Chưa có pass rate tuyệt đối của SAPP.",
+    "Chưa có dữ liệu alumni SAPP (thăng tiến, tăng thu nhập, chức danh sau CMA, hoàn vốn): tất cả chờ cohort đầu tiên. Số liệu lương hiện là dữ liệu thị trường của Adecco/Robert Walters/Navigos và IMA, không phải kết quả học viên SAPP.",
+    "Điều kiện thi: curriculum chỉ nêu bằng đại học hoặc chứng chỉ thay thế; ICP v4.0 và FAQ B4 nói sinh viên đang trong quá trình lấy bằng vẫn đủ điều kiện. Cần IMA xác nhận trước khi viết về sinh viên chưa tốt nghiệp.",
+    "Lệ phí IMA: pricing có bảng USD chi tiết (ARCP đến 30/6/2027) nhưng FAQ D5/E1 và phụ lục ghi các mức là CẦN XÁC NHẬN; phí thành viên IMA hàng năm sau năm đầu chưa có; điểm đỗ 360/500, syllabus, CBQ, cửa sổ thi năm hiện hành cần xác nhận mỗi mùa.",
+    "Chưa có: học phí Part lẻ; tỷ lệ phân kỳ nội bộ; lịch khai giảng/cohort và số slot; ưu đãi đang áp dụng; chính sách hoàn tiền (pricing có chính sách, FAQ F3 yêu cầu xác nhận với Finance/Legal).",
+    "Chưa có: thông tin giảng viên cụ thể (chỉ mô tả chung chuyên gia tài chính theo SOP SAPP), tên/bằng cấp/kinh nghiệm; cơ chế chữa bài 1-on-1 và điều kiện 80% số buổi với Recorded Online (FAQ D4 chỉ nói tương đương hoàn thành đủ module).",
+    "Hai hệ phân khúc song song: P1-P4 (overview, messaging, FAQ, objection, tone, content-pillars, ghi ICP v3.0) và A0-A6 (ICP v4.0, 07/2026); các file khác chưa đồng bộ v4.0. Tỷ lệ học viên lo tiếng Anh ghi 75%+ ở nhiều file, 70%+ ở messaging S2 và customer-journey, chưa có dữ liệu xác nhận.",
+    "Số liệu tự nêu chưa có nguồn trong tài liệu: ACCA 13+ môn và 3-5 năm, CPA VN 2-3 năm, JD MNC ghi CMA preferred (không có thống kê); các tuyên bố này chỉ dùng khi có nguồn ngoài.",
+    "Trạng thái duyệt: tất cả file ghi Reviewed by chờ sign-off; tagline và positioning cần Marketing Lead duyệt; tone-and-voice Pending sign-off. Tài liệu có ngày 06-07/2026, điểm cần cập nhật định kỳ (quý/cohort) chưa rõ đã thực hiện chưa.",
+    "Chưa có nhận diện hình ảnh riêng cho CMA (bảng màu, phong cách, typography); knowledge/_shared/quy-chuan-hinh-anh.md chỉ nêu quy chuẩn kích thước/định dạng ảnh website (ví dụ ảnh blog 3:2, 1200*800px, WebP/JPG, dưới 150kb), không có nhận diện CMA nên để trống mục visual.",
+    "Lịch tháng không khớp: content-pillars ghi các tháng Jan, Apr, Jul, Oct và messaging phụ lục C ghi Feb, May, Aug, Nov, trong khi curriculum ghi cửa sổ Jan-Feb, May-Jun, Sep-Oct (F42).",
+    "Objection-library OBJ-04 ghi nhận ACMA/CGMA designation sau khi thi CMA (F43), nghi nhầm template CGMA. OBJ-02 ghi gap 10-15 triệu và hoàn vốn 2-3 tháng, pricing ghi hoàn vốn khoảng 4 tháng với mức tăng tối thiểu 15 triệu; sales-script ghi gap KTT sang FM là 30-60 triệu (outcomes: 40-70).",
+    "Content-pillars mô tả IMA là hiệp hội lớn nhất thế giới trong khi các file khác ghi hàng đầu thế giới; chưa có nguồn cho lớn nhất. Journey ghi hơn 70% học viên lo tiếng Anh (F40).",
+    "Mức độ CBQ phải viết hay không: objection-library và FAQ nói có cấu trúc, không tự luận mở; differentiation nói lý luận được chấm điểm; FAQ liệt kê dạng short-response (F44).",
+    "Customer-journey và sales-script có số liệu thời gian chốt (P1 4-8 tuần, P2 6-10 tuần, P3 4-8 tuần, P4 2-4 tuần; budget 40/35/15/10% theo ICP) đều là ước tính nội bộ chưa có dữ liệu cohort; offer có testimonial alumni (P1-DEC-04...) chưa kích hoạt được vì chưa có alumni; Career Assessment tool, demo LMS video và template corporate sponsorship còn là việc cần làm (action items), chưa xác nhận đã có."
+  ]
+}

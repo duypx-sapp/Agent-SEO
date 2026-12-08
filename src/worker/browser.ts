@@ -1,5 +1,6 @@
 import { chromium, type BrowserContext, type Page } from "playwright";
 import path from "node:path";
+import { NeedsHuman } from "@/lib/errors";
 
 let ctx: BrowserContext | null = null;
 
@@ -37,7 +38,7 @@ export async function withPage<T>(fn: (p: Page) => Promise<T>): Promise<T> {
   }
 }
 
-export class NeedsHuman extends Error {}
+export { NeedsHuman };
 
 /** Human-in-the-loop: nếu `ready()` chưa đúng (cần đăng nhập, captcha...), giữ tab mở và chờ người xử lý. */
 export async function waitForHuman(

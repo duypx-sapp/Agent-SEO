@@ -4,13 +4,13 @@ import { Artifact, Claim, Job, QAReview, Topic } from "@/lib/models";
 import { plain } from "@/lib/project";
 import { sanitizeHtml } from "@/lib/sanitize";
 import { MAX_QA_ROUNDS } from "@/lib/pipeline";
-import { ActionButton, AutoRefresh, Badge } from "@/components/ui";
+import { ActionButton, AutoRefresh, Badge, CategoryPicker } from "@/components/ui";
 
 export const dynamic = "force-dynamic";
 
 const STEPS: [string, string][] = [
   ["research", "Research"], ["competitor", "Competitor"], ["content_gap", "Content Gap"],
-  ["fact_check", "Fact Check"], ["writer", "Writer"], ["seo_qa", "SEO QA"],
+  ["fact_check", "Fact Check"], ["writer", "Writer"], ["seo_qa", "SEO QA"], ["enrich", "Audit Post (làm giàu)"],
 ];
 
 export default async function TopicPage({ params }: { params: Promise<{ id: string }> }) {
@@ -29,6 +29,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
   const t = plain(topic);
   const draft = [...artifacts].reverse().find((a: any) => a.type === "draft");
   const others = artifacts.filter((a: any) => a.type !== "draft");
+  const enrichment: any = [...artifacts].reverse().find((a: any) => a.type === "enrichment")?.payload;
   const stageIdx = STEPS.findIndex(([k]) => k === t.stage);
 
   return (
@@ -36,6 +37,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
       <AutoRefresh />
       <div>
         <h1 className="text-xl font-bold">{t.keyword}</h1>
+        <div className="mt-2"><CategoryPicker topicId={id} value={t.category} /></div>
         <div className="mt-1 flex items-center gap-2 text-sm"><Badge s={t.status} /><span>giai đoạn: <b>{t.stage}</b></span><span>vòng QA: {t.qaRound}/{MAX_QA_ROUNDS}</span>{t.publishedUrl && <a className="text-indigo-700 underline" href={t.publishedUrl}>{t.publishedUrl}</a>}</div>
       </div>
 
@@ -48,18 +50,50 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
         ))}
       </div>
 
-      {t.status === "needs_human" && (
-        <div className="rounded border border-orange-300 bg-orange-50 p-3 text-sm">
-          Cần người xem: SEO QA đã reject {MAX_QA_ROUNDS} vòng (hoặc worker đang chờ thao tác trình duyệt). Xem lý do bên dưới, sửa Brand Knowledge/yêu cầu nếu cần rồi{" "}
-          <ActionButton url={`/api/topics/${id}/action`} body={{ action: "resume" }}>cho Writer viết lại</ActionButton>
-        </div>
-      )}
+      {(t.status === "needs_human" || t.status === "failed") && (() => {
+        const last = jobs[0];
+        const jobProblem = last && (last.status === "needs_human" || last.status === "failed");
+        const stepKey = last.agent === "post_audit" ? "enrich" : last.agent;
+        const canRerun = jobProblem && STEPS.some(([k]) => k === stepKey);
+        return (
+          <div className="rounded border border-orange-300 bg-orange-50 p-3 text-sm">
+            {jobProblem ? (
+              <>
+                <b>Bước “{last.agent}” {last.status === "failed" ? "bị lỗi" : "đang chờ bạn thao tác"}:</b> {last.error || "không rõ lý do"}.
+                <p className="mt-1 text-xs text-slate-600">
+                  “Cần thao tác tay / đăng nhập / captcha” thường do worker chạy chế độ Playwright. Dùng <code>npm run worker:chrome</code> + <code>claude --chrome</code> → <code>/seo-worker</code>, rồi chạy lại bước này.
+                </p>
+                {canRerun && <div className="mt-2 flex flex-wrap items-center gap-2"><ActionButton url={`/api/topics/${id}/action`} body={{ action: "run", agent: stepKey }}>Chạy lại bước {stepKey}</ActionButton>{stepKey === "enrich" && <ActionButton className="!bg-slate-600" url={`/api/topics/${id}/action`} body={{ action: "skip_enrich" }} confirm="Bỏ qua làm giàu và dùng bản đã được SEO QA duyệt lượt 1?">Bỏ qua làm giàu</ActionButton>}</div>}
+              </>
+            ) : (
+              <>
+                SEO QA đã reject {MAX_QA_ROUNDS} vòng. Xem lý do bên dưới, sửa Brand Knowledge/yêu cầu nếu cần rồi{" "}
+                <ActionButton url={`/api/topics/${id}/action`} body={{ action: "resume" }}>cho Writer viết lại</ActionButton>
+              </>
+            )}
+          </div>
+        );
+      })()}
       {t.stage === "ready_to_publish" && (
         <div className="rounded border border-green-300 bg-green-50 p-3 text-sm">
-          SEO QA đã duyệt. <ActionButton url={`/api/topics/${id}/action`} body={{ action: "publish" }} confirm="Đăng bài lên WordPress ngay?">Đăng lên WordPress</ActionButton>
+          SEO QA đã duyệt. {t.category ? <ActionButton url={`/api/topics/${id}/action`} body={{ action: "publish" }} confirm="Đăng bài lên WordPress ngay?">Đăng lên WordPress</ActionButton> : <b className="text-red-600">Chọn danh mục blog ở đầu trang trước khi đăng.</b>}
         </div>
       )}
 
+      {enrichment && (
+        <section className="rounded border bg-white p-3 text-sm">
+          <h2 className="mb-1 font-semibold">Làm giàu (Audit Post)</h2>
+          <p className="text-xs text-slate-600">
+            {enrichment.stats?.wordsBefore} → <b>{enrichment.stats?.wordsAfter}</b> từ · {enrichment.stats?.h2} H2 · {enrichment.stats?.tables} bảng · {enrichment.stats?.internalLinks} link nội bộ · {enrichment.stats?.externalLinks} link nguồn · {enrichment.sources?.length ?? 0} nguồn · công cụ nghiên cứu: {enrichment.engine || "—"}
+          </p>
+          {!!enrichment.warnings?.length && <ul className="mt-2 list-disc rounded bg-amber-50 p-2 pl-6 text-xs text-amber-800">{enrichment.warnings.map((w: string, i: number) => <li key={i}>{w}</li>)}</ul>}
+          {!!enrichment.needsHuman?.length && <div className="mt-2 text-xs"><b>Cần đội SAPP bổ sung:</b><ul className="list-disc pl-6">{enrichment.needsHuman.map((w: string, i: number) => <li key={i}>{w}</li>)}</ul></div>}
+          <details className="mt-2 text-xs"><summary className="cursor-pointer">Bản đồ intent ({enrichment.intents?.length ?? 0}) và nguồn đã dùng ({enrichment.sources?.length ?? 0})</summary>
+            <ul className="mt-1 list-disc pl-6">{(enrichment.intents || []).map((x: any, i: number) => <li key={i}>[{x.type}] {x.intent} — <b>{x.coverage}</b>{x.where ? ` (${x.where})` : ""}</li>)}</ul>
+            <ul className="mt-1 list-disc pl-6">{(enrichment.sources || []).map((s: any) => <li key={s.id}>{s.id}: <a className="text-indigo-700 underline" href={s.url}>{s.title || s.url}</a> · {s.publisher} · {s.date} · {s.type} · <b>{s.status}</b></li>)}</ul>
+          </details>
+        </section>
+      )}
       {draft && (
         <section>
           <h2 className="mb-1 font-semibold">Bản nháp mới nhất ({draft.payload.wordCount} từ)</h2>

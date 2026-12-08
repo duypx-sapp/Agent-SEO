@@ -5,3 +5,6 @@ node_modules
 *.tsbuildinfo
 .dev.log
 .worker.log
+.bridge
+*.log
+.e2e*

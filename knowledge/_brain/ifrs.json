@@ -1,0 +1,694 @@
+{
+  "product": "ifrs",
+  "label": "IFRS",
+  "version": "IFRS DNA v1.1 (06/2026); outline mẫu x-outline-ifrs-3/3-new/5/6 và prompt Gemini v1.1 (không ghi ngày)",
+  "builtFrom": [
+    "ifrs/1-product-overview-ifrs-v1-1.md",
+    "ifrs/2-product-curriculum-ifrs-v1-1.md",
+    "ifrs/3-product-outcomes-ifrs-v1-1.md",
+    "ifrs/4-product-differentiation-ifrs-v1-1.md",
+    "ifrs/5-product-pricing-ifrs-v1-1.md",
+    "ifrs/6-icp-profile-ifrs-v1-1.md",
+    "ifrs/7-customer-journey-ifrs-v1-1.md",
+    "ifrs/8-messaging-framework-ifrs-v1-1.md",
+    "ifrs/9-content-pillars-ifrs-v1-1.md",
+    "ifrs/10-sales-script-framework-ifrs-v1-1.md",
+    "ifrs/11-objection-library-ifrs-v1-1.md",
+    "ifrs/12-faq-sales-ifrs-v1-1.md",
+    "ifrs/13-tone-and-voice-ifrs-v1-1.md",
+    "ifrs/x-outline-ifrs-3.md",
+    "ifrs/x-outline-ifrs-3-new.md",
+    "ifrs/x-outline-ifrs-5.md",
+    "ifrs/x-outline-ifrs-6.md",
+    "ifrs/x-prompt-gemini-semantic-ifrs.md",
+    "_shared/quy-chuan-hinh-anh.md"
+  ],
+  "identity": {
+    "oneLiner": "IFRS Transition Leader: lộ trình ba chặng CertIFR → VAS to IFRS → DipIFR giúp kế toán trưởng và nhân sự tài chính nhiều kinh nghiệm chuyển từ tư duy VAS sang làm chủ IFRS và dẫn dắt chuyển đổi.",
+    "whatItIs": "Lộ trình đào tạo IFRS của SAPP Academy (thuộc ACCA BU), đi theo tiến trình Biết → Ứng dụng → Xét đoán: CertIFR (nền tảng, chứng nhận ACCA), VAS to IFRS (khóa chuyển đổi do SAPP thiết kế, không cấp chứng chỉ, kết thúc bằng thực hành chuyển đổi BCTC hoàn chỉnh), DipIFR (xét đoán chuyên môn, thi viết ACCA). 'IFRS Transition Leader' là tên định vị của lộ trình, không phải tên chứng chỉ.",
+    "awardingBody": "ACCA cấp CertIFR và DipIFR; chuẩn mực IFRS do IASB (trực thuộc IFRS Foundation) ban hành. VAS to IFRS là khóa của SAPP, không gắn chứng chỉ ACCA.",
+    "audience": [
+      "P1: Kế toán trưởng / Trưởng phòng kế toán đang tại vị, người ký BCTC tại DN FDI, niêm yết hoặc DN lớn (ưu tiên chính)",
+      "P2: Kế toán tổng hợp / chuyên viên tài chính nhiều năm kinh nghiệm, chưa ở vị trí ký báo cáo (thứ cấp)",
+      "P3: Kiểm toán viên, nhân sự tư vấn, người nhắm chuyển sang DN FDI (mở rộng)"
+    ],
+    "notFor": [
+      "Người chưa có nền IFRS mà muốn vào thẳng DipIFR: tài liệu khuyến nghị đi CertIFR rồi VAS to IFRS trước vì DipIFR là kỳ thi viết khó, dễ trượt",
+      "Tài liệu không mô tả nhóm 'không nên học' nào khác; vai trò 'cầu nối cho sinh viên' của IFRS dùng ICP/CTA/KPI riêng, không thuộc sản phẩm doanh thu này"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "topic": "positioning",
+      "statement": "Câu mô tả 1 câu của sản phẩm: lộ trình ba chặng cho kế toán trưởng và nhân sự tài chính nhiều kinh nghiệm chuyển từ tư duy VAS sang làm chủ IFRS.",
+      "quote": "IFRS Transition Leader là lộ trình ba chặng giúp kế toán trưởng và nhân sự tài chính nhiều kinh nghiệm chuyển từ tư duy VAS sang làm chủ IFRS",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F2",
+      "topic": "positioning",
+      "statement": "Không có chứng chỉ tên 'IFRS Transition Leader'; đây là tên định vị lộ trình, khi tư vấn vẫn gọi đúng tên từng khóa.",
+      "quote": "không có chứng chỉ tên đó",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F3",
+      "topic": "curriculum",
+      "statement": "Ba chặng thiết kế liền mạch theo tiến trình Biết (CertIFR) → Ứng dụng (VAS to IFRS) → Xét đoán (DipIFR); là ba tầng năng lực, không phải ba lựa chọn thay thế.",
+      "quote": "là một lộ trình ba chặng được thiết kế liền mạch theo tiến trình Biết → Ứng dụng → Xét đoán",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F4",
+      "topic": "other",
+      "statement": "CertIFR và DipIFR do ACCA (Anh Quốc) cấp.",
+      "quote": "Cả hai do ACCA (Anh Quốc) cấp.",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F5",
+      "topic": "duration",
+      "statement": "CertIFR tại SAPP: 21 buổi, 64.5 giờ.",
+      "quote": "21 buổi × 3 giờ + các bài kiểm tra = 64.5 giờ.",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F6",
+      "topic": "duration",
+      "statement": "VAS to IFRS tại SAPP: 8 buổi, 24 giờ.",
+      "quote": "8 buổi × 3 giờ = 24 giờ.",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F7",
+      "topic": "duration",
+      "statement": "DipIFR tại SAPP: 30 buổi, 90 giờ, gồm 6 buổi revision.",
+      "quote": "30 buổi × 3 giờ = 90 giờ (bao gồm 6 buổi revision",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F8",
+      "topic": "duration",
+      "statement": "Tổng combo full (3 khóa) là 178,5 giờ đào tạo. Tài liệu DNA không nêu thời gian lịch (tháng) của toàn lộ trình.",
+      "quote": "Tổng lộ trình combo full: 178,5 giờ đào tạo.",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F9",
+      "topic": "exam",
+      "statement": "Thi CertIFR: 1 giờ trắc nghiệm online, đỗ 50%, đăng ký thi bất cứ lúc nào (nguồn ACCA, cần kiểm tra lại trước mỗi mùa).",
+      "quote": "1 giờ trắc nghiệm online, đỗ 50%, đăng ký thi bất cứ lúc nào",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F10",
+      "topic": "exam",
+      "statement": "Thi DipIFR: bài thi viết trên máy 3 giờ 15 phút, kết hợp tính toán và viết luận, đỗ 50%.",
+      "quote": "Bài thi viết trên máy 3 giờ 15 phút, kết hợp tính toán và viết luận, đỗ 50%",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F11",
+      "topic": "exam",
+      "statement": "DipIFR thi 2 kỳ/năm, tháng 6 và tháng 12, tại trung tâm thi ACCA. Ngày thi và hạn đăng ký cụ thể phải tra myACCA từng kỳ.",
+      "quote": "2 kỳ/năm — tháng 6 và tháng 12",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F12",
+      "topic": "requirements",
+      "statement": "CertIFR không yêu cầu bằng cấp/kinh nghiệm chính thức để thi.",
+      "quote": "Không có yêu cầu bằng cấp/kinh nghiệm chính thức để thi CertIFR.",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F13",
+      "topic": "requirements",
+      "statement": "Điều kiện đầu vào DipIFR: kế toán viên có chứng chỉ/bằng cấp liên quan hoặc có kinh nghiệm phù hợp. Tài liệu ghi cần xác nhận điều kiện hiện hành trên ACCA.",
+      "quote": "Kế toán viên đã có chứng chỉ/bằng cấp liên quan, hoặc có kinh nghiệm làm việc phù hợp trong kế toán/kiểm toán/tài chính",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F14",
+      "topic": "curriculum",
+      "statement": "VAS to IFRS không phải chứng chỉ ACCA; là khóa chuyển đổi của SAPP, tập trung khác biệt trọng yếu VAS-IFRS.",
+      "quote": "Không gắn chứng chỉ ACCA, nhưng là khóa khác biệt nhất của SAPP và là khóa duy nhất kết thúc bằng thực hành chuyển đổi một bộ báo cáo hoàn chỉnh.",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F15",
+      "topic": "curriculum",
+      "statement": "VAS to IFRS kết thúc bằng bài thực hành chuyển đổi BCTC hoàn chỉnh (buổi 8).",
+      "quote": "Khóa kết thúc bằng một bài thực hành chuyển đổi BCTC hoàn chỉnh.",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F16",
+      "topic": "curriculum",
+      "statement": "IFRS 3 được dạy ở Module 6 (buổi 15) của CertIFR, cùng IFRS 10 và IAS 27.",
+      "quote": "15 | **Module 6** Hợp nhất báo cáo: IFRS 10; IAS 27; IFRS 3",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F17",
+      "topic": "curriculum",
+      "statement": "IFRS 5 được dạy ở buổi 5 của CertIFR (cùng IAS 40, IAS 20). IFRS 6 chỉ ở mức 'đọc thêm' trong CertIFR (buổi 13) và là chương 13 'đọc thêm bắt buộc' của DipIFR.",
+      "quote": "IAS 40 BĐS đầu tư; IFRS 5 Tài sản giữ để bán; IAS 20 Trợ cấp chính phủ",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F18",
+      "topic": "curriculum",
+      "statement": "DipIFR Part D (buổi 22-26) gồm cấu trúc tập đoàn, Goodwill, BCTC hợp nhất, công ty liên kết, thỏa thuận liên doanh.",
+      "quote": "Part D — Combined Entities & Joint Arrangements Ch20 Cấu trúc tập đoàn; Ch21 Goodwill",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F19",
+      "topic": "curriculum",
+      "statement": "DipIFR tập trung vào viết, phản biện và xét đoán chuyên môn (professional judgement), không còn là áp dụng đơn thuần.",
+      "quote": "chương trình tập trung rất nhiều vào viết và năng lực phản biện cao, và nâng xét đoán chuyên môn (professional judgement)",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F20",
+      "topic": "policy",
+      "statement": "Hỗ trợ ôn thi DipIFR: lớp revision qua Zoom sát kỳ thi, ngoài 6 buổi revision, mock và chấm chữa cá nhân.",
+      "quote": "Lớp Revision qua Zoom trước kỳ thi | DipIFR | Tăng cường sát kỳ thi chính thức",
+      "source": "ifrs/2-product-curriculum-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F21",
+      "topic": "other",
+      "statement": "Ba hình thức học FTF / Live Online / Recorded Online, được kết hợp theo từng khóa. VAS to IFRS hiện chỉ niêm yết FTF/LO, bản RO chưa xác nhận.",
+      "quote": "Ba hình thức học: Face-to-Face (tập trung tại lớp) · Live Online (trực tuyến trực tiếp qua Zoom/Meet) · Recorded Online (học qua video thu sẵn trên LMS).",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F22",
+      "topic": "pricing",
+      "statement": "Học phí gốc FTF/LO (VND): CertIFR 7.000.000; DipIFR 15.000.000; VAS to IFRS 9.500.000 (Quyết định 0104/2026/SAPP-QĐ, hiệu lực 01/04/2026). Nhóm giá có 2 điểm vênh chờ xác nhận.",
+      "quote": "CertIFR | 7.000.000 | DipIFR | 15.000.000 | VAS to IFRS | 9.500.000",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F23",
+      "topic": "pricing",
+      "statement": "Học phí DipIFR bản Recorded Online: Phụ lục 1 ghi 15 triệu, Phụ lục 2 ghi 10,5 triệu; tài liệu kết luận theo số học dùng 10.500.000, chờ xác nhận chính thức.",
+      "quote": "Dùng 10.500.000 cho DipIFR RO",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F24",
+      "topic": "pricing",
+      "statement": "Ưu đãi tiêu chuẩn theo số khóa: 1 khóa 10%, 2 khóa 25%, 3 khóa 30%.",
+      "quote": "Mức giảm theo số khóa đăng ký: 1 khóa 10% · 2 khóa 25% · 3 khóa 30%.",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F25",
+      "topic": "pricing",
+      "statement": "Mâu thuẫn: Điều 4.1 quy định mua lẻ 1 khóa giảm 10%, nhưng Phụ lục 2 cho VAS to IFRS mua lẻ giảm 25% (7.125.000). Chưa rõ cố ý hay lỗi.",
+      "quote": "Điều 4.1 quy định mua lẻ 1 khóa = 10%. Nhưng Phụ lục 2 cho VAS to IFRS mua lẻ hưởng 25%",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F26",
+      "topic": "pricing",
+      "statement": "Voucher đóng nhóm cộng dồn với ưu đãi tiêu chuẩn: 2-3 học viên 300.000; 4-6 học viên 500.000; trên 6 học viên 700.000 (mỗi học viên).",
+      "quote": "2–3 học viên | 300.000 | 4–6 học viên | 500.000 | > 6 học viên | 700.000",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F27",
+      "topic": "pricing",
+      "statement": "Combo full 3 khóa FTF/LO: niêm yết 31.500.000, sau ưu đãi 30% còn 22.050.000. (Bản Recorded Online: niêm yết 25.500.000, sau ưu đãi 17.850.000.)",
+      "quote": "Combo full (3 khóa) | 31.500.000 | 30% | 22.050.000",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F28",
+      "topic": "pricing",
+      "statement": "Lệ phí thi ACCA là khoản ngoài học phí, học viên tự nộp; mức phí CertIFR/DipIFR (VND) chưa có trong tài liệu.",
+      "quote": "học viên tự nộp lệ phí thi cho ACCA",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F29",
+      "topic": "policy",
+      "statement": "Payment plan, bảo lưu, hoàn tiền, bảo hành học lại cho IFRS chưa có chính sách trong Quyết định 0104/2026; Sales không được cam kết khi chưa xác nhận.",
+      "quote": "Quyết định 0104/2026 không quy định payment plan, bảo lưu, hoàn tiền, hay bảo hành học lại cho sản phẩm IFRS",
+      "source": "ifrs/5-product-pricing-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F30",
+      "topic": "other",
+      "statement": "Thông tư 99/2025/TT-BTC ban hành 27/10/2025, hiệu lực 01/01/2026, thay Thông tư 200/2014/TT-BTC (nguồn Bộ Tài chính theo tài liệu).",
+      "quote": "TT99/2025/TT-BTC, ban hành 27/10/2025, hiệu lực 01/01/2026, thay TT200",
+      "source": "ifrs/8-messaging-framework-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F31",
+      "topic": "policy",
+      "statement": "TT99 tiệm cận và là bước chuẩn bị cho IFRS, chưa phải áp dụng IFRS toàn diện bắt buộc. Tuyệt đối không viết 'IFRS đã bắt buộc tại Việt Nam'.",
+      "quote": "TT99 tiệm cận và chuẩn bị cho IFRS, chưa phải áp dụng IFRS toàn diện bắt buộc.",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F32",
+      "topic": "positioning",
+      "statement": "IFRS là sản phẩm phòng vệ giá trị nghề nghiệp (career-value defense), không phải sản phẩm thăng tiến như ACCA/CGMA.",
+      "quote": "đây không phải sản phẩm thăng tiến (career advancement) cho người đang đi lên",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F33",
+      "topic": "other",
+      "statement": "P1 (ưu tiên cao nhất): người ký BCTC tại DN FDI/niêm yết/lớn, 15+ năm kinh nghiệm. Tài liệu coi ba persona là giả thuyết chiến lược, chưa đối chiếu dữ liệu Sales.",
+      "quote": "Người ký BCTC tại DN FDI/niêm yết/lớn. 15+ năm KN.",
+      "source": "ifrs/6-icp-profile-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F34",
+      "topic": "faculty",
+      "statement": "100% giảng viên là chuyên gia/quản lý cấp cao tại DN lớn hoặc Bộ Tài chính, tham gia tư vấn chuyển đổi IFRS thực tế. Chưa có roster (tên, chức danh) để dùng làm proof.",
+      "quote": "100% giảng viên SAPP là chuyên gia/quản lý cấp cao tại DN lớn hoặc Bộ Tài chính, tham gia tư vấn chuyển đổi IFRS thực tế.",
+      "source": "ifrs/4-product-differentiation-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F35",
+      "topic": "outcomes",
+      "statement": "Claim pass rate CertIFR ~100% lần đầu (2020-nay) chưa chuẩn hóa mẫu số; chưa được dùng trong content.",
+      "quote": "Claim hiện tại: ~100% lần đầu (2020–nay). Chưa chuẩn hóa cỡ mẫu/mẫu số.",
+      "source": "ifrs/3-product-outcomes-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F36",
+      "topic": "outcomes",
+      "statement": "Claim pass rate DipIFR ~80% (n = 5-15/kỳ) chưa chuẩn hóa; không dẫn dắt bằng '80%' trần.",
+      "quote": "Claim hiện tại: ~80%, n = 5–15/kỳ. Chưa chuẩn hóa tổng số kỳ và lượt thi.",
+      "source": "ifrs/3-product-outcomes-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F37",
+      "topic": "outcomes",
+      "statement": "Chưa có dữ liệu alumni (thu nhập, thăng tiến, tỷ lệ áp dụng IFRS) nên chưa có số liệu dịch chuyển sự nghiệp để dùng.",
+      "quote": "IFRS BU chưa có alumni data có hệ thống",
+      "source": "ifrs/3-product-outcomes-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F38",
+      "topic": "policy",
+      "statement": "Nguyên tắc tư vấn: mặc định combo, bán lẻ là ngoại lệ; điểm vào theo logic năng lực (thường bắt đầu CertIFR), không theo giá.",
+      "quote": "mặc định tư vấn combo; bán lẻ là ngoại lệ cần giải thích lý do",
+      "source": "ifrs/1-product-overview-ifrs-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F39",
+      "topic": "positioning",
+      "statement": "Đối thủ chính là Smart Train và TACA (mạnh về quan hệ lâu năm); thông tin chi tiết về họ chưa được kiểm chứng.",
+      "quote": "Đối thủ chính — thương hiệu quen mặt, quan hệ lâu năm trong giới kế toán/kiểm toán",
+      "source": "ifrs/4-product-differentiation-ifrs-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F40",
+      "topic": "duration",
+      "statement": "Các outline mẫu nhắc lộ trình '07 tháng', nhưng số này không có trong bộ DNA 13 file (chỉ có 178,5 giờ). Không dùng khi chưa xác nhận.",
+      "quote": "lộ trình đào tạo IFRS 07 tháng toàn diện",
+      "source": "ifrs/x-outline-ifrs-3.md",
+      "status": "needs_confirm"
+    }
+  ],
+  "entities": [
+    { "name": "IFRS", "type": "chuẩn mực", "definition": "International Financial Reporting Standards, bộ chuẩn mực báo cáo tài chính quốc tế do IASB ban hành." },
+    { "name": "IASB", "type": "tổ chức", "definition": "International Accounting Standards Board, cơ quan ban hành IFRS, trực thuộc IFRS Foundation." },
+    { "name": "VAS", "type": "chuẩn mực", "definition": "Vietnamese Accounting Standards, hệ chuẩn mực kế toán Việt Nam hiện hành mà đa số doanh nghiệp đang áp dụng." },
+    { "name": "ACCA", "type": "tổ chức cấp chứng chỉ", "definition": "Association of Chartered Certified Accountants (Anh Quốc), cấp CertIFR và DipIFR. SAPP ghi nhận là ACCA Approved Learning Partner (Gold), cấp độ hiện tại cần xác nhận." },
+    { "name": "CertIFR", "type": "chứng chỉ", "definition": "Certificate in International Financial Reporting: chứng nhận kiến thức nền IFRS của ACCA, thi 1 giờ MCQ online, chặng Biết." },
+    { "name": "DipIFR", "type": "chứng chỉ", "definition": "Diploma in International Financial Reporting: chứng chỉ năng lực IFRS của ACCA, thi viết 3 giờ 15 phút, 2 kỳ/năm, chặng Xét đoán." },
+    { "name": "VAS to IFRS", "type": "khóa học SAPP", "definition": "Khóa chuyển đổi của SAPP (8 buổi, 24 giờ), tập trung khác biệt trọng yếu VAS-IFRS và thực hành chuyển đổi BCTC; không thi chứng chỉ." },
+    { "name": "IFRS Transition Leader", "type": "tên lộ trình / định vị", "definition": "Tên umbrella cho lộ trình ba chặng của SAPP; định vị học viên là người dẫn dắt chuyển đổi, không phải người học chuẩn mực mới." },
+    { "name": "Thông tư 99/2025/TT-BTC (TT99)", "type": "văn bản pháp lý", "definition": "Chế độ kế toán doanh nghiệp mới, hiệu lực 01/01/2026, thay Thông tư 200/2014/TT-BTC; tiệm cận IFRS và chuẩn bị cho lộ trình áp dụng IFRS, chưa bắt buộc IFRS toàn diện." },
+    { "name": "Thông tư 200/2014/TT-BTC (TT200)", "type": "văn bản pháp lý", "definition": "Chế độ kế toán doanh nghiệp cũ bị TT99 thay thế; tài liệu mô tả là kế toán tuân thủ phục vụ thuế." },
+    { "name": "Professional judgement", "type": "thuật ngữ", "definition": "Xét đoán chuyên môn: năng lực viết, phản biện, lập luận trong tình huống IFRS không có đáp án máy móc; trọng tâm DipIFR." },
+    { "name": "Người ký báo cáo", "type": "vị trí nghề", "definition": "Cách gọi nội bộ P1: kế toán trưởng chịu trách nhiệm pháp lý/chuyên môn về BCTC." },
+    { "name": "Career-value defense", "type": "insight", "definition": "Insight gốc: khách mua để bảo vệ giá trị nghề nghiệp đang bị đe dọa bởi chuyển đổi, không phải để thăng tiến." },
+    { "name": "IFRS 3 (Business Combinations)", "type": "chuẩn mực", "definition": "Hợp nhất kinh doanh: kế toán khi một doanh nghiệp thâu tóm và nắm quyền kiểm soát doanh nghiệp khác, theo phương pháp mua (acquisition method)." },
+    { "name": "Goodwill (lợi thế thương mại)", "type": "thuật ngữ", "definition": "Phần chênh lệch giữa giá phí hợp nhất và giá trị hợp lý của tài sản thuần xác định được (có tính đến NCI) theo outline IFRS 3." },
+    { "name": "NCI (Non-controlling Interest)", "type": "thuật ngữ", "definition": "Lợi ích cổ đông không kiểm soát; theo outline mẫu có hai cách đo: giá trị hợp lý hoặc theo tỷ lệ tài sản thuần." },
+    { "name": "IFRS 5 (Held for Sale / Discontinued Operations)", "type": "chuẩn mực", "definition": "Tài sản dài hạn nắm giữ để bán và hoạt động bị chấm dứt; theo outline mẫu: ngừng khấu hao, đo theo giá thấp hơn giữa giá trị ghi sổ và fair value trừ chi phí bán." },
+    { "name": "IFRS 6 (Exploration for and Evaluation of Mineral Resources)", "type": "chuẩn mực", "definition": "Thăm dò và đánh giá khoáng sản (E&E); outline mẫu đề cập hai phương pháp successful efforts và full cost." },
+    { "name": "IFRS 15 / IFRS 16 / IFRS 9 / IFRS 13", "type": "chuẩn mực", "definition": "Doanh thu / thuê tài sản / công cụ tài chính / giá trị hợp lý: các chuẩn mực trọng yếu được dạy ở CertIFR và đặt cạnh VAS trong VAS to IFRS." },
+    { "name": "FTF / LO / RO", "type": "hình thức học", "definition": "Face-to-Face / Live Online (Zoom, Meet) / Recorded Online (video trên LMS)." },
+    { "name": "Smart Train", "type": "đối thủ", "definition": "Đối thủ chính theo tài liệu; mạnh về quan hệ lâu năm, cũng đào tạo DipIFR; chi tiết chưa kiểm chứng." },
+    { "name": "TACA", "type": "đối thủ", "definition": "Đối thủ chính, tương tự Smart Train; chi tiết chưa kiểm chứng." }
+  ],
+  "attributes": {
+    "root": [
+      "Định nghĩa IFRS, IASB, VAS; CertIFR và DipIFR do ACCA cấp",
+      "Thông tư 99/2025/TT-BTC: hiệu lực 01/01/2026, thay TT200, tiệm cận IFRS",
+      "Cấu trúc thi: CertIFR 1 giờ MCQ online đỗ 50%; DipIFR viết 3 giờ 15 phút đỗ 50%, thi tháng 6 và tháng 12",
+      "Định nghĩa và nguyên tắc chuẩn mực (IFRS 3 phương pháp mua, IFRS 5 điều kiện phân loại, IFRS 6 E&E)"
+    ],
+    "unique": [
+      "Lộ trình 3 chặng Biết → Ứng dụng → Xét đoán, mặc định combo",
+      "Giảng viên 100% chuyên gia/quản lý cấp cao đang tư vấn chuyển đổi IFRS thực tế (cần roster)",
+      "Khóa VAS to IFRS kết thúc bằng thực hành chuyển đổi BCTC hoàn chỉnh",
+      "Bộ phận phát triển chương trình riêng, LMS, 3 hình thức học, revision/mock/chấm chữa",
+      "Insight career-value defense và trục TT99 'thay đổi đã có hiệu lực'"
+    ],
+    "rare": [
+      "So sánh kỹ thuật VAS-IFRS từng chuẩn mực (VAS 11 vs IFRS 3, VAS với IFRS 5, VAS 14 vs IFRS 15, VAS 06 vs IFRS 16)",
+      "Xét đoán chuyên môn và lập luận viết cho kỳ thi DipIFR",
+      "Case-study bút toán Dr/Cr (chuyển từ IAS 16 sang IFRS 5, successful efforts vs full cost)",
+      "Chuyển đổi lần đầu IFRS 1 và trình bày BCTC theo IFRS 18 vs VAS 21"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "P1 - Kế toán trưởng / Trưởng phòng kế toán đang tại vị (38-50 tuổi, 15+ năm KN)",
+      "pains": [
+        "Là người ký BCTC nhưng nền IFRS chưa đủ hệ thống để tự tin chịu trách nhiệm trong giai đoạn chuyển đổi",
+        "Kinh nghiệm VAS 15+ năm đang bị 'mất giá'",
+        "Công ty mẹ/kiểm toán đặt yêu cầu IFRS (reporting package) mà chưa đáp ứng được",
+        "Học chắp vá từng chuẩn mực, xử lý được bút toán nhưng không lập được trọn bộ BCTC chuyển đổi"
+      ],
+      "goals": [
+        "Giữ vị thế người dẫn dắt bộ phận kế toán",
+        "Tự tin lập, ký và bảo vệ BCTC theo chuẩn mới trước kiểm toán và ban lãnh đạo",
+        "Trở thành người công ty dựa vào để dẫn dắt chuyển đổi"
+      ],
+      "objections": [
+        "Bận tối mắt, không có thời gian học gần 180 giờ",
+        "VAS vẫn dùng tốt",
+        "Cert vs Dip khác gì, sao học cả hai",
+        "Tự ái chuyên môn: 15 năm kinh nghiệm mà đi học lại",
+        "Combo 22 triệu có đáng không; công ty định thuê tư vấn; Smart Train/TACA quen hơn"
+      ]
+    },
+    {
+      "segment": "P2 - Kế toán tổng hợp / chuyên viên tài chính nhiều KN (30-40 tuổi, 8-12 năm KN)",
+      "pains": [
+        "Sợ tụt lại nhưng chưa bị ép nên trì hoãn (rào cản số một)",
+        "Muốn lên kế toán trưởng hoặc sang DN lớn/FDI nhưng thiếu credential IFRS",
+        "Không rõ cần học đến đâu, mơ hồ CertIFR vs DipIFR"
+      ],
+      "goals": [
+        "Giữ lợi thế cạnh tranh khi IFRS phổ biến",
+        "Có credential mở đường lên kế toán trưởng hoặc sang DN tốt hơn"
+      ],
+      "objections": [
+        "Chưa bắt buộc nên chưa vội",
+        "Học phí là khoản lớn; học lẻ một khóa được không",
+        "Sợ thi trượt DipIFR"
+      ]
+    },
+    {
+      "segment": "P3 - Kiểm toán viên / tư vấn / người nhắm DN FDI (26-35 tuổi, 3-8 năm KN)",
+      "pains": [
+        "Thiếu credential IFRS làm khác biệt trên thị trường lao động",
+        "Gặp khách hàng/công việc đòi IFRS mà nền tảng chưa vững",
+        "IFRS là rào cản khi muốn chuyển sang FDI/Big4"
+      ],
+      "goals": [
+        "Lợi thế cạnh tranh rõ khi ứng tuyển",
+        "Tự tin xử lý công việc liên quan IFRS"
+      ],
+      "objections": [
+        "Học phí so với mức lương hiện tại",
+        "Sao không học thẳng ACCA cho trọn",
+        "Lấy CertIFR hay DipIFR thì lợi hơn"
+      ]
+    }
+  ],
+  "intents": [
+    { "intent": "IFRS là gì? IASB, VAS và IFRS khác nhau thế nào về khái niệm", "type": "Definition", "funnel": "TOFU", "answerWith": ["ifrs/1-product-overview-ifrs-v1-1.md"], "notes": "Định nghĩa trong glossary. Tone: với P1 không mở bài bằng 'IFRS là gì'; chỉ dùng cho bài định nghĩa nhắm P2/P3 hoặc SEO head term, vẫn giọng ngang hàng." },
+    { "intent": "IFRS Transition Leader là gì, lộ trình IFRS của SAPP gồm những gì", "type": "Definition", "funnel": "MOFU", "answerWith": ["F1", "F2", "F3"], "notes": "Nhấn đây là lộ trình, không phải chứng chỉ." },
+    { "intent": "CertIFR là gì, thi thế nào, có khó không", "type": "Definition", "funnel": "TOFU", "answerWith": ["F4", "F9", "F12"], "notes": "Không định vị CertIFR là kỳ thi khó (MCQ online, đỗ 50%, thi lại được)." },
+    { "intent": "DipIFR là gì, thi viết bao lâu, mấy kỳ một năm", "type": "Definition", "funnel": "TOFU", "answerWith": ["F4", "F10", "F11", "F19"], "notes": "Ngày thi cụ thể phải tra myACCA; không hứa đỗ." },
+    { "intent": "VAS to IFRS có phải chứng chỉ không, khóa này học gì", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F14", "F15", "F6"], "notes": "Khóa độc quyền SAPP, 8 buổi, kết thúc bằng thực hành chuyển đổi BCTC." },
+    { "intent": "CertIFR và DipIFR khác nhau thế nào", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F3", "F9", "F10", "F19"], "notes": "Câu hỏi quan trọng nhất (FAQ A2); trình bày ba tầng Biết/Ứng dụng/Xét đoán, không phải hai lựa chọn thay thế." },
+    { "intent": "Nên học CertIFR hay DipIFR trước, lộ trình học IFRS theo thứ tự nào", "type": "How-to", "funnel": "MOFU", "answerWith": ["F3", "F38", "F13"], "notes": "Đi CertIFR → VAS to IFRS → DipIFR; không vào thẳng DipIFR khi nền yếu." },
+    { "intent": "Thông tư 99/2025/TT-BTC thay đổi gì, hiệu lực khi nào", "type": "Definition", "funnel": "TOFU", "answerWith": ["F30", "F31"], "notes": "Trụ T1. Dùng đúng câu chữ 'tiệm cận, chuẩn bị cho lộ trình IFRS'." },
+    { "intent": "Thông tư 99 có bắt buộc áp dụng IFRS không", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F31", "F30"], "notes": "Trả lời: chưa bắt buộc IFRS toàn diện. Guard rail pháp lý số 1." },
+    { "intent": "Khác biệt trọng yếu giữa VAS và IFRS là gì", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F15", "F16", "ifrs/2-product-curriculum-ifrs-v1-1.md"], "notes": "Trụ T2; các cặp có trong curriculum: VAS 14 vs IFRS 15, VAS 06 vs IFRS 16, IFRS 18 vs VAS 21." },
+    { "intent": "IFRS 3 là gì, hợp nhất kinh doanh theo IFRS 3", "type": "Definition", "funnel": "TOFU", "answerWith": ["F16", "F18", "ifrs/x-outline-ifrs-3-new.md"], "notes": "Outline mẫu: 4 bước phương pháp mua (bên mua, ngày mua, ghi nhận tài sản/nợ, goodwill)." },
+    { "intent": "Goodwill được tính thế nào theo IFRS 3, NCI đo ra sao", "type": "How-to", "funnel": "TOFU", "answerWith": ["F18", "ifrs/x-outline-ifrs-3.md"], "notes": "Công thức và hai cách đo NCI lấy từ outline mẫu; Fact Check đối chiếu IASB trước khi xuất bản." },
+    { "intent": "Khác biệt giữa IFRS 3 và VAS 11", "type": "Comparison", "funnel": "MOFU", "answerWith": ["ifrs/x-outline-ifrs-3.md", "ifrs/x-outline-ifrs-3-new.md"], "notes": "Outline mẫu nêu goodwill (VAS 11 phân bổ tối đa 10 năm vs IFRS 3 impairment test hàng năm) và chi phí giao dịch; cần fact-check kỹ thuật." },
+    { "intent": "IFRS 5 là gì, điều kiện phân loại tài sản nắm giữ để bán và hoạt động bị chấm dứt", "type": "Definition", "funnel": "TOFU", "answerWith": ["F17", "ifrs/x-outline-ifrs-5.md"], "notes": "Outline mẫu: 2 điều kiện, thời hạn 1 năm, ngừng khấu hao, đo theo thấp hơn giữa giá trị ghi sổ và FV trừ chi phí bán." },
+    { "intent": "IFRS 5 khác VAS thế nào, tài sản chờ thanh lý có còn khấu hao không", "type": "Comparison", "funnel": "MOFU", "answerWith": ["ifrs/x-outline-ifrs-5.md"], "notes": "Theo outline mẫu VAS không có chuẩn mực tương đương IFRS 5; cần fact-check." },
+    { "intent": "IFRS 6 là gì, kế toán chi phí thăm dò và đánh giá khoáng sản", "type": "Definition", "funnel": "TOFU", "answerWith": ["F17", "ifrs/x-outline-ifrs-6.md"], "notes": "Ngách ngành khai khoáng; successful efforts vs full cost; trong CertIFR chỉ đọc thêm." },
+    { "intent": "Học phí CertIFR, DipIFR, VAS to IFRS và combo là bao nhiêu", "type": "Grouping", "funnel": "BOFU", "answerWith": ["F22", "F23", "F24", "F25", "F27"], "notes": "Nhiều điểm vênh chờ xác nhận; chỉ dùng số khi đã chốt, không hạ định vị thành 'giá rẻ'." },
+    { "intent": "Lệ phí thi CertIFR và DipIFR là bao nhiêu", "type": "Definition", "funnel": "BOFU", "answerWith": ["F28"], "notes": "Chưa có số trong tài liệu; chỉ nêu là khoản ngoài học phí." },
+    { "intent": "Học IFRS mất bao lâu, tổng thời lượng lộ trình", "type": "Definition", "funnel": "MOFU", "answerWith": ["F5", "F6", "F7", "F8"], "notes": "Dùng số giờ; không dùng '07 tháng' (F40) khi chưa xác nhận." },
+    { "intent": "DipIFR có khó không, tỷ lệ đỗ bao nhiêu", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F10", "F20", "F36"], "notes": "Pass rate chưa được dùng; nói về hệ thống ôn luyện (6 revision, lớp Zoom, mock, chấm chữa), không hứa đỗ." },
+    { "intent": "Điều kiện để thi CertIFR và DipIFR", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F12", "F13"], "notes": "Điều kiện DipIFR cần xác nhận trên ACCA." },
+    { "intent": "Học IFRS online hay offline, có học qua video không", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F21"], "notes": "Bản RO của VAS to IFRS chưa xác nhận." },
+    { "intent": "Chuyển đổi BCTC từ VAS sang IFRS làm như thế nào", "type": "How-to", "funnel": "MOFU", "answerWith": ["F15", "F3", "ifrs/2-product-curriculum-ifrs-v1-1.md"], "notes": "Trụ T4; gắn với buổi thực hành chuyển đổi BCTC hoàn chỉnh." },
+    { "intent": "Kế toán trưởng có cần học IFRS khi có Thông tư 99 không", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F31", "F32", "F33"], "notes": "Không dọa pháp lý; giọng trấn an, 'dẫn dắt hay chạy theo'." },
+    { "intent": "Học IFRS hay học ACCA, CertIFR/DipIFR có phải bước đệm sang ACCA không", "type": "Comparison", "funnel": "MOFU", "answerWith": ["ifrs/11-objection-library-ifrs-v1-1.md"], "notes": "Miễn môn ACCA chưa xác nhận; không hứa." },
+    { "intent": "Tự học IFRS hay đi học, hay thuê tư vấn chuyển đổi", "type": "Comparison", "funnel": "MOFU", "answerWith": ["ifrs/4-product-differentiation-ifrs-v1-1.md"], "notes": "Hai phương án 'không học' là đối thủ nguy hiểm nhất với P1." },
+    { "intent": "SAPP khác Smart Train, TACA ở điểm nào", "type": "Comparison", "funnel": "BOFU", "answerWith": ["F34", "F15", "F39"], "notes": "Không hạ thấp đối thủ; thông tin đối thủ chưa kiểm chứng." },
+    { "intent": "Ai chưa nên vào thẳng DipIFR", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F13", "F19", "F38"], "notes": "Người nền IFRS yếu: đi CertIFR rồi VAS to IFRS trước." },
+    { "intent": "Giảng viên IFRS của SAPP là ai", "type": "Grouping", "funnel": "BOFU", "answerWith": ["F34"], "notes": "Chưa có roster; chỉ nêu mô tả chung." },
+    { "intent": "Học IFRS lương bao nhiêu, thăng tiến thế nào", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F37"], "notes": "Chưa có dữ liệu alumni/lương; không viết con số. ROI dựng theo 'chi phí của việc không có năng lực'." }
+  ],
+  "comparisons": [
+    {
+      "vs": "CertIFR vs DipIFR (hai tầng trong cùng lộ trình)",
+      "axes": [
+        { "axis": "Vai trò", "thisProduct": "CertIFR: nền tảng, hệ thống hóa khung chuẩn mực (Biết)", "other": "DipIFR: viết, phản biện, xét đoán chuyên môn (Xét đoán)" },
+        { "axis": "Kỳ thi", "thisProduct": "CertIFR: 1 giờ MCQ online, đỗ 50%, thi bất cứ lúc nào", "other": "DipIFR: viết 3 giờ 15 phút, đỗ 50%, tháng 6 và tháng 12" },
+        { "axis": "Thời lượng SAPP", "thisProduct": "CertIFR: 21 buổi, 64.5 giờ", "other": "DipIFR: 30 buổi, 90 giờ" }
+      ],
+      "stance": "Hai tầng của một lộ trình, không phải hai lựa chọn thay thế; VAS to IFRS nằm giữa ở tầng Ứng dụng.",
+      "quote": "CertIFR cho biết đã nắm nền; DipIFR chứng minh năng lực xét đoán ở cấp cao.",
+      "source": "ifrs/12-faq-sales-ifrs-v1-1.md"
+    },
+    {
+      "vs": "Smart Train / TACA",
+      "axes": [
+        { "axis": "Điểm mạnh", "thisProduct": "Chiều sâu sản phẩm, giảng viên thực chiến, khóa VAS to IFRS có thực hành chuyển đổi BCTC", "other": "Quan hệ lâu năm, độ quen mặt trong giới kế toán/kiểm toán" },
+        { "axis": "Điểm yếu thừa nhận", "thisProduct": "Trẻ hơn về quan hệ trong tệp lâu năm", "other": "Chưa kiểm chứng; không dùng làm luận điểm bán" }
+      ],
+      "stance": "Đồng thuận thật lòng rằng họ uy tín, rồi chuyển trục sang giảng viên đã thực sự làm chuyển đổi; mời học thử để tự so sánh. Không hạ thấp đối thủ.",
+      "quote": "Chọn nơi quen là an toàn. Nhưng IFRS là cuộc chuyển đổi anh/chị sẽ ký tên vào — hãy chọn nơi giảng viên đã thực sự làm việc đó.",
+      "source": "ifrs/4-product-differentiation-ifrs-v1-1.md"
+    },
+    {
+      "vs": "Tự học (đọc chuẩn mực, e-learning quốc tế)",
+      "axes": [
+        { "axis": "Chi phí", "thisProduct": "Học phí theo bảng giá", "other": "Gần như bằng không" },
+        { "axis": "Chữa bài / lộ trình", "thisProduct": "Có chấm chữa, revision, lộ trình có hệ thống", "other": "Không có người chữa bài, không lộ trình, dễ bỏ giữa chừng" }
+      ],
+      "stance": "Thừa nhận tự đọc là nền tốt; khoảng cách là từ hiểu chuẩn mực đến lập được bộ BCTC chuyển đổi dám ký.",
+      "quote": "Nhưng đọc hiểu từng chuẩn mực khác với lập được một bộ BCTC chuyển đổi mà mình dám ký.",
+      "source": "ifrs/4-product-differentiation-ifrs-v1-1.md"
+    },
+    {
+      "vs": "Thuê tư vấn chuyển đổi (B2B)",
+      "axes": [
+        { "axis": "Kết quả", "thisProduct": "Xây năng lực nội bộ lâu dài", "other": "Giải quyết một lần, kỳ sau lại phụ thuộc" },
+        { "axis": "Chi phí", "thisProduct": "Combo FTF 22.050.000 một lần (theo bảng giá)", "other": "Giá thị trường chưa có trong tài liệu" }
+      ],
+      "stance": "Kế toán trưởng vẫn là người ký; học là biến chuyển đổi thành năng lực của chính họ.",
+      "quote": "Yếu chí mạng: Không xây năng lực nội bộ.",
+      "source": "ifrs/4-product-differentiation-ifrs-v1-1.md"
+    },
+    {
+      "vs": "ACCA đầy đủ",
+      "axes": [
+        { "axis": "Phạm vi", "thisProduct": "CertIFR/DipIFR: năng lực IFRS cụ thể, nhanh, đúng trọng tâm", "other": "ACCA: lộ trình trọn vẹn nhưng dài" },
+        { "axis": "Phí duy trì", "thisProduct": "Chứng chỉ, không phát sinh phí duy trì hằng năm theo tài liệu", "other": "Chưa có thông tin trong tài liệu IFRS" }
+      ],
+      "stance": "Tùy mục tiêu; IFRS không loại trừ ACCA mà có thể là bước đệm (miễn môn chưa xác nhận).",
+      "quote": "ACCA là lộ trình trọn vẹn nhưng dài. Nếu mục tiêu của anh/chị là năng lực IFRS cụ thể để cạnh tranh hoặc xử lý công việc hiện tại, CertIFR/DipIFR nhanh hơn và đúng trọng tâm.",
+      "source": "ifrs/11-objection-library-ifrs-v1-1.md"
+    },
+    {
+      "vs": "VAS 11 vs IFRS 3 (hợp nhất kinh doanh)",
+      "axes": [
+        { "axis": "Lợi thế thương mại", "thisProduct": "IFRS 3: không khấu hao, kiểm tra suy giảm giá trị hàng năm", "other": "VAS 11: phân bổ dần tối đa 10 năm" },
+        { "axis": "Chi phí giao dịch (tư vấn, môi giới)", "thisProduct": "IFRS 3: ghi nhận vào chi phí P&L trong kỳ", "other": "VAS 11: vốn hóa vào giá trị khoản đầu tư" }
+      ],
+      "stance": "Số liệu kỹ thuật lấy từ outline mẫu của SAPP, chưa đối chiếu chuẩn mực gốc; Fact Check phải kiểm tra với IASB/VAS trước khi xuất bản.",
+      "quote": "VAS 11 yêu cầu phân bổ lợi thế thương mại (Goodwill) tối đa 10 năm, trong khi IFRS 3 nghiêm cấm khấu hao mà thay vào đó yêu cầu kiểm tra suy giảm giá trị (Impairment test) hàng năm",
+      "source": "ifrs/x-outline-ifrs-3.md"
+    },
+    {
+      "vs": "VAS vs IFRS 5",
+      "axes": [
+        { "axis": "Phân loại tài sản chờ bán", "thisProduct": "IFRS 5: tách riêng thành tài sản dài hạn nắm giữ để bán", "other": "VAS: không có tài khoản riêng, giữ trên TSCĐ" },
+        { "axis": "Khấu hao", "thisProduct": "IFRS 5: dừng khấu hao từ ngày phân loại", "other": "VAS: tiếp tục khấu hao đến khi thanh lý" }
+      ],
+      "stance": "Số liệu từ outline mẫu, cần fact-check kỹ thuật trước khi xuất bản.",
+      "quote": "Hiện tại, VAS không có chuẩn mực tương đương IFRS 5.",
+      "source": "ifrs/x-outline-ifrs-5.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "Lộ trình huấn luyện IFRS ba chặng thực chiến cho kế toán trưởng và nhân sự tài chính nhiều kinh nghiệm, với 100% giảng viên là chuyên gia trực tiếp tư vấn chuyển đổi tại doanh nghiệp và một khóa thực hành chuyển đổi BCTC hoàn chỉnh; cạnh tranh bằng khác biệt hóa (chiều sâu sản phẩm, giảng viên thực chiến), không bằng giá rẻ hay hạ thấp đối thủ.",
+    "tagline": "Hiểu chuẩn mực mới. Làm được báo cáo thật. Dẫn dắt cuộc chuyển đổi.",
+    "pillars": [
+      { "name": "Vì sao bây giờ: Thông tư 99 đã hiệu lực", "summary": "Từ 01/01/2026 TT99 thay TT200, đưa kế toán VN tiệm cận chuẩn quốc tế; thay đổi đang diễn ra trong sổ sách hằng ngày. Không nói IFRS đã bắt buộc." },
+      { "name": "Giảng viên thực chiến, không dạy lý thuyết", "summary": "Giảng viên là chuyên gia/quản lý cấp cao đang trực tiếp tư vấn chuyển đổi IFRS tại doanh nghiệp và Bộ Tài chính." },
+      { "name": "Lộ trình làm được báo cáo thật", "summary": "Đỉnh của lộ trình là lập được trọn bộ BCTC chuyển đổi hoàn chỉnh vì kế toán trưởng là người ký báo cáo." },
+      { "name": "Ba tầng năng lực: Biết → Ứng dụng → Xét đoán", "summary": "CertIFR nền tảng, VAS to IFRS ứng dụng, DipIFR xét đoán; mỗi tầng dựng trên tầng trước." }
+    ],
+    "proofPoints": [
+      { "point": "TT99 hiệu lực", "quote": "TT99/2025/TT-BTC, ban hành 27/10/2025, hiệu lực 01/01/2026, thay TT200", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "point": "Cấu trúc thi CertIFR (nguồn ACCA)", "quote": "Thi 1 giờ trắc nghiệm online, đỗ 50%, đăng ký bất cứ lúc nào", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "point": "Cấu trúc thi DipIFR (nguồn ACCA)", "quote": "Thi viết 3h15, đỗ 50%, 2 kỳ/năm (T6, T12)", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "point": "Giảng viên thực chiến (cần roster để mạnh)", "quote": "100% chuyên gia/quản lý cấp cao tại DN lớn/Bộ Tài chính, tư vấn chuyển đổi thực tế", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "point": "Thực hành chuyển đổi BCTC hoàn chỉnh", "quote": "Buổi cuối VAS to IFRS = chuyển đổi BCTC hoàn chỉnh", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Xưng anh/chị, giọng chuyên gia nói với chuyên gia, ngang hàng, tôn trọng chuyên môn sẵn có",
+      "Mở bằng bối cảnh của người đọc ('Là người ký báo cáo, anh/chị...'), không mở bằng sản phẩm",
+      "Nói bằng ví dụ cụ thể (IFRS 15, IFRS 16), điềm tĩnh, trấn an chứ không dọa",
+      "Giữ nguyên thuật ngữ IFRS, VAS, CertIFR, DipIFR, BCTC; dùng 'dẫn dắt chuyển đổi', 'làm chủ IFRS', 'tiệm cận, chuẩn bị cho IFRS'",
+      "Chỉ dùng proof point đã gỡ dấu CẦN XÁC NHẬN"
+    ],
+    "dont": [
+      "Không emoji, không sáo rỗng, không giọng quảng cáo quá đà",
+      "Không dùng 'bạn'; không giảng giải kiến thức cơ bản cho người có chuyên môn",
+      "Không dùng giọng 'bứt phá sự nghiệp' của ACCA; không dọa 'không học là bị đào thải/vi phạm'",
+      "Không nói 'IFRS đã bắt buộc'; không hạ thấp đối thủ; không tạo urgency giả"
+    ],
+    "notes": "Bốn tính từ: Tôn trọng, Thực tế, Điềm tĩnh, Ngang hàng. Prompt Gemini nêu xưng hô 'chúng tôi - bạn/anh/chị'; file tone-and-voice (nguồn chuẩn duy nhất) cấm 'bạn', nên theo anh/chị."
+  },
+  "compliance": {
+    "mustSay": [
+      "TT99 tiệm cận IFRS và là bước chuẩn bị cho lộ trình áp dụng IFRS (dùng đúng câu chữ pháp lý)",
+      "Lệ phí thi ACCA là khoản ngoài học phí SAPP",
+      "Dùng đúng tên từng khóa (CertIFR, VAS to IFRS, DipIFR) khi tư vấn cụ thể"
+    ],
+    "mustNotSay": [
+      "IFRS đã bắt buộc tại Việt Nam; không học IFRS là vi phạm pháp luật",
+      "Cam kết/đảm bảo đỗ DipIFR hoặc hứa kết quả thi",
+      "Pass rate ~100% CertIFR, ~80% DipIFR dạng trần khi chưa chuẩn hóa",
+      "SAPP 'đầu tiên và duy nhất tại Việt Nam có học viên đỗ DipIFR' (đang CHƯA DÙNG ĐƯỢC)",
+      "Hạ thấp Smart Train/TACA; gọi khóa nào là 'rẻ nhất'; hứa con số tăng lương",
+      "Tạo chứng chỉ tên 'IFRS Transition Leader'; định vị CertIFR là kỳ thi khó",
+      "Hứa payment plan, bảo lưu, hoàn tiền, bảo hành học lại khi chưa có chính sách"
+    ],
+    "disclaimers": [
+      "Quy chế thi, ngày thi và lệ phí do ACCA quy định và thay đổi theo kỳ; tra ACCA/myACCA trước khi công bố",
+      "Học phí theo Quyết định 0104/2026/SAPP-QĐ (hiệu lực 01/04/2026); các điểm vênh giá chờ xác nhận"
+    ],
+    "rules": [
+      { "rule": "GR-MSG-01: không phóng đại tình trạng pháp lý của IFRS", "quote": "KHÔNG phóng đại tình trạng pháp lý của IFRS (quan trọng nhất)", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-MSG-02: không dùng số liệu chưa xác nhận", "quote": "KHÔNG dùng số liệu chưa xác nhận", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-MSG-03: không so sánh thấp đối thủ", "quote": "KHÔNG so sánh thấp đối thủ", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-MSG-04: không cam kết kết quả thi", "quote": "KHÔNG cam kết kết quả thi", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-MSG-05: không tư vấn vào thẳng DipIFR khi chưa đủ nền", "quote": "KHÔNG tư vấn vào thẳng DipIFR khi chưa đủ nền", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-BV-01: xưng anh/chị, không dùng bạn", "quote": "Xưng anh/chị — tệp người đi làm lâu năm, không dùng bạn", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "GR-BV-04: không tạo urgency giả", "quote": "Không tạo urgency giả (không ưu đãi cuối cùng nếu không thật)", "source": "ifrs/8-messaging-framework-ifrs-v1-1.md" },
+      { "rule": "Không dùng số còn dấu CẦN XÁC NHẬN trong content chính thức", "quote": "Không dùng bất kỳ con số nào còn gắn [CẦN XÁC NHẬN] trong content hoặc advisory chính thức.", "source": "ifrs/3-product-outcomes-ifrs-v1-1.md" },
+      { "rule": "Không dùng 'rẻ' làm lý do mua", "quote": "Không bao giờ dùng rẻ hay khóa rẻ nhất làm lý do mua.", "source": "ifrs/5-product-pricing-ifrs-v1-1.md" },
+      { "rule": "Không giảm giá ngoài chính sách", "quote": "Không giảm giá ngoài chính sách để chốt deal.", "source": "ifrs/5-product-pricing-ifrs-v1-1.md" },
+      { "rule": "Không hứa số tăng lương", "quote": "Không hứa con số tăng lương cụ thể.", "source": "ifrs/5-product-pricing-ifrs-v1-1.md" },
+      { "rule": "Không định vị CertIFR là kỳ thi khó", "quote": "KHÔNG định vị CertIFR là kỳ thi khó", "source": "ifrs/9-content-pillars-ifrs-v1-1.md" },
+      { "rule": "Không mượn giọng 'bứt phá sự nghiệp' của ACCA", "quote": "không được mượn giọng bứt phá sự nghiệp của ACCA", "source": "ifrs/1-product-overview-ifrs-v1-1.md" }
+    ]
+  },
+  "visual": {
+    "palette": [],
+    "style": "",
+    "imagery": [
+      "Ảnh blog/tin tức (thumb): 1200x800 (3:2), WebP/JPG, dưới 150kb, tên file tiếng Việt không dấu, nối bằng gạch ngang (vd bao-cao-tai-chinh-la-gi.webp)",
+      "Ảnh trong bài viết: 1200x628, WebP/JPG, dưới 150kb",
+      "Hero banner PC 1500x500 (3:1) dưới 1MB; mobile 840x800 dưới 300kb; tablet 1024x500 dưới 500kb",
+      "Ảnh LDP khóa học 1200x630; ảnh giảng viên 600x800 (3:4) PNG dưới 250kb"
+    ],
+    "avoid": [],
+    "typography": "",
+    "source": "_shared/quy-chuan-hinh-anh.md"
+  },
+  "related": [
+    { "product": "acca", "relation": "IFRS thuộc ACCA BU; CertIFR/DipIFR do ACCA cấp; có thể là bước đệm sang ACCA đầy đủ (miễn môn chưa xác nhận); khác ACCA ở insight phòng vệ giá trị nghề nghiệp, không phải thăng tiến" },
+    { "product": "cgma", "relation": "Tài liệu dùng CGMA làm đối chiếu: IFRS không có phí hội viên hằng năm, chưa có hạ tầng alumni data và chính sách học lại như CGMA" }
+  ],
+  "docIndex": [
+    { "file": "ifrs/1-product-overview-ifrs-v1-1.md", "docType": "Tổng quan sản phẩm (IFRS DNA 1)", "covers": ["định nghĩa thuật ngữ", "tagline, pitch, positioning", "ba chặng", "ICP", "bối cảnh TT99", "proof point quick reference"], "useFor": ["research", "writer", "fact_check", "seo_qa"] },
+    { "file": "ifrs/2-product-curriculum-ifrs-v1-1.md", "docType": "Chương trình và quy chế thi (DNA 2)", "covers": ["syllabus CertIFR/VAS to IFRS/DipIFR theo buổi", "quy chế thi ACCA", "hình thức học", "logic lộ trình"], "useFor": ["research", "content_gap", "writer", "fact_check"] },
+    { "file": "ifrs/3-product-outcomes-ifrs-v1-1.md", "docType": "Kết quả đầu ra (DNA 3)", "covers": ["năng lực đầu ra", "pass rate chưa chuẩn hóa", "khoảng trống alumni data"], "useFor": ["fact_check", "writer", "seo_qa"] },
+    { "file": "ifrs/4-product-differentiation-ifrs-v1-1.md", "docType": "Cạnh tranh và khác biệt (DNA 4)", "covers": ["Smart Train/TACA", "tự học", "thuê tư vấn", "điểm yếu SAPP", "khung xử lý so sánh"], "useFor": ["competitor", "writer", "fact_check"] },
+    { "file": "ifrs/5-product-pricing-ifrs-v1-1.md", "docType": "Học phí và ROI (DNA 5)", "covers": ["học phí FTF/LO/RO", "ưu đãi, voucher, combo", "hai điểm vênh giá", "ROI"], "useFor": ["writer", "fact_check", "seo_qa"] },
+    { "file": "ifrs/6-icp-profile-ifrs-v1-1.md", "docType": "Chân dung khách hàng (DNA 6)", "covers": ["P1/P2/P3", "pain, friction, inner monologue", "kênh, trigger"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "ifrs/7-customer-journey-ifrs-v1-1.md", "docType": "Hành trình khách hàng (DNA 7)", "covers": ["5 giai đoạn tâm lý", "commitment ladder", "5 điểm rò rỉ"], "useFor": ["content_gap", "writer"] },
+    { "file": "ifrs/8-messaging-framework-ifrs-v1-1.md", "docType": "Khung thông điệp và guard rail (DNA 8)", "covers": ["core message", "message house 4 pillar", "proof point library PP-01..11", "guard rail 3 lớp"], "useFor": ["writer", "fact_check", "seo_qa", "research"] },
+    { "file": "ifrs/9-content-pillars-ifrs-v1-1.md", "docType": "Trụ nội dung (DNA 9)", "covers": ["5 trụ T1-T5", "pillar page", "ma trận kênh", "checklist QC"], "useFor": ["research", "content_gap", "writer", "seo_qa"] },
+    { "file": "ifrs/10-sales-script-framework-ifrs-v1-1.md", "docType": "Khung tư vấn (DNA 10)", "covers": ["checklist chẩn đoán", "framing theo ICP", "8 lỗi phổ biến"], "useFor": ["writer"] },
+    { "file": "ifrs/11-objection-library-ifrs-v1-1.md", "docType": "Thư viện objection (DNA 11)", "covers": ["11 objection", "script xử lý"], "useFor": ["writer", "content_gap"] },
+    { "file": "ifrs/12-faq-sales-ifrs-v1-1.md", "docType": "FAQ Sales (DNA 12)", "covers": ["FAQ A-G: Cert vs Dip, điều kiện thi, học phí, so sánh"], "useFor": ["research", "writer", "fact_check", "content_gap"] },
+    { "file": "ifrs/13-tone-and-voice-ifrs-v1-1.md", "docType": "Tone and voice (DNA 13)", "covers": ["giá trị, tính cách, nguyên tắc giọng", "từ nên dùng/tránh", "ví dụ viết lại"], "useFor": ["writer", "seo_qa"] },
+    { "file": "ifrs/x-outline-ifrs-3.md", "docType": "Outline Semantic mẫu IFRS 3 (bản cũ)", "covers": ["head-modifier, 4W", "goodwill, NCI", "VAS 11 vs IFRS 3", "FAQ"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "ifrs/x-outline-ifrs-3-new.md", "docType": "Outline Semantic mẫu IFRS 3 (bản mới theo format prompt)", "covers": ["Main/Supplementary content", "H2 dạng câu hỏi", "root/unique/rare attributes", "FAQ"], "useFor": ["research", "content_gap", "writer", "seo_qa"] },
+    { "file": "ifrs/x-outline-ifrs-5.md", "docType": "Outline mẫu IFRS 5", "covers": ["held for sale", "discontinued operations", "VAS vs IFRS 5", "case-study impairment"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "ifrs/x-outline-ifrs-6.md", "docType": "Outline mẫu IFRS 6", "covers": ["E&E", "successful efforts vs full cost", "chuyển trạng thái khi khả thi thương mại"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "ifrs/x-prompt-gemini-semantic-ifrs.md", "docType": "Prompt SEO nâng cao (hệ thống tham chiếu và quy tắc nội bộ)", "covers": ["workflow Nhiệm vụ A (intent) và B (outline)", "format output semantic", "ICP, guard rail GR-MSG-01"], "useFor": ["research", "content_gap", "writer", "seo_qa"] },
+    { "file": "_shared/quy-chuan-hinh-anh.md", "docType": "Quy chuẩn hình ảnh website SAPP (dùng chung)", "covers": ["kích thước, định dạng, dung lượng, đặt tên ảnh theo vị trí"], "useFor": ["image", "seo_qa"] }
+  ],
+  "gaps": [
+    "Mâu thuẫn giá 1: học phí DipIFR bản Recorded Online là 15.000.000 (Phụ lục 1) hay 10.500.000 (Phụ lục 2); tài liệu tự kết luận 10,5 triệu theo số học, chờ Hải xác nhận.",
+    "Mâu thuẫn giá 2: VAS to IFRS mua lẻ giảm 25% (Phụ lục 2) so với quy định 10% mua lẻ (Điều 4.1); chưa rõ cố ý hay lỗi đánh máy.",
+    "Chưa có: bản RO của VAS to IFRS có tồn tại không (bảng giá chỉ liệt kê CertIFR và DipIFR cho RO).",
+    "Chưa có: lệ phí thi CertIFR và DipIFR (VND), ngày thi và hạn đăng ký cụ thể từng kỳ; điều kiện đầu vào DipIFR hiện hành cần xác nhận trên ACCA.",
+    "Chưa có: chính sách payment plan, bảo lưu, hoàn tiền, bảo hành học lại khi trượt DipIFR.",
+    "Chưa có: pass rate chuẩn hóa (CertIFR ~100%, DipIFR ~80% đều chưa dùng được) và pass rate DipIFR toàn cầu theo kỳ của ACCA.",
+    "Chưa có: dữ liệu alumni (ứng dụng nghề, thăng tiến, lương), testimonial, case story thật; đây là khoảng trống lớn nhất, nên chưa có intent lương/việc làm có số liệu.",
+    "Chưa có: roster giảng viên (tên, chức danh được phép công khai) nên lợi thế 'giảng viên thực chiến' mới ở mức claim.",
+    "Chưa có: xác nhận cấp độ ACCA Approved Learning Partner (Gold) của SAPP; số liệu quy mô ACCA (hội viên, quốc gia).",
+    "Chưa có: danh mục học liệu độc quyền (giáo trình, question bank, mock bank); thời lượng lịch (tháng) của toàn lộ trình.",
+    "Chưa có: giá thị trường dịch vụ tư vấn chuyển đổi (cho ROI); thông tin kiểm chứng về chương trình Smart Train/TACA; tỷ lệ referral; dữ liệu P1/P2/P3 và FDI/nội địa thật (ba persona chỉ là giả thuyết).",
+    "Chưa có: nhận diện hình ảnh IFRS (palette, style, typography, design system); chỉ có quy chuẩn kích thước/định dạng ảnh dùng chung.",
+    "Mâu thuẫn tài liệu: x-outline-ifrs-3.md, x-outline-ifrs-5.md, x-outline-ifrs-6.md chứa claim mà DNA cấm hoặc không có: lộ trình '07 tháng', mốc 30%/50%/100% năng lực, tỷ lệ đỗ CertIFR 100% và DipIFR 80%, 'đầu tiên và duy nhất tại Việt Nam có học viên đỗ DipIFR', giảng viên bằng ACCA/CFA/CPA, hỗ trợ chuyên môn trong 4h, giáo trình song ngữ/UDL, mock test miễn phí. Không dùng các claim này; chỉ dùng outline làm mẫu tư duy cấu trúc. Bản x-outline-ifrs-3-new.md đã bỏ các claim này.",
+    "Mâu thuẫn nhẹ: prompt Gemini cho phép xưng 'chúng tôi - bạn/anh/chị' và gọi TT99 là 'bước chuẩn bị kỹ thuật bắt buộc', trong khi tone-and-voice cấm 'bạn' và guard rail chỉ cho phép 'tiệm cận, chuẩn bị'; ưu tiên DNA 8 và 13.",
+    "Lưu ý nội dung: DNA đề nghị không mở bài bằng 'IFRS là gì' cho P1, nhưng outline mẫu đặt H1 dạng 'IFRS x Là Gì?' cho SEO; cần quyết định theo từng bài (đối tượng P1 hay P2/P3).",
+    "Lưu ý kỹ thuật: curriculum CertIFR dùng IAS 1 cho trình bày BCTC, còn VAS to IFRS dùng 'IFRS 18 vs VAS 21'; cần xác nhận chuẩn mực áp dụng và ngày hiệu lực khi viết bài về trình bày BCTC.",
+    "Dấu hiệu cũ: bộ DNA đề ngày 06/2026, phần lớn mục chưa được ký (Reviewed by: CHỜ SIGN-OFF) và còn nhiều ô CẦN XÁC NHẬN; các mốc như 'năm tài chính đầu tiên dưới TT99 đang diễn ra', syllabus ACCA (cập nhật khoảng 01/04 hằng năm) và kỳ thi DipIFR tháng 12 cần đối chiếu thời điểm hiện tại. Số liệu kỹ thuật VAS 11/IFRS 3/IFRS 5/IFRS 6 chỉ có trong outline mẫu, chưa có nguồn chuẩn mực gốc trong Knowledge."
+  ]
+}

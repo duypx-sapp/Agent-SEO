@@ -1,0 +1,1833 @@
+{
+  "product": "cgma",
+  "label": "CGMA",
+  "version": "Bộ DNA CGMA v2.0 (06/2026; index cập nhật 11/06/2026) + tài liệu tổng quan/chiến lược 2025–03/2026",
+  "builtFrom": [
+    "cgma/index.md",
+    "cgma/01-product-overview.md",
+    "cgma/02-product-curriculum.md",
+    "cgma/03-product-outcomes.md",
+    "cgma/04-product-differentiation.md",
+    "cgma/05-product-pricing.md",
+    "cgma/06-icp-profile.md",
+    "cgma/07-customer-journey.md",
+    "cgma/08-messaging-framework.md",
+    "cgma/09-content-pillars.md",
+    "cgma/10-sales-script-framework.md",
+    "cgma/11-objection-library.md",
+    "cgma/12-faq-sales.md",
+    "cgma/13-tone-and-voice.md",
+    "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+    "cgma/250326-cgma-s-biz-model-chien-luoc-dieu-chinh.md",
+    "cgma/tong-quan-cgma.md",
+    "cgma/x-design-system-cgma.md",
+    "cgma/x-prompt-gemini-cgma.md",
+    "_shared/quy-chuan-hinh-anh.md"
+  ],
+  "identity": {
+    "oneLiner": "CGMA Fast Track to CFO (CFO Programme) là lộ trình thi đặc cách giúp lãnh đạo tài chính cấp cao có danh vị CGMA qua một kỳ thi duy nhất (SCS), do SAPP Academy triển khai tại Việt Nam.",
+    "whatItIs": "CGMA (Chartered Global Management Accountant) là danh vị nghề nghiệp quốc tế về quản trị tài chính chiến lược, do AICPA & CIMA đồng cấp; lộ trình CFO Programme (Fast Track) miễn tối đa 15/16 môn, chỉ thi Strategic Case Study (SCS), sau đó hoàn tất PER để nhận ACMA/FCMA + CGMA. Là leadership credential, không phải khóa kế toán kỹ thuật.",
+    "awardingBody": "AICPA & CIMA (liên minh AICPA – Hoa Kỳ, 1887 và CIMA – Anh Quốc, 1919)",
+    "audience": [
+      "CFO / Finance Director / Head of Finance có từ 10 năm kinh nghiệm ở cấp C-level hoặc board-level (P1, fit cao nhất)",
+      "Senior Finance Manager / Financial Controller / Kế toán trưởng 8–12 năm kinh nghiệm trên lộ trình lên CFO (P2, nguồn lead nhiều nhất; cần thẩm định hồ sơ kỹ)",
+      "CEO / Founder có trách nhiệm P&L, tham gia sâu quản trị tài chính, đang gọi vốn/M&A (P3)"
+    ],
+    "notFor": [
+      "Người chưa đủ 10 năm kinh nghiệm cấp C-level/board-level cho CFO Programme: có thể thuộc Senior Executive Programme (≥6 năm senior + ≥3 năm quản lý, thi 2 kỳ) hoặc Professional Gateway (≥4 năm, thi 3 kỳ); không được ép vào CFO Programme",
+      "Người mới vào nghề / cần nền tảng kế toán từ đầu (CGMA Fast Track không dạy lại kiến thức nền)",
+      "Người chọn chi phí là tiêu chí số 1 (SAPP định vị Premium, học phí cao nhất phân khúc)",
+      "Người chỉ làm trong SME nội địa không có yếu tố quốc tế: cần qualify thêm mục tiêu sự nghiệp trước khi tư vấn"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "topic": "positioning",
+      "statement": "Chứng chỉ CGMA do liên minh AICPA & CIMA cấp; SAPP Academy (BU CGMA) là đơn vị triển khai tại Việt Nam.",
+      "quote": "Tổ chức cấp: Liên minh AICPA & CIMA",
+      "source": "cgma/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F2",
+      "topic": "other",
+      "statement": "CGMA là danh vị nghề nghiệp quốc tế dành cho lãnh đạo tài chính cấp cao, do AICPA & CIMA đồng cấp; khác ACCA và IFRS.",
+      "quote": "danh vị nghề nghiệp quốc tế dành cho lãnh đạo tài chính cấp cao, do AICPA & CIMA đồng cấp",
+      "source": "cgma/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F3",
+      "topic": "duration",
+      "statement": "Mô tả sản phẩm nêu giá trị 'qua một kỳ thi chiến lược duy nhất, trong 3 tháng'. Con số thời gian này không thống nhất giữa các tài liệu (khóa SAPP 8 tuần; tong-quan nêu 3–6 tháng từ đăng ký đến thi; tone nêu 2–3 tháng).",
+      "quote": "CGMA Fast Track to CFO là lộ trình thi đặc cách giúp nhà quản lý tài chính cấp cao sở hữu danh vị quốc tế CGMA qua duy nhất một kỳ thi chiến lược, trong 3 tháng.",
+      "source": "cgma/01-product-overview.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F4",
+      "topic": "duration",
+      "statement": "Khóa huấn luyện tại SAPP kéo dài 8 tuần (cập nhật 2026), không phải 12–14 tuần.",
+      "quote": "Thời gian khoá học | 8 tuần",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F5",
+      "topic": "curriculum",
+      "statement": "Chương trình SAPP có 12 buổi: 4 buổi E-learning lý thuyết (LMS) + 8 buổi Live trực tiếp/Zoom; không phải 30 buổi.",
+      "quote": "12 buổi (4 buổi E-learning lý thuyết + 8 buổi Live trực tiếp/Zoom)",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F6",
+      "topic": "curriculum",
+      "statement": "Triết lý học case-first: không học chay lý thuyết; lý thuyết E3/P3/F3 chỉ ở dạng mindmap tóm tắt, thời lượng live tập trung giải case (exam case, live case, local case).",
+      "quote": "Case-first: Không học chay lý thuyết. Lý thuyết E3/P3/F3 chỉ ở dạng mindmap tóm tắt để nắm tổng quan.",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F7",
+      "topic": "curriculum",
+      "statement": "Ba khối kiến thức Strategic Level: E3 = Strategic Management, P3 = Risk Management, F3 = Financial Strategy (môn của CGMA/CIMA, không phải ACCA), cộng một kỳ thi tích hợp SCS.",
+      "quote": "E3 = Strategic Management, P3 = Risk Management, F3 = Financial Strategy.",
+      "source": "cgma/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F8",
+      "topic": "curriculum",
+      "statement": "Theo file differentiation, lớp case-based là offline (War Room / Decision Room); Zoom chỉ là lựa chọn cho học viên ở xa. MÂU THUẪN với FAQ (không có lớp offline).",
+      "quote": "Lớp học case-based là offline (War Room / Decision Room)",
+      "source": "cgma/04-product-differentiation.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F9",
+      "topic": "curriculum",
+      "statement": "Theo FAQ sales, SAPP triển khai hoàn toàn Hybrid (E-learning + Live-class trực tuyến) và không có lớp offline. MÂU THUẪN với file differentiation.",
+      "quote": "SAPP hiện triển khai hoàn toàn Hybrid Learning (E-learning tự học + Live-class trực tuyến) — không có lớp offline",
+      "source": "cgma/12-faq-sales.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F10",
+      "topic": "duration",
+      "statement": "8 buổi Live diễn ra vào cuối tuần (thứ 7 hoặc chủ nhật), 2,5–3 giờ mỗi buổi; E-learning tự học linh hoạt trên LMS.",
+      "quote": "Cuối tuần (thứ 7 hoặc chủ nhật) — 2,5–3 giờ/buổi",
+      "source": "cgma/12-faq-sales.md",
+      "status": "current"
+    },
+    {
+      "id": "F11",
+      "topic": "duration",
+      "statement": "Lộ trình CIMA tiêu chuẩn (không đặc cách): học viên trung bình mất khoảng bốn năm để hoàn thành các cấp độ và PER.",
+      "quote": "học viên trung bình thường mất khoảng bốn năm để hoàn thành toàn bộ các cấp độ chuyên môn và đáp ứng yêu cầu kinh nghiệm thực tế (PER) ba năm",
+      "source": "cgma/tong-quan-cgma.md",
+      "status": "current"
+    },
+    {
+      "id": "F12",
+      "topic": "pricing",
+      "statement": "Học phí niêm yết SAPP là 45.000.000 VNĐ, hiệu lực từ 01/01/2026; SAPP vận hành một gói duy nhất. Lưu ý: tone-and-voice cấm công bố giá công khai trong content marketing.",
+      "quote": "Học phí niêm yết | 45.000.000 VNĐ | Hiệu lực từ 01/01/2026",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F13",
+      "topic": "pricing",
+      "statement": "Lệ phí CIMA áp dụng gói Vietnam Package £2,200 (~71 triệu VNĐ), học viên tự nộp trên MyCIMA; bao gồm phí đăng ký, phí thi SCS lần đầu và phí đơn xin hội viên.",
+      "quote": "CFO Programme — Vietnam Package | £2,200 | ~71.000.000 VNĐ",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F14",
+      "topic": "pricing",
+      "statement": "Tổng đầu tư thực tế ước tính cho lần thi đầu (không trượt) khoảng 116 triệu VNĐ = học phí SAPP 45M + CIMA 71M (tỷ giá tham khảo ~32.300 VNĐ/GBP).",
+      "quote": "Tổng đầu tư thực tế: ~116 triệu VNĐ (SAPP 45M + CIMA 71M)",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F15",
+      "topic": "pricing",
+      "statement": "Phí hội viên hằng năm để duy trì danh vị: ACMA £365/năm, FCMA £385/năm (2026). MÂU THUẪN: FAQ nêu 135 GBP/năm; tong-quan nêu £335/năm.",
+      "quote": "Phí hội viên CIMA hàng năm — ACMA: £365/năm, FCMA: £385/năm (2026).",
+      "source": "cgma/05-product-pricing.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F16",
+      "topic": "pricing",
+      "statement": "FAQ nêu Fast Track Exemption Fee 315 GBP (không hoàn lại nếu hồ sơ bị từ chối). MÂU THUẪN với file pricing (gói all-in £2,200) và tong-quan (không có phí xin miễn giảm).",
+      "quote": "Fast Track Exemption Fee (phí xét duyệt đặc cách) | 315 GBP | ~10.200.000 VNĐ",
+      "source": "cgma/12-faq-sales.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F17",
+      "topic": "pricing",
+      "statement": "Trả góp thẻ tín dụng 0% lãi suất kỳ hạn 3, 6 hoặc 9 tháng qua 25+ ngân hàng; ngoài ra có phân kỳ nội bộ SAPP 60% khi đăng ký và 40% sau 45 ngày.",
+      "quote": "Kỳ hạn: 3, 6, hoặc 9 tháng qua 25+ ngân hàng thương mại",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F18",
+      "topic": "pricing",
+      "statement": "Phiên bản Geneva (Hybrid, 7 ngày) của CFO Programme do AICPA & CIMA tổ chức có học phí EUR 7,700 cộng VAT (ví dụ khóa 2025); không phải giá áp dụng cho học viên Việt Nam qua SAPP.",
+      "quote": "Học phí: EUR 7,700 (cộng thêm VAT), thanh toán một lần.",
+      "source": "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F19",
+      "topic": "requirements",
+      "statement": "CFO Programme yêu cầu từ 10 năm kinh nghiệm trong finance/business ở cấp C-level hoặc board-level và chỉ thi 1 kỳ SCS (vào thẳng Strategic Level). Ngưỡng 10 năm do CIMA quy định, hồ sơ phải được CIMA thẩm định.",
+      "quote": "≥10 năm kinh nghiệm trong finance/business, ở cấp C-level hoặc board-level (CFO, CEO, Finance Director, thành viên Ban Giám đốc)",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F20",
+      "topic": "requirements",
+      "statement": "Senior Executive Programme: từ 6 năm kinh nghiệm senior + 3 năm quản lý, thi 2 kỳ (MCS + SCS). Phù hợp lead 6–9 năm; SAPP chưa chốt triển khai lộ trình này.",
+      "quote": "≥6 năm kinh nghiệm cấp senior + ≥3 năm ở vị trí quản lý | 2 kỳ thi (MCS + SCS)",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F21",
+      "topic": "requirements",
+      "statement": "Fast Track cho phép miễn tối đa 15/16 môn thi, tùy hồ sơ kinh nghiệm được CIMA thẩm định; điều kiện còn lại là đỗ SCS.",
+      "quote": "học viên được miễn giảm tối đa 15 trong tổng số 16 môn thi (phụ thuộc vào hồ sơ kinh nghiệm được CIMA thẩm định)",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F22",
+      "topic": "requirements",
+      "statement": "Sau khi đỗ SCS phải hoàn thành PER: tối thiểu 3 năm kinh nghiệm thực tế có xác nhận, khai báo qua MyCIMA; ICP 7–10 năm kinh nghiệm thường đã đáp ứng.",
+      "quote": "Tối thiểu 3 năm kinh nghiệm thực tế có xác nhận (verified relevant professional experience) trong vai trò tài chính.",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F23",
+      "topic": "exam",
+      "statement": "SCS: thí sinh đóng vai CFO tập đoàn giả định, xử lý 3 tình huống trong 180 phút, viết báo cáo tư vấn bằng tiếng Anh học thuật.",
+      "quote": "Học viên đóng vai CFO của một tập đoàn giả định, xử lý 3 tình huống khẩn cấp độc lập trong 180 phút, viết báo cáo tư vấn bằng tiếng Anh học thuật.",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F24",
+      "topic": "exam",
+      "statement": "SCS có 4 kỳ thi mỗi năm: tháng 2, 5, 8, 11.",
+      "quote": "Chu kỳ thi | 4 kỳ/năm — Tháng 2, Tháng 5, Tháng 8, Tháng 11",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F25",
+      "topic": "exam",
+      "statement": "Điểm đỗ SCS là Scaled Score từ 80/150 (~53%); tài liệu yêu cầu xác nhận lại trên MyCIMA trước mỗi kỳ.",
+      "quote": "Điểm đỗ chuẩn | Scaled Score từ 80/150 trở lên",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F26",
+      "topic": "exam",
+      "statement": "Tỷ trọng năng lực chấm SCS: Strategic Skills 40%, Business Skills 25%, People Skills 20%, Technical Skills 15% (nền tảng xuyên suốt: Digital Mindset & Ethics).",
+      "quote": "Strategic Skills (Năng lực chiến lược) | 40% | Business Skills (Tư duy kinh doanh) | 25% | People Skills (Kỹ năng quản trị con người) | 20% | Technical Skills (Kỹ thuật tài chính) | 15%",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F27",
+      "topic": "exam",
+      "statement": "Cuối khóa (tuần 8) có một Mock Exam Final trên phần mềm mô phỏng giao diện CIMA, chiều cùng ngày là CFO Debrief nhóm; không có Mock 1/Mock 2 riêng và không có feedback 1-on-1.",
+      "quote": "thi áp lực thời gian thật trên phần mềm mô phỏng giao diện CIMA (180 phút, đúng cấu trúc đề thật)",
+      "source": "cgma/02-product-curriculum.md",
+      "status": "current"
+    },
+    {
+      "id": "F28",
+      "topic": "requirements",
+      "statement": "SCS thi hoàn toàn bằng tiếng Anh nên cần đọc hiểu pre-seen và viết văn xuôi tiếng Anh rõ nghĩa; SAPP giảng bằng tiếng Việt và không dạy tiếng Anh.",
+      "quote": "kỳ thi SCS là tiếng Anh hoàn toàn — học viên phải viết báo cáo tư vấn bằng tiếng Anh học thuật",
+      "source": "cgma/12-faq-sales.md",
+      "status": "current"
+    },
+    {
+      "id": "F29",
+      "topic": "outcomes",
+      "statement": "Người hoàn thành lộ trình nhận danh xưng FCMA hoặc ACMA kèm CGMA.",
+      "quote": "Ứng viên sẽ nhận được danh xưng FCMA hoặc ACMA.",
+      "source": "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+      "status": "current"
+    },
+    {
+      "id": "F30",
+      "topic": "outcomes",
+      "statement": "FCMA đòi hỏi tối thiểu 10 năm kinh nghiệm tài chính, trong đó 3 năm ở cấp chiến lược cao cấp; không đủ thì được trao ACMA và có thể nộp đơn nâng lên FCMA sau khi tích lũy thêm kinh nghiệm.",
+      "quote": "Để đạt được danh xưng FCMA, ứng viên phải chứng minh có tối thiểu 10 năm kinh nghiệm tài chính, trong đó có 3 năm ở cấp độ chiến lược cao cấp (senior strategic level)",
+      "source": "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+      "status": "current"
+    },
+    {
+      "id": "F31",
+      "topic": "outcomes",
+      "statement": "Timeline nhận danh vị: file outcomes nêu 3–4 tháng sau khóa (đỗ SCS + PER) nhưng FAQ nêu 6 tháng. Chưa thống nhất.",
+      "quote": "Sau 3–4 tháng (Đỗ SCS + hoàn tất PER)",
+      "source": "cgma/03-product-outcomes.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F32",
+      "topic": "outcomes",
+      "statement": "Pass rate SCS toàn cầu lần thi đầu được ghi 51% (cập nhật 2026); dải lịch sử 48–62% hoặc 50–62% tùy file; pass rate của SAPP chưa có dữ liệu.",
+      "quote": "Pass rate SCS — lần thi đầu | [Chưa có data] | 51% (cập nhật 2026)",
+      "source": "cgma/03-product-outcomes.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F33",
+      "topic": "outcomes",
+      "statement": "Mức tăng thu nhập 35–50% sau CGMA là số liệu nước ngoài, chưa chứng thực tại Việt Nam; không dùng như bằng chứng của SAPP hay làm proof point riêng cho Việt Nam.",
+      "quote": "Từ nghiên cứu nước ngoài — chưa được chứng thực tại VN",
+      "source": "cgma/03-product-outcomes.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F34",
+      "topic": "outcomes",
+      "statement": "Khảo sát lương GAAPweb 2024 (Vương quốc Anh, không phải Việt Nam): người giữ danh vị CGMA có lương trung bình trên £71,000. Dùng làm tham chiếu quốc tế, ghi rõ nguồn và phạm vi.",
+      "quote": "CGMA designation holders có mức lương trung bình trên £71,000",
+      "source": "cgma/tong-quan-cgma.md",
+      "status": "current"
+    },
+    {
+      "id": "F35",
+      "topic": "outcomes",
+      "statement": "SAPP mới hoàn thành Cohort 1 với số học viên nhỏ nên chưa công bố được pass rate, tỷ lệ thăng tiến, mức tăng thu nhập của alumni.",
+      "quote": "SAPP mới hoàn thành Cohort 1 với số học viên nhỏ — chưa đủ cơ sở thống kê để công bố.",
+      "source": "cgma/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F36",
+      "topic": "policy",
+      "statement": "Dịch vụ Concierge hồ sơ (đã gồm trong học phí): chuyên viên SAPP làm 1-on-1 dịch thuật, công chứng, tối ưu hồ sơ kinh nghiệm theo ngôn ngữ CIMA, nộp và theo dõi phê duyệt.",
+      "quote": "Chuyên viên SAPP làm việc 1-on-1: dịch thuật, công chứng, tối ưu hồ sơ kinh nghiệm theo ngôn ngữ CIMA, nộp và theo dõi trạng thái phê duyệt.",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F37",
+      "topic": "policy",
+      "statement": "Bảo hành học lại: đủ điều kiện (>80% Live-class và hoàn thành Mock) mà không đỗ SCS thì SAPP tài trợ 100% học phí khóa kế tiếp; học viên tự trả lệ phí thi lại CIMA (~10 triệu VNĐ). Điều kiện '2 Mock Exam' đang chờ BUH sửa vì chương trình chỉ có 1 Mock Final.",
+      "quote": "Nếu đáp ứng cả 2 điều kiện nhưng không đỗ SCS → SAPP tài trợ 100% học phí khóa kế tiếp.",
+      "source": "cgma/05-product-pricing.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F38",
+      "topic": "policy",
+      "statement": "Bảo lưu tối đa 12 tháng, yêu cầu bằng văn bản trước khai giảng ít nhất 7 ngày làm việc, không phạt phí.",
+      "quote": "Bảo lưu tối đa 12 tháng. Yêu cầu bằng văn bản trước khai giảng ít nhất 7 ngày làm việc. Không phát sinh phí phạt.",
+      "source": "cgma/05-product-pricing.md",
+      "status": "current"
+    },
+    {
+      "id": "F39",
+      "topic": "faculty",
+      "statement": "Theo bảng so sánh, giảng viên SAPP 100% là FCMA/ACMA đang giữ vị trí CFO/Director. Biz model cảnh báo duy trì đội CFO có CGMA là thách thức vận hành.",
+      "quote": "Giảng viên | 100% FCMA/ACMA, đang giữ vị trí CFO/Director",
+      "source": "cgma/04-product-differentiation.md",
+      "status": "current"
+    },
+    {
+      "id": "F40",
+      "topic": "positioning",
+      "statement": "AICPA & CIMA công bố CGMA được công nhận tại 188 quốc gia và vùng lãnh thổ (2025). tong-quan nêu 180 quốc gia.",
+      "quote": "Phạm vi công nhận | 188 quốc gia và vùng lãnh thổ",
+      "source": "cgma/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F41",
+      "topic": "positioning",
+      "statement": "C-Network CGMA@SAPP là cộng đồng C-level đương nhiệm đang hình thành từ các cohort CGMA và hệ sinh thái SAPP; một trong bốn điểm khác biệt, cần diễn đạt là 'đang hình thành'.",
+      "quote": "Đang hình thành — cộng đồng C-level đương nhiệm từ cohort CGMA + hệ sinh thái SAPP",
+      "source": "cgma/04-product-differentiation.md",
+      "status": "current"
+    },
+    {
+      "id": "F42",
+      "topic": "positioning",
+      "statement": "Prompt SEO mô tả SAPP là đơn vị đào tạo được ủy quyền độc quyền CGMA tại Việt Nam; file differentiation lại nói chưa có đối thủ trực tiếp được đặt tên và nhắc 'trung tâm truyền thống đối tác liên kết CIMA lâu năm'. Cần xác nhận trước khi dùng chữ 'độc quyền'.",
+      "quote": "là đơn vị đào tạo được uỷ quyền độc quyền CGMA tại Việt Nam",
+      "source": "cgma/x-prompt-gemini-cgma.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F43",
+      "topic": "positioning",
+      "statement": "FAQ nêu AICPA và CIMA chính thức hợp nhất chương trình CGMA từ năm 2017; file content-pillars (headline mẫu) nêu 'từ 2012'. Chưa thống nhất.",
+      "quote": "Cả hai đã chính thức hợp nhất chương trình CGMA từ năm 2017 và hiện quản lý chứng chỉ này dưới tên thương hiệu chung.",
+      "source": "cgma/12-faq-sales.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F44",
+      "topic": "policy",
+      "statement": "Trước khi đăng ký, có thể đặt phiên Eligibility Check 30 phút với đội Concierge để đánh giá sơ bộ hồ sơ, miễn phí và không cam kết.",
+      "quote": "học viên có thể đăng ký một phiên Eligibility Check 30 phút với đội Concierge để sơ bộ đánh giá hồ sơ — hoàn toàn miễn phí, không cam kết.",
+      "source": "cgma/12-faq-sales.md",
+      "status": "current"
+    },
+    {
+      "id": "F45",
+      "topic": "policy",
+      "statement": "SAPP có Corporate Sponsorship Package cho doanh nghiệp muốn nâng cấp năng lực đội Finance Leadership; đăng ký nhóm từ 2 người có ưu đãi Nhóm (nội dung gói chi tiết không có trong tài liệu).",
+      "quote": "dành cho doanh nghiệp muốn nâng cấp năng lực toàn đội Finance Leadership",
+      "source": "cgma/12-faq-sales.md",
+      "status": "current"
+    },
+    {
+      "id": "F46",
+      "topic": "pricing",
+      "statement": "File objection-library (và tone nhiều chỗ) còn dùng mức học phí cũ '39–46M'; pricing v2.0 là 45 triệu SAPP / ~116 triệu tổng đầu tư. Không dùng 39–46M.",
+      "quote": "39–46M có xứng đáng không?",
+      "source": "cgma/11-objection-library.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F47",
+      "topic": "pricing",
+      "statement": "Script OBJ-02 nói hoàn vốn khoảng 2 tháng dựa trên delta lương 25–30 triệu/tháng (lương Senior FM 35–55 triệu, CFO 80–120 triệu, không nêu nguồn). MÂU THUẪN với payback ~9–10 tháng (pricing, FAQ, messaging).",
+      "quote": "toàn bộ học phí 39–46 triệu hoàn vốn trong khoảng 2 tháng sau khi lên vị trí CFO",
+      "source": "cgma/11-objection-library.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F48",
+      "topic": "positioning",
+      "statement": "File objection-library nêu AICPA & CIMA có 650,000+ hội viên tại 150+ quốc gia; overview nêu 597.000+ và 188 quốc gia. Số liệu không thống nhất.",
+      "quote": "650,000+ hội viên tại 150+ quốc gia",
+      "source": "cgma/11-objection-library.md",
+      "status": "needs_confirm"
+    }
+  ],
+  "entities": [
+    {
+      "name": "CGMA",
+      "type": "danh vị",
+      "definition": "Chartered Global Management Accountant: danh vị nghề nghiệp quốc tế cho lãnh đạo tài chính, do AICPA & CIMA đồng cấp."
+    },
+    {
+      "name": "AICPA",
+      "type": "tổ chức cấp",
+      "definition": "American Institute of Certified Public Accountants, Hoa Kỳ, thành lập 1887."
+    },
+    {
+      "name": "CIMA",
+      "type": "tổ chức cấp",
+      "definition": "Chartered Institute of Management Accountants, Anh Quốc, thành lập 1919; hiệp hội kế toán quản trị."
+    },
+    {
+      "name": "ACMA",
+      "type": "danh xưng hội viên",
+      "definition": "Associate Chartered Management Accountant: danh xưng khi kinh nghiệm chưa đủ chuẩn Fellow."
+    },
+    {
+      "name": "FCMA",
+      "type": "danh xưng hội viên",
+      "definition": "Fellow Chartered Management Accountant: cần ≥10 năm kinh nghiệm tài chính, trong đó 3 năm ở cấp chiến lược cao cấp."
+    },
+    {
+      "name": "CFO Programme (CGMA Fast Track)",
+      "type": "lộ trình",
+      "definition": "Lộ trình Fast Track cao nhất của CIMA: ≥10 năm kinh nghiệm C-level, miễn tối đa 15/16 môn, chỉ thi 1 kỳ SCS."
+    },
+    {
+      "name": "Senior Executive Programme",
+      "type": "lộ trình",
+      "definition": "Lộ trình Fast Track thứ hai: ≥6 năm senior + ≥3 năm quản lý, thi MCS + SCS."
+    },
+    {
+      "name": "Professional Gateway",
+      "type": "lộ trình",
+      "definition": "Lộ trình Fast Track cho ≥4 năm kinh nghiệm, thi OCS + MCS + SCS."
+    },
+    {
+      "name": "SCS",
+      "type": "phần thi",
+      "definition": "Strategic Case Study: kỳ thi tích hợp duy nhất của CFO Programme, 180 phút, 3 phần mỗi phần 60 phút, tự luận tiếng Anh trên máy."
+    },
+    {
+      "name": "E3 / P3 / F3",
+      "type": "khối kiến thức",
+      "definition": "Strategic Management / Risk Management / Financial Strategy ở Strategic Level."
+    },
+    {
+      "name": "Pre-seen",
+      "type": "tài liệu thi",
+      "definition": "Hồ sơ doanh nghiệp giả định CIMA công bố 6–8 tuần trước kỳ thi SCS."
+    },
+    {
+      "name": "PER",
+      "type": "yêu cầu",
+      "definition": "Practical Experience Requirements: ≥3 năm kinh nghiệm thực tế có xác nhận, khai báo qua MyCIMA sau khi đỗ SCS."
+    },
+    {
+      "name": "MyCIMA",
+      "type": "hệ thống",
+      "definition": "Hệ thống đăng ký thi, nộp PER và quản lý hồ sơ online của CIMA."
+    },
+    {
+      "name": "CBE",
+      "type": "hình thức thi",
+      "definition": "Computer-Based Exam: thi trên máy, tự luận 100%, tại Pearson VUE hoặc tại nhà có giám thị từ xa."
+    },
+    {
+      "name": "Concierge",
+      "type": "dịch vụ SAPP",
+      "definition": "Dịch vụ 1-on-1 xử lý hồ sơ Fast Track từ đánh giá đủ điều kiện đến nộp hồ sơ lên CIMA."
+    },
+    {
+      "name": "War Room / Decision Room",
+      "type": "format học",
+      "definition": "Format học case-based của SAPP, đóng vai C-suite xử lý tình huống dưới áp lực thời gian."
+    },
+    {
+      "name": "Mock Final + Group Debrief",
+      "type": "phần học",
+      "definition": "Thi thử 180 phút trên phần mềm mô phỏng CIMA vào buổi sáng, chiều CFO tổng kết nhóm."
+    },
+    {
+      "name": "C-Network",
+      "type": "cộng đồng",
+      "definition": "Cộng đồng C-level đang hình thành từ các cohort CGMA@SAPP."
+    },
+    {
+      "name": "CGMA Finance Leadership Programme (FLP)",
+      "type": "lộ trình chuẩn",
+      "definition": "Lộ trình học có hướng dẫn, đánh giá liên tục, thay 9 bài Objective Test; vẫn thi 3 kỳ Case Study."
+    },
+    {
+      "name": "CGMA Competency Framework",
+      "type": "khung năng lực",
+      "definition": "Bốn nhóm kỹ năng: Technical, Business, People, Leadership."
+    },
+    {
+      "name": "Career Architecture Review",
+      "type": "tên phiên tư vấn (P1)",
+      "definition": "Tên chuẩn của Advisory Session dành cho P1; không dùng 'tư vấn chương trình học'."
+    },
+    {
+      "name": "1:1 Executive Advisory Session",
+      "type": "tên phiên tư vấn (P2)",
+      "definition": "Tên chuẩn của Advisory Session 30 phút dành cho P2 (phân tích gap, thiết kế lộ trình)."
+    },
+    {
+      "name": "CEO Profile Review",
+      "type": "tên phiên tư vấn (P3)",
+      "definition": "Tên chuẩn của Advisory Session dành cho P3 (CEO có P&L); không dùng 'tư vấn học phí'."
+    },
+    {
+      "name": "Eligibility Check",
+      "type": "công cụ/offer",
+      "definition": "Form 3 phút hoặc phiên 30 phút với Concierge để xác nhận lead có fit CFO Programme không; không xác nhận đủ điều kiện qua chat/email."
+    },
+    {
+      "name": "Corporate Sponsorship Package",
+      "type": "chương trình doanh nghiệp",
+      "definition": "Gói để công ty tài trợ học phí cho CFO/CEO/đội finance; chi tiết chưa có trong tài liệu."
+    },
+    {
+      "name": "Commitment Ladder (L1–L7)",
+      "type": "khung funnel",
+      "definition": "Thang cam kết từ tải tài liệu (L1) đến đăng ký (L7); P2 phải đi đủ bậc, P3 vào từ L3 hoặc referral."
+    }
+  ],
+  "attributes": {
+    "root": [
+      "CGMA là danh vị kế toán quản trị quốc tế do AICPA & CIMA cấp",
+      "Có ba khối Strategic Level E3/P3/F3 và kỳ thi SCS",
+      "Cần PER 3 năm để nhận danh vị; phải đóng phí hội viên và khai báo CPD hằng năm",
+      "Phân biệt ACMA và FCMA"
+    ],
+    "unique": [
+      "Fast Track CFO Programme: chỉ thi 1 kỳ SCS, miễn tối đa 15/16 môn tùy hồ sơ",
+      "SAPP: Concierge hồ sơ 1-on-1, Case Study Framework Handbook, Mock Final trên phần mềm CIMA + Group Debrief CFO, C-Network",
+      "Học case-first theo format War Room, lớp toàn C-level đương nhiệm"
+    ],
+    "rare": [
+      "Tỷ trọng chấm SCS 40/25/20/15",
+      "Tiêu chí FCMA vs ACMA (3 năm cấp chiến lược cao cấp ở 3 lĩnh vực lãnh đạo)",
+      "Vietnam Package £2,200 so với phiên bản Geneva EUR 7,700",
+      "Điều kiện thẩm định hồ sơ (CV, bản scan danh thiếp, bảng điểm, hộ chiếu) và quy trình sàng lọc của CIMA"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "P1 — Established CFO / Finance Director / Head of Finance (38–45 tuổi, 12–18 năm kinh nghiệm, DN vừa–lớn); fit cao nhất, quyết định nhanh 4–8 tuần khi có trigger",
+      "pains": [
+        "Có kinh nghiệm thực chiến nhưng chưa có credential quốc tế phản ánh đúng vai trò",
+        "Cần uy tín khi làm việc với đối tác/nhà đầu tư nước ngoài, M&A, IPO",
+        "Chưa được CEO/Board nhìn nhận là đối tác chiến lược; headhunter ghi 'international finance credential preferred'",
+        "Môi trường finance đổi nhanh (ESG, data-driven) nhưng chưa có framework hệ thống để cập nhật",
+        "Trigger mua: thăng chức/nhận vai trò CFO mới, gọi vốn/M&A/IPO, mở rộng quốc tế, đối tác yêu cầu credential, thấy peer CFO có CGMA"
+      ],
+      "goals": [
+        "Được công nhận là strategic finance leader ở cấp quốc tế",
+        "Tự tin trong đàm phán, báo cáo Board, ứng tuyển CFO ở công ty lớn hơn",
+        "Mở rộng peer network cùng tầm; không học cùng người mới vào nghề",
+        "Kênh tiếp cận hiệu quả: referral từ peer CFO, LinkedIn, Executive Roundtable; tên phiên tư vấn: Career Architecture Review"
+      ],
+      "objections": [
+        "Không có thời gian học thêm",
+        "CGMA là gì, có ai biết không (đặc biệt tại Việt Nam)",
+        "Đã có kinh nghiệm rồi thì cần credential làm gì (self-sufficiency)",
+        "Tổng đầu tư ~116 triệu có xứng đáng không (P1 hỏi ROI chiến lược, không phải delta lương)",
+        "Tại sao không chọn Executive MBA/INSEAD (rủi ro rò rỉ: đi tìm MBA và không quay lại)",
+        "Hay để qua quý/M&A deal này rồi tính (timing delay; không dùng urgency giả)"
+      ]
+    },
+    {
+      "segment": "P2 — Aspiring CFO (Senior Finance Manager / Financial Controller / Chief Accountant, 32–39 tuổi, 8–12 năm kinh nghiệm); volume ~50% ngân sách, fit trung bình, nurturing 4–8 tuần",
+      "pains": [
+        "Giỏi kỹ thuật nhưng bị xem là 'cần thêm strategic thinking'; bị kẹt 'trần kính' ở cấp trung",
+        "Thiếu credential đủ mạnh khi ứng tuyển CFO; ACCA/CMA/CPA không đủ tạo khác biệt",
+        "Không biết cụ thể mình thiếu gì; bị bỏ qua trong vòng tuyển CFO dù năng lực không kém",
+        "Trigger mua: bị bỏ qua vòng tuyển CFO, feedback 'cần thêm strategic thinking', đồng nghiệp được thăng tiến, thấy JD CFO ghi CGMA là lợi thế, review mục tiêu cuối/đầu năm"
+      ],
+      "goals": [
+        "Được nhìn nhận là ứng viên CFO thực thụ",
+        "Thăng tiến lên CFO trong 1–3 năm; không bị kẹt ở cấp trung",
+        "Có lộ trình rõ, gap được 'đặt tên'",
+        "Kênh hiệu quả: Facebook Ads, webinar, CFO Self-Assessment, email nurture; tên phiên tư vấn: 1:1 Executive Advisory Session"
+      ],
+      "objections": [
+        "Tôi có đủ điều kiện không, đủ senior chưa (chức danh không đủ; phải verify scope budget/forecast/business partnering)",
+        "Tôi đã có ACCA rồi, CGMA khác gì (nỗi lo ACCA bị phủ nhận)",
+        "Học phí và tổng chi phí cao, cần ROI cụ thể; cần trả góp/công ty tài trợ",
+        "Sợ không thi đậu, sợ viết báo cáo tiếng Anh (fear of failure, xử lý bằng sample module 48h và Mock Final)",
+        "Đang so sánh quá nhiều lựa chọn: ACCA module, Master in Finance, CFA, CGMA"
+      ]
+    },
+    {
+      "segment": "P3 — Finance-minded CEO / Founder / BU Leader (35–45 tuổi, có P&L, DN vừa đang scaling/gọi vốn/M&A); quyết định nhanh khi có trigger, vào qua referral hoặc event",
+      "pains": [
+        "Ra quyết định tài chính lớn nhưng thiếu framework bài bản, phụ thuộc cá nhân trong team finance",
+        "Chưa tự tin thảo luận unit economics, capital allocation với CFO, Board, investor",
+        "Không biết câu hỏi đúng để challenge đội finance; trigger: sắp gọi vốn/M&A, vừa thay CFO, thấy CEO peer có CGMA"
+      ],
+      "goals": [
+        "Ra quyết định kinh doanh tốt hơn, nâng chất lượng đối thoại với CFO",
+        "Credential quốc tế tăng uy tín với investor và đối tác",
+        "Kênh: referral từ CFO/FD, Executive Event, LinkedIn; tên phiên tư vấn: CEO Profile Review; framing là 'framework quản trị chiến lược tài chính cho business leader', không phải chứng chỉ kế toán"
+      ],
+      "objections": [
+        "CGMA là cho dân kế toán, tôi là CEO (relevance)",
+        "Tôi có đủ điều kiện không (cần xác nhận P&L responsibility thực sự)",
+        "Tôi bận lắm",
+        "Muốn để công ty chi trả: cần Corporate Sponsorship"
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "intent": "CGMA là gì? Chứng chỉ CGMA có phải kế toán quản trị quốc tế không?",
+      "type": "Definition",
+      "funnel": "TOFU",
+      "answerWith": [
+        "F2",
+        "F1",
+        "F7"
+      ],
+      "notes": "Nhấn mạnh leadership credential; không gọi là khóa học kế toán"
+    },
+    {
+      "intent": "Ai cấp chứng chỉ CGMA? AICPA và CIMA khác nhau thế nào?",
+      "type": "Definition",
+      "funnel": "TOFU",
+      "answerWith": [
+        "F1",
+        "F2"
+      ],
+      "notes": "Luôn viết đầy đủ AICPA & CIMA lần đầu; không dịch tên tổ chức"
+    },
+    {
+      "intent": "CFO Fast-track to CGMA / CFO Programme là gì?",
+      "type": "Definition",
+      "funnel": "TOFU",
+      "answerWith": [
+        "F19",
+        "F21",
+        "F3"
+      ],
+      "notes": "Chỉ đúng với lộ trình CFO Programme (≥10 năm C-level)"
+    },
+    {
+      "intent": "Học CGMA gồm những môn/khối kiến thức nào (E3, P3, F3, SCS)?",
+      "type": "Grouping",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F7",
+        "F6",
+        "F5",
+        "F26"
+      ],
+      "notes": "Tránh nhầm với môn ACCA"
+    },
+    {
+      "intent": "Học phí CGMA Fast Track bao nhiêu?",
+      "type": "Definition",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "notes": "tone-and-voice cấm công bố giá công khai trong content marketing; chỉ dùng trong ngữ cảnh được duyệt hoặc dẫn tới tư vấn"
+    },
+    {
+      "intent": "Tổng chi phí để có CGMA (học phí đào tạo + lệ phí CIMA) là bao nhiêu?",
+      "type": "Definition",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F14",
+        "F13",
+        "F12",
+        "F18"
+      ],
+      "notes": "Lệ phí CIMA phải xác nhận mỗi mùa tuyển sinh"
+    },
+    {
+      "intent": "Phí duy trì danh vị CGMA hằng năm và yêu cầu CPD?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F15"
+      ],
+      "notes": "Mâu thuẫn giữa £365/£385, £335 và 135 GBP; chưa chốt trước khi viết"
+    },
+    {
+      "intent": "CGMA có trả góp không, chính sách thanh toán thế nào?",
+      "type": "Boolean",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F17"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "Mất bao lâu để có CGMA bằng Fast Track? Học bao nhiêu tuần?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F4",
+        "F5",
+        "F3",
+        "F11",
+        "F31"
+      ],
+      "notes": "Số liệu thời gian không thống nhất (8 tuần khóa học, 2–3/3/3–6 tháng toàn quy trình); dùng 8 tuần cho khóa học và ghi rõ phạm vi"
+    },
+    {
+      "intent": "Vừa đi làm có học CGMA được không, lịch học thế nào?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F10",
+        "F5",
+        "F4"
+      ],
+      "notes": "Mâu thuẫn offline/online (F8 vs F9) cần xác nhận khi mô tả hình thức"
+    },
+    {
+      "intent": "Thi CGMA/SCS có khó không, tỷ lệ đỗ bao nhiêu?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F32",
+        "F25",
+        "F26",
+        "F23"
+      ],
+      "notes": "Chỉ dùng pass rate toàn cầu có nguồn; không dùng 86% pass rate SAPP chưa xác nhận"
+    },
+    {
+      "intent": "Kỳ thi Strategic Case Study (SCS) diễn ra thế nào: cấu trúc, thời lượng, lịch thi?",
+      "type": "How-to",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F23",
+        "F24",
+        "F28",
+        "F27"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "Điều kiện đăng ký CGMA Fast Track CFO Programme?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F19",
+        "F21",
+        "F22"
+      ],
+      "notes": "Không xác nhận đủ điều kiện khi chưa thẩm định hồ sơ"
+    },
+    {
+      "intent": "Tôi có 7–9 năm kinh nghiệm thì có đăng ký CGMA Fast Track được không?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F20",
+        "F19"
+      ],
+      "notes": "Giới thiệu Senior Executive Programme, mời Concierge đánh giá hồ sơ; không ép vào CFO Programme"
+    },
+    {
+      "intent": "Ai chưa nên học CGMA Fast Track?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F19",
+        "F20"
+      ],
+      "notes": "Dựa trên điều kiện cứng; không có tài liệu phân tích 'ai không nên học' đầy đủ (xem gaps)"
+    },
+    {
+      "intent": "Sau khi đỗ SCS cần làm gì để nhận danh vị CGMA (PER, nộp hồ sơ)?",
+      "type": "How-to",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F22",
+        "F29"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "ACMA và FCMA khác nhau thế nào?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F29",
+        "F30"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "Lương của người có CGMA là bao nhiêu? CGMA tăng lương bao nhiêu?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F34",
+        "F33",
+        "F35"
+      ],
+      "notes": "Chỉ có số quốc tế (UK £71,000; 35–50% chưa chứng thực VN); KHÔNG hứa mức tăng lương cụ thể"
+    },
+    {
+      "intent": "CGMA giúp thăng tiến lên CFO và cơ hội việc làm quốc tế thế nào?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F40",
+        "F31",
+        "F41"
+      ],
+      "notes": "Dùng ngôn ngữ 'mở ra cơ hội', không dùng 'chắc chắn lên CFO'"
+    },
+    {
+      "intent": "CGMA khác ACCA ở điểm nào? Đã có ACCA có nên học CGMA?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "cgma/12-faq-sales.md",
+        "cgma/11-objection-library.md",
+        "cgma/tong-quan-cgma.md"
+      ],
+      "notes": "Phân biệt theo category, không ranking tốt hơn/dễ hơn"
+    },
+    {
+      "intent": "CGMA và CMA (Mỹ) khác nhau thế nào, chọn cái nào?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "cgma/tong-quan-cgma.md"
+      ],
+      "notes": "Số liệu chi phí CMA/ACCA từ nguồn bên thứ ba trong tong-quan, cần ghi nguồn"
+    },
+    {
+      "intent": "CGMA và CFA khác nhau ra sao?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "cgma/11-objection-library.md"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "CGMA hay Executive MBA?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "cgma/12-faq-sales.md",
+        "cgma/11-objection-library.md"
+      ],
+      "notes": "Số liệu học phí MBA trong FAQ không có nguồn"
+    },
+    {
+      "intent": "CGMA Fast Track khác lộ trình CIMA thông thường (tự học 9 OT + 3 Case Study) thế nào?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F11",
+        "F21",
+        "cgma/tong-quan-cgma.md"
+      ],
+      "notes": "Tài liệu mâu thuẫn về số môn/chi phí lộ trình thường (15 môn lẻ >150 triệu vs 12 bài thi ~£5,424)"
+    },
+    {
+      "intent": "CGMA có được công nhận ở Việt Nam và quốc tế không?",
+      "type": "Boolean",
+      "funnel": "TOFU",
+      "answerWith": [
+        "F40",
+        "F1"
+      ],
+      "notes": "Thừa nhận nhận thức tại VN còn đang tăng trưởng; không so ranking"
+    },
+    {
+      "intent": "Fast Track được miễn bao nhiêu môn thi?",
+      "type": "Definition",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F21",
+        "F19"
+      ],
+      "notes": "Luôn kèm 'tối đa' và 'tùy hồ sơ CIMA phê duyệt'"
+    },
+    {
+      "intent": "Học CGMA ở SAPP khác nơi khác thế nào?",
+      "type": "Comparison",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F36",
+        "F27",
+        "F39",
+        "F41",
+        "F42"
+      ],
+      "notes": "Không nói xấu đối thủ; chữ 'độc quyền' cần xác nhận"
+    },
+    {
+      "intent": "Nếu học xong mà trượt SCS thì sao? Có bảo hành học lại không?",
+      "type": "Boolean",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F37"
+      ],
+      "notes": "Điều kiện '2 Mock Exam' đang chờ BUH sửa"
+    },
+    {
+      "intent": "Cần tiếng Anh ở mức nào để thi CGMA?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F28"
+      ],
+      "notes": ""
+    },
+    {
+      "intent": "Có bảo lưu hoặc hoàn tiền không?",
+      "type": "Boolean",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F38"
+      ],
+      "notes": "Chính sách hoàn tiền chi tiết có trong 05/12 nhưng chưa trích ở đây; xác nhận khi cần"
+    },
+    {
+      "intent": "Kiểm tra điều kiện CGMA Fast Track CFO Programme nhanh (Eligibility Check) như thế nào?",
+      "type": "How-to",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F44",
+        "F19",
+        "F20"
+      ],
+      "notes": "Framing là 'xác nhận mình thuộc nhóm đủ điều kiện', không phải 'kiểm tra để bị loại'; không xác nhận eligibility qua chat"
+    },
+    {
+      "intent": "CEO/Founder (không phải CFO) có nên học CGMA không?",
+      "type": "Boolean",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F19",
+        "F45",
+        "cgma/12-faq-sales.md"
+      ],
+      "notes": "Chỉ fit khi có P&L responsibility thực sự; không framing là 'chứng chỉ kế toán'; file 11 và 02 nêu điều kiện hơi khác nhau (xem gaps)"
+    },
+    {
+      "intent": "Vai trò CFO đang thay đổi thế nào (từ reporting sang strategic partnering) và cần năng lực gì?",
+      "type": "Definition",
+      "funnel": "TOFU",
+      "answerWith": [
+        "cgma/09-content-pillars.md",
+        "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+        "F26"
+      ],
+      "notes": "Content Trụ 1 không giới thiệu sản phẩm; số liệu '73% CFO' trong 08/09 chưa có nguồn"
+    },
+    {
+      "intent": "Công ty có thể tài trợ học phí CGMA cho nhân sự không (Corporate Sponsorship)?",
+      "type": "Boolean",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F45",
+        "F17"
+      ],
+      "notes": "Nội dung gói chưa có trong tài liệu; liên hệ Sales Ops"
+    },
+    {
+      "intent": "Đã có ACCA thì nên học CGMA trước hay sau, có bổ trợ không?",
+      "type": "Comparison",
+      "funnel": "MOFU",
+      "answerWith": [
+        "cgma/11-objection-library.md",
+        "cgma/12-faq-sales.md"
+      ],
+      "notes": "Tài liệu: ACCA trước, CGMA sau là chuỗi bổ trợ; không ranking"
+    },
+    {
+      "intent": "Khi nào khai giảng và lịch thi SCS gần nhất?",
+      "type": "Definition",
+      "funnel": "BOFU",
+      "answerWith": [
+        "F24"
+      ],
+      "notes": "Chưa có lịch cohort cụ thể; số slot là real-time; lịch 'T-8 tuần' trong content-pillars lệch với tháng thi 2/5/8/11"
+    },
+    {
+      "intent": "Mock exam / thi thử SCS diễn ra thế nào?",
+      "type": "How-to",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F27",
+        "F37"
+      ],
+      "notes": "Chỉ có 1 Mock Final; không phải 2 vòng/1-on-1"
+    },
+    {
+      "intent": "Hồ sơ Fast Track gồm những gì và quy trình nộp ra sao?",
+      "type": "How-to",
+      "funnel": "MOFU",
+      "answerWith": [
+        "F36",
+        "F22",
+        "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md"
+      ],
+      "notes": "Danh mục: đơn, CV chi tiết, danh thiếp, bảng điểm, chứng chỉ, hộ chiếu (tài liệu AICPA & CIMA)"
+    }
+  ],
+  "comparisons": [
+    {
+      "vs": "ACCA",
+      "axes": [
+        {
+          "axis": "Trọng tâm",
+          "thisProduct": "Kế toán quản trị, chiến lược kinh doanh, lãnh đạo (hướng CFO/C-suite)",
+          "other": "Kế toán tài chính, kiểm toán, thuế"
+        },
+        {
+          "axis": "Thời gian/chi phí (ước tính bên thứ ba)",
+          "thisProduct": "Đặc cách CFO Programme: 1 kỳ thi, gói CIMA £2,200 + học phí SAPP 45 triệu",
+          "other": "2–4 năm (13 môn), ước tính 192–256 triệu VND"
+        },
+        {
+          "axis": "Yêu cầu kinh nghiệm",
+          "thisProduct": "PER 3 năm; CFO Programme cần ≥10 năm C-level",
+          "other": "PER 3 năm"
+        }
+      ],
+      "stance": "Hai credential đo hai chiều khác nhau; ACCA = technical, CGMA = leadership; không nói tốt hơn/dễ hơn/thay thế được ACCA. Nhiều finance leader có cả hai, CGMA là layer tiếp theo.",
+      "quote": "ACCA chứng nhận kỹ thuật. CGMA validate leadership.",
+      "source": "cgma/12-faq-sales.md"
+    },
+    {
+      "vs": "CMA (US/IMA)",
+      "axes": [
+        {
+          "axis": "Trọng tâm",
+          "thisProduct": "Chiến lược rộng, lãnh đạo, quản trị rủi ro cấp cao",
+          "other": "Phân tích tài chính nội bộ, lập ngân sách, hỗ trợ ra quyết định"
+        },
+        {
+          "axis": "Cấu trúc & thời gian (ước tính bên thứ ba)",
+          "thisProduct": "Fast Track: 1 kỳ thi SCS",
+          "other": "2 phần, 12–18 tháng, ước tính 87,5–137,5 triệu VND"
+        },
+        {
+          "axis": "Yêu cầu kinh nghiệm",
+          "thisProduct": "3 năm (PER)",
+          "other": "Tối thiểu 2 năm"
+        }
+      ],
+      "stance": "Chọn theo khu vực sự nghiệp và mục tiêu: CGMA nghiêng về chiến lược rộng và thị trường UK/Commonwealth/quốc tế; CMA nghiêng về chuyên môn nội bộ sâu, mạnh ở Mỹ. Tài liệu nội bộ cấm so sánh kiểu ranking.",
+      "quote": "Việc lựa chọn giữa CGMA và CMA (US) phụ thuộc vào khu vực sự nghiệp mong muốn",
+      "source": "cgma/tong-quan-cgma.md"
+    },
+    {
+      "vs": "CFA",
+      "axes": [
+        {
+          "axis": "Domain",
+          "thisProduct": "Management accounting và strategic business leadership trong doanh nghiệp (CFO, Finance Director)",
+          "other": "Investment management, portfolio, capital markets (fund manager, equity analyst, investment banking)"
+        }
+      ],
+      "stance": "Khác domain: corporate finance hướng CFO chọn CGMA; asset management/investment banking có thể hợp CFA hơn.",
+      "quote": "CFA: Investment management, portfolio, capital markets — phù hợp nhất với fund managers, equity analysts, investment banking professionals.",
+      "source": "cgma/11-objection-library.md"
+    },
+    {
+      "vs": "Executive MBA",
+      "axes": [
+        {
+          "axis": "Mục đích",
+          "thisProduct": "Xác thực năng lực strategic finance theo chuẩn quốc tế",
+          "other": "Nền tảng quản trị tổng thể, general management"
+        },
+        {
+          "axis": "Thời gian (theo FAQ, không nêu nguồn)",
+          "thisProduct": "~8 tuần",
+          "other": "18–24 tháng (part-time)"
+        },
+        {
+          "axis": "Chi phí (theo FAQ, không nêu nguồn)",
+          "thisProduct": "~116 triệu VNĐ",
+          "other": "300–800 triệu VNĐ (INSEAD, NUS)"
+        }
+      ],
+      "stance": "Khác mục đích, không phải khác chất lượng; không nói CGMA tốt hơn MBA; nhiều CFO có cả hai.",
+      "quote": "MBA và CGMA là hai lựa chọn khác nhau về mục đích, không phải về chất lượng",
+      "source": "cgma/12-faq-sales.md"
+    },
+    {
+      "vs": "Lộ trình CIMA tiêu chuẩn (tự học/FLP, 9 Objective Test + 3 Case Study)",
+      "axes": [
+        {
+          "axis": "Thời gian",
+          "thisProduct": "Một kỳ SCS qua Fast Track",
+          "other": "Trung bình khoảng 4 năm (có thể 2–4 năm)"
+        },
+        {
+          "axis": "Chi phí (GBP, ước tính 3 năm)",
+          "thisProduct": "Vietnam Package £2,200 (all-in lần thi đầu)",
+          "other": "~£5,424 theo mô hình Pay-as-you-go (tong-quan); FAQ/pricing lại nêu 15 môn lẻ, 3–4 năm, >150 triệu VNĐ"
+        }
+      ],
+      "stance": "Fast Track thay thế các kỳ thi cấp thấp bằng thẩm định kinh nghiệm; số liệu lộ trình chuẩn giữa các tài liệu không khớp.",
+      "quote": "tổng chi phí ước tính khoảng £5,424 này được phân bổ theo mô hình",
+      "source": "cgma/tong-quan-cgma.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "CGMA Fast Track to CFO tại SAPP: chương trình huấn luyện thi đặc cách CGMA dành cho lãnh đạo tài chính cấp cao, tích hợp Case Study Framework, Concierge hồ sơ, học case-first với CFO Mentor FCMA/ACMA và Mock Final + Group Debrief CFO, thiết kế cho người bận rộn (không học lại từ đầu). Là leadership credential, không phải khóa học kế toán. Theo persona: P1 = 'xác thực vị thế strategic finance, không học lại từ đầu' (phiên Career Architecture Review); P2 = 'con đường rõ nhất từ Finance Manager lên CFO' (1:1 Executive Advisory Session); P3 = 'framework quản trị tài chính chiến lược cho business leader' (CEO Profile Review).",
+    "tagline": "CFO Fast-track to CGMA - Con đường ngắn nhất đến CGMA",
+    "pillars": [
+      {
+        "name": "Fast Track: không học lại từ đầu",
+        "summary": "1 kỳ thi chiến lược duy nhất, thiết kế cho người có 10+ năm kinh nghiệm; xác thực thứ đã có."
+      },
+      {
+        "name": "Credibility: chuẩn quốc tế",
+        "summary": "AICPA & CIMA đứng sau danh vị; 597.000+ thành viên, 188 quốc gia, 4.500+ tập đoàn ưu tiên CGMA."
+      },
+      {
+        "name": "Proof: hệ thống tối ưu cho SCS",
+        "summary": "Case Study Framework độc quyền, Mock Final + Group Debrief CFO; dùng pass rate toàn cầu có nguồn cho đến khi có dữ liệu Cohort 1."
+      },
+      {
+        "name": "Transformation: từ quản lý số đến đối tác chiến lược",
+        "summary": "Strategic Finance, Business Partner, ra quyết định; gia nhập C-Network."
+      }
+    ],
+    "proofPoints": [
+      {
+        "point": "Phạm vi công nhận 188 quốc gia và vùng lãnh thổ",
+        "quote": "Phạm vi công nhận | 188 quốc gia và vùng lãnh thổ",
+        "source": "cgma/01-product-overview.md"
+      },
+      {
+        "point": "Cộng đồng 597.000+ hội viên, học viên và registrants (AICPA & CIMA, 2025)",
+        "quote": "Hội viên, học viên và registrants | 597.000+",
+        "source": "cgma/01-product-overview.md"
+      },
+      {
+        "point": "4.500+ doanh nghiệp đối tác ưu tiên CGMA (Fortune 500, Big4, tập đoàn đa quốc gia)",
+        "quote": "Doanh nghiệp ưu tiên | 4.500+ đối tác chiến lược: Fortune 500, Big4, tập đoàn đa quốc gia",
+        "source": "cgma/01-product-overview.md"
+      },
+      {
+        "point": "Xếp hạng Tier 1 trong Kế toán Quản trị và Quản trị Tài chính Chiến lược (dùng 'Tier 1', không dùng 'số 1')",
+        "quote": "Xếp hạng ngành | Tier 1 — chuẩn mực cao nhất trong Kế toán Quản trị và Quản trị Tài chính Chiến lược",
+        "source": "cgma/01-product-overview.md"
+      },
+      {
+        "point": "Fast Track miễn tối đa 15/16 môn thi, tùy hồ sơ CIMA phê duyệt",
+        "quote": "học viên được miễn giảm tối đa 15 trong tổng số 16 môn thi (phụ thuộc vào hồ sơ kinh nghiệm được CIMA thẩm định)",
+        "source": "cgma/02-product-curriculum.md"
+      },
+      {
+        "point": "Pass rate SCS toàn cầu 51% (2026) – dùng thay cho số của SAPP cho đến khi có dữ liệu Cohort 1",
+        "quote": "Pass rate toàn cầu SCS | 51% (2026 — cập nhật từ 50–62% các kỳ trước)",
+        "source": "cgma/08-messaging-framework.md"
+      },
+      {
+        "point": "Fast Track chỉ còn 1 kỳ thi duy nhất (SCS) với CFO Programme",
+        "quote": "1 kỳ thi duy nhất (SCS) — đối với CFO Programme",
+        "source": "cgma/08-messaging-framework.md"
+      }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Giọng executive, authoritative, thoughtful, peer-to-peer: viết như CFO nói với CFO",
+      "Mở đầu bằng insight hoặc câu hỏi chạm vấn đề, không mở bằng giới thiệu sản phẩm",
+      "Xưng hô anh/chị trong content marketing/sales (LinkedIn không xưng hô cá nhân)",
+      "Dùng thuật ngữ: chương trình, lộ trình, credential, xác thực vị thế, strategic finance leader",
+      "Câu khẳng định, mật độ thông tin cao; nêu nguồn và kỳ khi dùng số liệu",
+      "Với blog SEO (theo prompt Gemini): giọng trung lập/khách quan, ngắn gọn, mạch lạc, phần bình luận có chiều sâu",
+      "Dùng đúng tên phiên tư vấn theo persona: Career Architecture Review (P1), 1:1 Executive Advisory Session (P2), CEO Profile Review (P3)",
+      "Hỏi nhiều hơn nói trong tư vấn (70% ICP nói); CTA đúng Commitment Ladder (TOFU: tải tài liệu/quiz; MOFU: webinar/workshop; BOFU: advisory/đăng ký)",
+      "Reframe: 'không phải anh/chị chưa đủ, mà thị trường chưa có cách nhìn thấy năng lực'; với ACCA: 'ACCA chứng nhận kỹ thuật, CGMA validate leadership'",
+      "Alumni story phải có sự đồng ý của alumni; ẩn danh nếu chưa được phép"
+    ],
+    "dont": [
+      "Không gọi là khóa học/lớp học; không gọi người đọc là học viên/các bạn trong content marketing",
+      "Không so sánh ranking với ACCA/CMA/CFA; không nói dễ thi hơn",
+      "Không urgency giả, không siêu ưu đãi, không hứa kết quả",
+      "Không dùng số liệu chưa xác nhận hoặc không có dẫn chứng",
+      "Không cross-sell sản phẩm SAPP khác trong content CGMA",
+      "Không dùng ngôn ngữ academic/giải thích khái niệm cơ bản cho người đọc senior",
+      "Không dùng 'tư vấn chương trình học' với P1; không dùng ngôn ngữ kế toán/chứng chỉ tài chính với P3",
+      "Không đẩy Advisory khi lead còn ở Problem Aware; không giảm học phí ngoài chính sách để chốt deal",
+      "Không dùng các số '73% CFO', '73% JD CFO nhắc CGMA', 'thị trường trả lương khác nhau rất nhiều' vì chưa có nguồn"
+    ],
+    "notes": "MÂU THUẪN về xưng hô: 13-tone-and-voice yêu cầu anh/chị, tuyệt đối không dùng bạn; x-prompt-gemini-cgma (prompt viết blog SEO) quy định xưng hô chúng tôi - bạn và giọng trung lập. Cần BUH/SEO lead xác nhận quy tắc áp dụng cho blog SEO. Ba kênh có ngôn ngữ: LinkedIn thought leadership; Facebook aspiration; landing page executive brief."
+  },
+  "compliance": {
+    "mustSay": [
+      "Viết đầy đủ AICPA & CIMA khi giới thiệu lần đầu trong một bài; không dịch tên tổ chức",
+      "Khi nói miễn môn: 'tối đa 15/16 môn, tùy hồ sơ CIMA phê duyệt'",
+      "Khi dùng số liệu: ghi nguồn và kỳ (ví dụ theo AICPA & CIMA 2025; PQ Magazine 2023–2025)",
+      "Qualify đúng lộ trình trước khi nói CFO Programme (≥10 năm C-level); eligibility chỉ xác nhận sau khi thẩm định hồ sơ",
+      "Nêu minh bạch phí duy trì danh vị và CPD hằng năm (sau khi xác nhận mức phí)"
+    ],
+    "mustNotSay": [
+      "Không dùng 86% pass rate SAPP, 71,4% thăng tiến, 35–50% tăng lương như số liệu của SAPP (chưa có data Cohort 1)",
+      "Không nói chắc chắn lên CFO, đảm bảo tăng lương X%, 100% pass, cam kết kết quả",
+      "Không nói CGMA tốt hơn/dễ hơn/thay thế được ACCA, CMA, CFA",
+      "Không nói ai cũng có thể học; không ép lead dưới 10 năm vào CFO Programme",
+      "Không dùng số cũ: 30 buổi, 15+15, 12–14 tuần, 2 Mock Exam/feedback 1-on-1, phí duyệt hồ sơ 315 GBP, 135 GBP/năm, tổng đầu tư ~65 triệu, payback 5 tháng",
+      "Không công bố giá/ưu đãi công khai trong content marketing (theo tone-and-voice §11)",
+      "Không dùng '87% hồ sơ Senior FM eligible' (placeholder chưa validate)",
+      "Không nói 'Alumni SAPP được bổ nhiệm trong 6–9 tháng' hay 'theo khảo sát ban đầu từ alumni SAPP' khi chưa có data (một số câu mẫu trong sales-script §8 và content-pillars T5 mâu thuẫn quy tắc này)",
+      "Không nói payback 2 tháng, học phí 39–46M, 650.000 hội viên/150+ quốc gia, Feedback 1-on-1 (file objection-library còn dùng các số/chi tiết cũ)",
+      "Không viết tắt 'bảo hành 100%' không điều kiện"
+    ],
+    "disclaimers": [
+      "Lệ phí CIMA, điểm đỗ, tỷ giá và chính sách thay đổi theo kỳ; xác nhận với CIMA/MyCIMA trước khi tư vấn",
+      "Số liệu ROI/thu nhập chỉ là khung minh họa dựa trên báo cáo quốc tế, chưa phải dữ liệu alumni Việt Nam",
+      "Kết quả nghề nghiệp phụ thuộc hồ sơ, tổ chức và thị trường; framing là mở ra cơ hội, không phải bảo đảm"
+    ],
+    "rules": [
+      {
+        "rule": "Không so sánh CGMA với ACCA/CMA/CFA theo kiểu tốt hơn/dễ hơn",
+        "quote": "Không so sánh trực tiếp CGMA với ACCA / CMA / CFA theo kiểu tốt hơn hoặc dễ hơn",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không truyền thông giá công khai trong content",
+        "quote": "Không truyền thông giá công khai | Chỉ dùng liên hệ tư vấn để nhận thông tin học phí",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không hứa hẹn kết quả không đảm bảo được",
+        "quote": "Không hứa hẹn kết quả cụ thể không thể đảm bảo | Ví dụ: chắc chắn lên CFO, đảm bảo tăng lương X%",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không tạo urgency giả",
+        "quote": "Không tạo urgency giả | Không countdown, không chỉ còn X slot",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không gọi sản phẩm là khóa học",
+        "quote": "Không gọi là khóa học | Dùng chương trình, lộ trình, credential",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không xưng hô bạn/các bạn trong content marketing",
+        "quote": "Không xưng hô bạn hoặc các bạn | Dùng anh/chị cho toàn bộ ICP",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không cross-sell sản phẩm SAPP khác trong content CGMA",
+        "quote": "Không cross-sell với sản phẩm SAPP khác | CGMA là standalone",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Không dùng các số % chưa xác nhận về pass rate/thăng tiến/tăng lương",
+        "quote": "AI KHÔNG DÙNG CÁC CON SỐ % TRONG BẢNG NÀY cho bất kỳ output nào cho đến khi được cập nhật",
+        "source": "cgma/01-product-overview.md"
+      },
+      {
+        "rule": "Không tư vấn CFO Programme cho lead chưa đủ 10 năm C-level",
+        "quote": "Tư vấn CFO Programme cho lead chưa đủ 10 năm C-level để chốt deal",
+        "source": "cgma/11-objection-library.md"
+      },
+      {
+        "rule": "Viết đầy đủ AICPA & CIMA khi giới thiệu lần đầu",
+        "quote": "Luôn viết đầy đủ AICPA & CIMA khi giới thiệu lần đầu trong một piece of content",
+        "source": "cgma/13-tone-and-voice.md"
+      },
+      {
+        "rule": "Khung ROI không được trình bày như dữ kiện của SAPP",
+        "quote": "chưa có data alumni VN. Không present như fact của SAPP.",
+        "source": "cgma/05-product-pricing.md"
+      },
+      {
+        "rule": "Không dùng con số eligibility placeholder",
+        "quote": "Con số placeholder — chưa validate từ data",
+        "source": "cgma/11-objection-library.md"
+      },
+      {
+        "rule": "Alumni story cần đồng ý của alumni",
+        "quote": "Mọi alumni story phải được xác nhận và có sự đồng ý của alumni",
+        "source": "cgma/09-content-pillars.md"
+      },
+      {
+        "rule": "Không flash sale, không slot giả, không giảm học phí để thuyết phục",
+        "quote": "Flash sale, chỉ còn X slot không thực, giảm học phí để thuyết phục",
+        "source": "cgma/11-objection-library.md"
+      },
+      {
+        "rule": "Không giảm học phí ngoài chính sách",
+        "quote": "Giảm học phí ngoài chính sách để chốt deal",
+        "source": "cgma/10-sales-script-framework.md"
+      },
+      {
+        "rule": "Bảo hành học lại phải nêu điều kiện",
+        "quote": "không viết tắt thành bảo hành 100% không điều kiện",
+        "source": "cgma/09-content-pillars.md"
+      },
+      {
+        "rule": "Không gọi CGMA là chứng chỉ tài chính với P3",
+        "quote": "Không bao giờ gọi là chứng chỉ tài chính với P3",
+        "source": "cgma/08-messaging-framework.md"
+      }
+    ]
+  },
+  "visual": {
+    "palette": [
+      {
+        "name": "magenta-900",
+        "hex": "#3D0622",
+        "role": "magenta đậm nhất; điểm đầu gradient hero"
+      },
+      {
+        "name": "magenta-700",
+        "hex": "#6B0D3D",
+        "role": "magenta đậm"
+      },
+      {
+        "name": "magenta-600",
+        "hex": "#8C1250",
+        "role": "magenta (hover/đậm)"
+      },
+      {
+        "name": "magenta-500",
+        "hex": "#A8185F",
+        "role": "màu magenta chính của thương hiệu (ring-magenta, cuối gradient)"
+      },
+      {
+        "name": "magenta-200",
+        "hex": "#EC85C1",
+        "role": "magenta nhạt"
+      },
+      {
+        "name": "magenta-100",
+        "hex": "#F5C2E0",
+        "role": "magenta rất nhạt"
+      },
+      {
+        "name": "magenta-50",
+        "hex": "#FCE8F3",
+        "role": "nền magenta nhạt"
+      },
+      {
+        "name": "gold-500",
+        "hex": "#FBB03B",
+        "role": "vàng nhấn (ring-focus, glow-gold)"
+      },
+      {
+        "name": "gold-dark",
+        "hex": "#C8860A",
+        "role": "vàng đậm"
+      },
+      {
+        "name": "gold-950",
+        "hex": "#2E1C00",
+        "role": "nâu vàng rất đậm"
+      },
+      {
+        "name": "bg-page / n-50",
+        "hex": "#F5F5F5",
+        "role": "nền trang"
+      },
+      {
+        "name": "bg-card / n-0",
+        "hex": "#FFFFFF",
+        "role": "nền thẻ"
+      },
+      {
+        "name": "bg-muted / n-100",
+        "hex": "#E6E6E6",
+        "role": "nền phụ, viền nhạt"
+      },
+      {
+        "name": "n-900",
+        "hex": "#1A1A1A",
+        "role": "chữ đậm / trung tính tối nhất (trừ n-1000 #000000)"
+      },
+      {
+        "name": "success-500",
+        "hex": "#10B981",
+        "role": "trạng thái thành công"
+      },
+      {
+        "name": "warning-500",
+        "hex": "#F59E0B",
+        "role": "trạng thái cảnh báo"
+      },
+      {
+        "name": "danger-500",
+        "hex": "#DC2626",
+        "role": "trạng thái lỗi"
+      },
+      {
+        "name": "info-500",
+        "hex": "#3B82F6",
+        "role": "trạng thái thông tin"
+      }
+    ],
+    "style": "Design System CGMA Fast-Track v2.0: hero dùng gradient magenta sẫm (--grad-hero từ #3D0622 qua #7A1055 đến #A8185F), thẻ gradient magenta (--grad-card), điểm nhấn vàng #FBB03B với glow vàng/magenta, nền trang xám nhạt #F5F5F5 và thẻ trắng, bo góc 2–24px (r-xs đến r-xl, r-full 9999px), đổ bóng 5 cấp. Vai trò từng màu suy ra từ tên biến vì file chỉ trích biến CSS.",
+    "imagery": [
+      "Quy chuẩn ảnh website SAPP (chung cho mọi sản phẩm): ưu tiên WebP, hoặc JPG/JPEG; PNG cho ảnh giảng viên/chân dung",
+      "Hero banner PC 1500x500 (tỷ lệ 3:1, <1MB); mobile 840x800 (<300kb); tablet 1024x500 (<500kb)",
+      "Ảnh blog/tin tức/sự kiện/câu chuyện học viên 1200x800 (3:2; blog <150kb, sự kiện <500kb, câu chuyện <250kb)",
+      "Ảnh trong bài viết 1200x628 (<150kb); ảnh LDP khóa học 1200x630 (<150kb); ảnh thumb tài liệu 628x812 (<150kb)",
+      "Ảnh giảng viên/chân dung 600x800 (3:4, PNG, <250kb); ảnh thumb chia sẻ social 800x800 (1:1, <150kb)",
+      "Tên file: tiếng Việt không dấu, không ký tự đặc biệt, nối bằng dấu gạch ngang (ví dụ khoa-hoc-cgma-fast-track.webp)"
+    ],
+    "avoid": [
+      "Tự thiết kế biến thể logo/credential mark CGMA; chỉ dùng theo brand guideline chính thức của AICPA & CIMA",
+      "Ghép logo CGMA với sản phẩm SAPP khác trong cùng một asset"
+    ],
+    "typography": "Heading Now (display), Inter (body), JetBrains Mono (mono), Motherland Signature (chữ ký). Cỡ chữ và quy tắc hình ảnh/imagery chưa có trong tài liệu (xem gaps).",
+    "source": "cgma/x-design-system-cgma.md; _shared/quy-chuan-hinh-anh.md; cgma/13-tone-and-voice.md (§12 quy tắc logo)"
+  },
+  "related": [
+    {
+      "product": "ACCA",
+      "relation": "Hay bị so sánh (P2 đã có ACCA); framing: ACCA = kỹ thuật, CGMA = leadership; ACCA trước, CGMA sau là chuỗi bổ trợ; alumni ACCA/CFA/CMA của SAPP được ưu đãi Alumni 10% (nhưng content CGMA không cross-sell)"
+    },
+    {
+      "product": "CMA",
+      "relation": "So sánh trong tong-quan (CMA US/IMA khác CGMA/CIMA); khác domain/khu vực"
+    },
+    {
+      "product": "CFA",
+      "relation": "Bị so sánh hiếm; khác domain investment management"
+    },
+    {
+      "product": "IFRS",
+      "relation": "Chỉ nhắc để phân biệt: IFRS là chuẩn báo cáo tài chính quốc tế (CertIFR/DipIFR), không liên quan CGMA"
+    }
+  ],
+  "docIndex": [
+    {
+      "file": "cgma/index.md",
+      "docType": "mục lục / hướng dẫn dùng bộ DNA CGMA",
+      "covers": [
+        "bản đồ 13 file",
+        "quy ước P1/P2/P3 và ICP",
+        "dual priority"
+      ],
+      "useFor": [
+        "research",
+        "content_gap"
+      ]
+    },
+    {
+      "file": "cgma/01-product-overview.md",
+      "docType": "tổng quan sản phẩm (nguồn cửa ngõ)",
+      "covers": [
+        "định nghĩa CGMA/AICPA/CIMA/SCS",
+        "tagline draft",
+        "5 core values",
+        "positioning",
+        "ICP thực tế",
+        "uy tín AICPA & CIMA",
+        "trạng thái proof points"
+      ],
+      "useFor": [
+        "research",
+        "writer",
+        "fact_check",
+        "seo_qa"
+      ]
+    },
+    {
+      "file": "cgma/02-product-curriculum.md",
+      "docType": "spec chương trình và quy chế thi",
+      "covers": [
+        "E3/P3/F3",
+        "SCS",
+        "3 lộ trình gateway",
+        "PER",
+        "quy chế thi",
+        "12 buổi/8 tuần",
+        "Mock Final"
+      ],
+      "useFor": [
+        "research",
+        "writer",
+        "fact_check",
+        "seo_qa"
+      ]
+    },
+    {
+      "file": "cgma/03-product-outcomes.md",
+      "docType": "kết quả đầu ra và dữ liệu",
+      "covers": [
+        "kỹ năng đầu ra",
+        "pass rate",
+        "số liệu thu nhập/thăng tiến (chưa xác nhận)",
+        "timeline",
+        "CPD và phí duy trì"
+      ],
+      "useFor": [
+        "research",
+        "fact_check",
+        "seo_qa",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/04-product-differentiation.md",
+      "docType": "định vị cạnh tranh",
+      "covers": [
+        "đối thủ nội địa",
+        "bảng học phí so sánh",
+        "điểm yếu SAPP",
+        "4 điểm khác biệt",
+        "kịch bản xử lý so sánh"
+      ],
+      "useFor": [
+        "competitor",
+        "writer",
+        "fact_check"
+      ]
+    },
+    {
+      "file": "cgma/05-product-pricing.md",
+      "docType": "học phí, chính sách, ROI",
+      "covers": [
+        "lệ phí CIMA Vietnam Package",
+        "học phí SAPP",
+        "ưu đãi",
+        "trả góp",
+        "bảo lưu/hoàn tiền/bảo hành",
+        "khung ROI"
+      ],
+      "useFor": [
+        "fact_check",
+        "writer",
+        "seo_qa"
+      ]
+    },
+    {
+      "file": "cgma/06-icp-profile.md",
+      "docType": "chân dung khách hàng (3 persona)",
+      "covers": [
+        "P1/P2/P3",
+        "pain/gain/friction",
+        "kênh tiếp cận",
+        "VPC",
+        "inner monologue",
+        "trigger mua",
+        "kênh tiếp cận",
+        "5 tín hiệu lead chất lượng",
+        "budget 35/50/15"
+      ],
+      "useFor": [
+        "research",
+        "content_gap",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/07-customer-journey.md",
+      "docType": "hành trình khách hàng",
+      "covers": [
+        "5 giai đoạn tâm lý",
+        "commitment ladder",
+        "trigger event",
+        "điểm rò rỉ funnel",
+        "offer code theo persona",
+        "trigger windows",
+        "5 điểm rò rỉ",
+        "thời gian hành trình P1 4–8, P2 8–16, P3 2–6 tuần"
+      ],
+      "useFor": [
+        "research",
+        "content_gap"
+      ]
+    },
+    {
+      "file": "cgma/08-messaging-framework.md",
+      "docType": "khung thông điệp",
+      "covers": [
+        "core message",
+        "message house 4 pillars",
+        "proof point library PP-01..15",
+        "guard rails 3 lớp"
+      ],
+      "useFor": [
+        "writer",
+        "seo_qa",
+        "competitor"
+      ]
+    },
+    {
+      "file": "cgma/09-content-pillars.md",
+      "docType": "kế hoạch 5 trụ nội dung",
+      "covers": [
+        "5 trụ",
+        "ma trận trụ x funnel x format",
+        "kênh/tần suất",
+        "chủ đề đã đề xuất"
+      ],
+      "useFor": [
+        "research",
+        "content_gap",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/10-sales-script-framework.md",
+      "docType": "kịch bản tư vấn sales",
+      "covers": [
+        "4 bước inbound",
+        "GPCTBA",
+        "lỗi advisor",
+        "lưu ý pháp lý",
+        "tên Advisory Session chuẩn",
+        "tín hiệu mua hàng",
+        "GPCTBA/C&I"
+      ],
+      "useFor": [
+        "seo_qa",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/11-objection-library.md",
+      "docType": "thư viện xử lý objection",
+      "covers": [
+        "objection theo ICP",
+        "so sánh MBA/ACCA/CFA/tự học",
+        "qualify lộ trình",
+        "OBJ-01..08",
+        "§7 MBA/ACCA/CFA/tự học",
+        "cờ đỏ theo ICP"
+      ],
+      "useFor": [
+        "competitor",
+        "content_gap",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/12-faq-sales.md",
+      "docType": "FAQ sales (9 nhóm A–I)",
+      "covers": [
+        "CGMA là gì",
+        "điều kiện/hồ sơ",
+        "chương trình",
+        "SCS",
+        "học phí/ROI",
+        "chính sách",
+        "so sánh",
+        "kết quả"
+      ],
+      "useFor": [
+        "research",
+        "content_gap",
+        "fact_check",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/13-tone-and-voice.md",
+      "docType": "tone of voice và guard rails",
+      "covers": [
+        "brand personality",
+        "xưng hô",
+        "từ cấm/nên dùng",
+        "10 guard rails",
+        "quy tắc chứng chỉ quốc tế"
+      ],
+      "useFor": [
+        "writer",
+        "seo_qa"
+      ]
+    },
+    {
+      "file": "cgma/011025-cfo-fast-track-to-cgma-thong-tin-ve-chung-chi-quoc-te.md",
+      "docType": "tổng hợp tài liệu AICPA & CIMA về CFO Programme (bản 10/2025, nguồn NotebookLM)",
+      "covers": [
+        "uy tín hiệp hội",
+        "FCMA/ACMA",
+        "hồ sơ nộp",
+        "phiên bản Geneva EUR 7,700",
+        "workshop"
+      ],
+      "useFor": [
+        "research",
+        "fact_check",
+        "content_gap"
+      ]
+    },
+    {
+      "file": "cgma/250326-cgma-s-biz-model-chien-luoc-dieu-chinh.md",
+      "docType": "chiến lược kinh doanh/vận hành nội bộ (03/2026, một phần chưa review)",
+      "covers": [
+        "mục tiêu dự án",
+        "learning flow",
+        "kênh marketing",
+        "SEO/YouTube",
+        "community",
+        "rủi ro vận hành"
+      ],
+      "useFor": [
+        "content_gap",
+        "competitor"
+      ]
+    },
+    {
+      "file": "cgma/tong-quan-cgma.md",
+      "docType": "báo cáo tổng quan CGMA (5 thẻ nghiên cứu, nguồn bên thứ ba, 2025)",
+      "covers": [
+        "CGMA vs ACCA/CMA/CPA",
+        "cấu trúc lộ trình chuẩn",
+        "phí CIMA Tier 2",
+        "dữ liệu lương",
+        "khung năng lực",
+        "FAME"
+      ],
+      "useFor": [
+        "research",
+        "competitor",
+        "content_gap",
+        "writer"
+      ]
+    },
+    {
+      "file": "cgma/x-design-system-cgma.md",
+      "docType": "design system (biến CSS)",
+      "covers": [
+        "bảng màu",
+        "font",
+        "radius/shadow/spacing"
+      ],
+      "useFor": [
+        "image"
+      ]
+    },
+    {
+      "file": "cgma/x-prompt-gemini-cgma.md",
+      "docType": "prompt template SEO cho Gemini",
+      "covers": [
+        "giới thiệu SAPP",
+        "slogan",
+        "mục đích bài",
+        "giọng văn",
+        "quy trình research và outline"
+      ],
+      "useFor": [
+        "research",
+        "writer",
+        "seo_qa"
+      ]
+    },
+    {
+      "file": "_shared/quy-chuan-hinh-anh.md",
+      "docType": "quy chuẩn hình ảnh website SAPP (dùng chung)",
+      "covers": [
+        "kích thước/tỷ lệ/dung lượng ảnh theo vị trí",
+        "đặt tên file"
+      ],
+      "useFor": [
+        "image",
+        "seo_qa"
+      ]
+    }
+  ],
+  "gaps": [
+    "MÂU THUẪN thời lượng: 8 tuần (khóa SAPP) vs '3 tháng' (overview, messaging) vs '2–3 tháng' (tone-and-voice) vs '3–6 tháng' (tong-quan) vs timeline nhận danh vị 3–4 tháng (outcomes) / 6 tháng (FAQ H2). Cần BUH chốt cách nói thống nhất.",
+    "MÂU THUẪN lệ phí CIMA: Vietnam Package £2,200 (pricing, tong-quan) vs bảng FAQ E1 (Exemption Fee 315 GBP + SCS ~310 GBP, tổng ~65 triệu, FAQ B4/F5 nói mất 315 GBP nếu bị từ chối) vs tong-quan (phí đăng ký £99, SCS £231–250, PER £199, không có phí miễn giảm). Phí duy trì: £365/£385 (pricing, outcomes) vs 135 GBP (FAQ A5/E1) vs £335 (tong-quan). FAQ chưa đồng bộ v2.0 ở các mục này.",
+    "MÂU THUẪN pass rate: toàn cầu 51% (2026, outcomes/FAQ) vs dải 50–62% (overview) vs 48–62% (outcomes); pass rate SAPP 86% (FAQ, messaging) bị đánh dấu chưa có dữ liệu Cohort 1; cỡ mẫu 42% alumni giới thiệu chưa xác nhận (outcomes nói đã xác nhận bởi BUH, messaging nói cần xác nhận cỡ mẫu).",
+    "MÂU THUẪN hình thức học: lớp case-based offline (04-differentiation) vs không có lớp offline, hoàn toàn Hybrid/Zoom (12-faq C6). Cần xác nhận trước khi mô tả địa điểm học.",
+    "MÂU THUẪN điều kiện bảo hành: nhiều file ghi 2 Mock Exam (pricing, curriculum, differentiation) trong khi chương trình chỉ có 1 Mock Final; FAQ ghi 'hoàn thành Mock Final'. BUH đang chờ cập nhật hợp đồng.",
+    "MÂU THUẪN giá công khai: pricing/FAQ liệt kê học phí và ưu đãi (Early Bird -5 triệu, Alumni -10%, Nhóm -2 triệu), nhưng tone-and-voice §8/§11 cấm truyền thông giá công khai và 'giảm giá đăng ký sớm'. Cần quy tắc rõ cho blog SEO.",
+    "MÂU THUẪN xưng hô/giọng văn: tone-and-voice cấm 'bạn' (dùng anh/chị) vs prompt SEO x-prompt-gemini quy định 'chúng tôi - bạn' và giọng trung lập.",
+    "ICP ưu tiên không nhất quán: overview (P2 chính, P3 thứ cấp, P1 mở rộng) vs 06/index (P1 fit cao nhất, P2 volume). Không phải lỗi dữ kiện nhưng cần ghi rõ khi viết cho từng persona.",
+    "Chưa có: mức lương/thu nhập cụ thể của CFO/Finance Director có CGMA tại Việt Nam (chỉ có £71,000 UK và 35–50% quốc tế chưa chứng thực; nền lương 35–42 triệu/tháng là ước tính thị trường).",
+    "Chưa có: dữ liệu alumni/pass rate SAPP, câu chuyện học viên, testimonial (đều chờ Cohort 1); mục 'Unexpected Gains' chưa phỏng vấn alumni.",
+    "Chưa có: danh sách/tên và tiểu sử giảng viên (CFO Mentor); biz model nêu rủi ro khó duy trì CFO có CGMA, ưu tiên hunting CFO có CGMA rồi CFO có ACCA.",
+    "Chưa có: phân tích đầy đủ 'ai không nên học CGMA' (chỉ có điều kiện cứng 10 năm C-level, lưu ý SME nội địa không có yếu tố quốc tế, người cần nền tảng từ đầu); chưa có chính sách hoàn tiền khi hồ sơ CIMA bị từ chối và mức phí thi lại SCS (đều [CẦN XÁC NHẬN]).",
+    "Chưa có: lịch khai giảng/cohort cụ thể và số slot; lịch thi SCS hiện hành (ví dụ 2025 trong 011025 đã cũ); Pearson VUE/thi tại nhà chưa nêu chi phí.",
+    "Chưa có: thông tin chi tiết về hình ảnh/moodboard (phong cách ảnh, bố cục, illustration), cỡ chữ và quy tắc dùng màu trong design system; vai trò màu trong palette được suy từ tên biến. Design system chỉ trích biến CSS, các biến hover/active bị thiếu giá trị.",
+    "Tagline '[DRAFT] Một kỳ thi. Một danh vị. Lộ trình thẳng đến ghế CFO.' (overview, messaging) chưa dùng chính thức; slogan trong prompt SEO là 'CFO Fast-track to CGMA - Con đường ngắn nhất đến CGMA'. Cần BUH xác nhận tagline được dùng trên website.",
+    "Số liệu học phí/chi phí Executive MBA, CMA, ACCA trong FAQ và tong-quan lấy từ nguồn bên thứ ba hoặc không nêu nguồn; chi phí đặc cách ~49 triệu VND (tong-quan §3.4/Thẻ 4) lệch so với Vietnam Package £2,200 (~71–72 triệu) trong cùng tài liệu.",
+    "Phần Biz Model 03/2026 có nhiều mục chưa review hoặc đang xử lý (đánh dấu 'CHƯA REVIEW', 'DUNG ĐANG PROCESS'); không dùng làm dữ kiện công khai.",
+    "Phạm vi đọc tong-quan-cgma.md (337KB, ~4.700 dòng): đã đọc Thẻ 1 (CGMA & ROI), Thẻ 2 (lộ trình đặc cách, phí Tier 2), phần so sánh ACCA/CMA/CGMA của Thẻ 3 và Thẻ 4, tiêu đề + mở đầu Thẻ 5 (Intelligent Finance). CHỈ ĐỌC LƯỚT: phần ACCA/CPA Australia của Thẻ 3, mô tả chi tiết từng chứng chỉ trong Thẻ 4 (dòng 1574–1680), các case study Thẻ 5 (FAME, Workday, Giant Tiger…), và toàn bộ phần 'Khung năng lực' cuối file (từ dòng ~3494). Có thể còn dữ kiện chưa trích.",
+    "MÂU THUẪN số liệu tổ chức: 188 quốc gia và 597.000+ (overview, messaging) vs 180 quốc gia và 650.000 thành viên (tong-quan) vs 150+ quốc gia và 650,000+ (objection-library); AICPA & CIMA hợp nhất CGMA từ 2017 (FAQ) vs 2012 (content-pillars).",
+    "MÂU THUẪN số liệu cũ còn trong file 11-objection-library (v2.0 chưa đồng bộ): học phí '39–46M' (§2–§4, OBJ-02), payback ~2 tháng dựa trên lương Senior FM 35–55 triệu và CFO 80–120 triệu không nguồn (OBJ-02; pricing nêu nền lương 35–42 triệu và payback 9–10 tháng), 'Feedback 1-on-1' trong OBJ-07 (curriculum chỉ có Group Debrief), '150+ quốc gia/650K'.",
+    "MÂU THUẪN điều kiện CEO/P3: curriculum nêu CFO Programme cần ≥10 năm kinh nghiệm ở cấp C-level/board; objection-library §5.2 nêu 'tối thiểu 10 năm với ít nhất 3 năm lãnh đạo cấp cao có P&L'; FAQ/outcomes nêu ICP điển hình SAPP có 7–10 năm kinh nghiệm và 'thường đã đáp ứng PER' (mâu thuẫn với ngưỡng ≥10 năm của CFO Programme và với P2 8–12 năm cần verify).",
+    "Số liệu/khẳng định không có nguồn trong bộ DNA: '73% CFO toàn cầu tin vai trò sẽ thay đổi' và '73% JD CFO nhắc CGMA/CIMA' (08, 09; tong-quan chỉ có số 73% là Workday về áp lực đầu tư AI, không liên quan), 'thị trường trả lương khác nhau rất nhiều cho hai layer', '87% hồ sơ eligible' (placeholder), 'pass rate SAPP tốt hơn trung bình toàn cầu' (10 §5.1), 'Alumni SAPP được bổ nhiệm trong 6–9 tháng'/'theo khảo sát ban đầu từ alumni SAPP' (10 §8, 09 T5) trong khi cùng bộ tài liệu cấm dùng số Cohort 1 chưa có.",
+    "MÂU THUẪN thời gian đến danh vị: 08 'sau 3–6 tháng', 09 pillar page '6 tháng', 03 '3–4 tháng', 12 H2 '6 tháng'; lịch 'T-8 tuần trước kỳ thi (tháng 1, 4, 6, 9)' trong 09 lệch tháng thi 2/5/8/11 của 02.",
+    "Mã offer trong 07 chưa nhất quán: bảng liệt kê P1-DEC-03 là Pass Combo nhưng ghi chú vận hành gọi P1-DEC-03 là testimonial; P2-DEC-06 chưa có trong bảng. Offer map kế thừa từ Playbook Draft, chờ cross-reference KB-03 Offer Bank.",
+    "Tài liệu có dấu hiệu cũ/sai: file 05 §7 (luận điểm 1, 2: '65 triệu', 'dưới 6 tháng'); file 12 (A5/E1/E2/D3: 135 GBP, 86%, 315 GBP, ~65,2 triệu, B4 '315 GBP không hoàn lại'); file 11 như trên; file 04 và 05 tham chiếu số file cũ (09_objection-library, 10_faq-sales); 011025 là bản NotebookLM 10/2025 (lịch thi 2025 đã cũ).",
+    "Số lượng fact là 48 (vượt mốc 40) do cần ghi cả hai phiên bản của các điểm mâu thuẫn; các fact needs_confirm được giữ nguyên, không tự chọn bản đúng."
+  ]
+}

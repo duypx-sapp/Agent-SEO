@@ -1,0 +1,660 @@
+{
+  "product": "cfa",
+  "label": "CFA",
+  "version": "Bộ DNA SCFA: phần lớn v2.1 (07/2026); PRD_02/03/04/05, BRD_01-05, MKT_04, MSG_02/03 là v1.0 (06/2026); Design System CFA v1.0. Đối chiếu ngày 01/12/2026: lịch thi, lệ phí, ưu đãi 2026 cần cập nhật cho mùa tới.",
+  "builtFrom": [
+    "cfa/00-index.md",
+    "cfa/readme-trang-thai-file.md",
+    "cfa/brd-01-visual-identity.md",
+    "cfa/brd-02-cfa-compliance.md",
+    "cfa/brd-03-data-privacy.md",
+    "cfa/brd-04-glossary.md",
+    "cfa/brd-05-proof-points.md",
+    "cfa/instruction-marketing-plan-sapp.md",
+    "cfa/mkt-01-icp-profile.md",
+    "cfa/mkt-02-customer-journey.md",
+    "cfa/mkt-03-positioning.md",
+    "cfa/mkt-04-competitor-landscape.md",
+    "cfa/msg-01-messaging-framework.md",
+    "cfa/msg-02-content-pillars.md",
+    "cfa/msg-03-tone-and-voice.md",
+    "cfa/prd-01-overview.md",
+    "cfa/prd-02-curriculum.md",
+    "cfa/prd-03-outcomes.md",
+    "cfa/prd-04-pricing.md",
+    "cfa/prd-05-faculty.md",
+    "cfa/prd-06-product-competency-framework.md",
+    "cfa/prd-07-career-roadmap.md",
+    "cfa/sls-01-sales-script-framework.md",
+    "cfa/sls-02-objection-library.md",
+    "cfa/sls-03-faq-sales.md",
+    "cfa/x-design-system-cfa.md",
+    "_shared/quy-chuan-hinh-anh.md"
+  ],
+  "identity": {
+    "oneLiner": "Chương trình CFA (Level 1/2/3) của SAPP Academy: lộ trình đào tạo CFA thực chiến với case-study độc quyền, LMS Pro đồng hành 1-1 và hệ sinh thái chuyên gia; tagline chính thức «Học viện đào tạo CFA hàng đầu Việt Nam».",
+    "whatItIs": "CFA (Chartered Financial Analyst) là chứng chỉ phân tích đầu tư - tài chính do CFA Institute (Hoa Kỳ) cấp, gồm 3 Level thi tuần tự trên máy (CBE) bằng tiếng Anh. SAPP là CFA Institute Prep Provider (Recognition of Excellence), đào tạo theo 3 hình thức Blended / Hybrid / Online. Định vị tổng thể: Professional Finance Expert Hub, giải pháp đào tạo toàn diện, không phải trung tâm luyện thi.",
+    "awardingBody": "CFA Institute (Hoa Kỳ); thi tại trung tâm khảo thí Pearson VUE",
+    "audience": [
+      "Sinh viên ngành tài chính - ngân hàng - kế kiểm - kinh tế (năm 1 đến năm cuối)",
+      "Sinh viên trái ngành muốn pivot sang tài chính - đầu tư (cần test đầu vào + Foundation)",
+      "Người đi làm 0-3 năm, 3-5 năm, trên 5 năm trong ngân hàng, chứng khoán, quỹ, Big4, tài chính doanh nghiệp",
+      "Người đi làm trái ngành muốn chuyển sang tài chính - đầu tư",
+      "Du học sinh Việt Nam ngành TC-NH (học Recorded Online hoặc Live Online theo giờ VN)"
+    ],
+    "notFor": [
+      "Người chưa đáp ứng điều kiện dự thi của CFA Institute (chưa có bằng cử nhân, chưa phải sinh viên năm cuối còn tối đa 23 tháng đến tốt nghiệp, chưa đủ 4 năm kinh nghiệm/học vấn tương đương)",
+      "Người không đọc hiểu được tiếng Anh (kỳ thi bằng tiếng Anh; hình thức Online ưu tiên đọc hiểu tốt)",
+      "Người kỳ vọng học một lần dùng mãi: CFA là cam kết nghề nghiệp dài hạn (phí hội viên hằng năm, tuân thủ Code of Ethics)",
+      "Người nhắm kế toán quản trị / quản trị tài chính doanh nghiệp: tài liệu hướng sang CMA; nhắm kế toán - kiểm toán - tài chính DN: hướng sang ACCA",
+      "Theo ma trận năng lực: SV năm 1-4 và người trái ngành chưa phù hợp với Level 3; SV năm 1 chưa phù hợp Level 2 (không ép, nuôi dưỡng dài hạn)"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1", "topic": "other",
+      "statement": "CFA (Chartered Financial Analyst) là chứng chỉ phân tích đầu tư - tài chính uy tín hàng đầu thế giới do CFA Institute (Hoa Kỳ) cấp, gồm 3 Level.",
+      "quote": "Chartered Financial Analyst — chứng chỉ phân tích đầu tư – tài chính uy tín hàng đầu thế giới, do CFA Institute (Hoa Kỳ) cấp. Gồm 3 Level.",
+      "source": "cfa/prd-01-overview.md", "status": "current"
+    },
+    {
+      "id": "F2", "topic": "positioning",
+      "statement": "Theo CFA Institute (2025): 200.000+ charterholder trên toàn cầu, chiếm khoảng 97% hội viên CFA Institute.",
+      "quote": "200.000+ trên toàn cầu (~97% hội viên CFA Institute)",
+      "source": "cfa/prd-01-overview.md", "status": "current"
+    },
+    {
+      "id": "F3", "topic": "positioning",
+      "statement": "CFA được công nhận tại 160+ thị trường/quốc gia (CFA Institute, 2025).",
+      "quote": "Phạm vi công nhận | 160+ thị trường / quốc gia | CFA Institute, 2025",
+      "source": "cfa/prd-01-overview.md", "status": "current"
+    },
+    {
+      "id": "F4", "topic": "curriculum",
+      "statement": "Level I trọng tâm: kiến thức nền tảng và sự thông hiểu công cụ đầu tư.",
+      "quote": "Kiến thức nền tảng & sự thông hiểu công cụ đầu tư",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F5", "topic": "curriculum",
+      "statement": "Level II trọng tâm: ứng dụng và phân tích, định giá tài sản.",
+      "quote": "Ứng dụng & phân tích, định giá tài sản",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F6", "topic": "curriculum",
+      "statement": "Level III trọng tâm: quản lý danh mục và tổng hợp, ra quyết định.",
+      "quote": "Quản lý danh mục & tổng hợp, ra quyết định",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F7", "topic": "curriculum",
+      "statement": "Các chủ đề Level I: Ethical & Professional Standards, Quantitative Methods, Economics, Financial Statement Analysis, Corporate Issuers, Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management (danh sách trọng tâm tiêu biểu, không thay giáo trình chính thức; Ethics được kiểm tra xuyên suốt cả 3 Level).",
+      "quote": "Ethical & Professional Standards, Quantitative Methods, Economics, Financial Statement Analysis, Corporate Issuers, Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F8", "topic": "exam",
+      "statement": "Cấu trúc đề: Level 1 là MCQ (trắc nghiệm), Level 2 là item set/vignette, Level 3 là essay (constructed response) + item set. Thi trên máy (CBE) tại Pearson VUE.",
+      "quote": "L1: MCQ · L2: item set/vignette · L3: essay + item set",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F9", "topic": "duration",
+      "statement": "Mỗi Level tại SAPP kéo dài trung bình khoảng 6 tháng theo lịch khai giảng; học viên thi tuần tự Level I, II, III.",
+      "quote": "Mỗi Level tại SAPP kéo dài trung bình ~6 tháng theo lịch khai giảng",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F10", "topic": "exam",
+      "statement": "Lịch thi 2026: Level 1 vào tháng 2, 5, 8, 11 (4 kỳ); Level 2 tháng 5, 8, 11 (3 kỳ); Level 3 tháng 2, 8 (2 kỳ). Tài liệu ghi cập nhật trước mỗi mùa tuyển sinh; chưa có lịch 2027.",
+      "quote": "L1: Tháng 2, 5, 8, 11 (4 kỳ) · L2: Tháng 5, 8, 11 (3 kỳ) · L3: Tháng 2, 8 (2 kỳ)",
+      "source": "cfa/prd-02-curriculum.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F11", "topic": "exam",
+      "statement": "Điểm đỗ theo MPS (Minimum Passing Score) do CFA Institute ấn định mỗi kỳ, không công bố con số; kết quả trả về dạng Pass/Fail.",
+      "quote": "Theo MPS do CFA Institute ấn định mỗi kỳ — không công bố con số",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F12", "topic": "exam",
+      "statement": "Số lần thi tối đa 2 lần/năm cho mỗi Level; không thi 2 kỳ liên tiếp / trong vòng 6 tháng.",
+      "quote": "Tối đa 2 lần/năm /Level, không thi 2 kỳ liên tiếp / trong vòng 6 tháng",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F13", "topic": "requirements",
+      "statement": "Một trong ba điều kiện dự thi (do CFA Institute quy định, không phải SAPP): (1) đã có bằng cử nhân bất kỳ chuyên ngành.",
+      "quote": "Đã có bằng cử nhân (bất kỳ chuyên ngành nào, từ cơ sở được công nhận)",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F14", "topic": "requirements",
+      "statement": "Điều kiện dự thi (2): sinh viên năm cuối được dự thi Level I khi còn tối đa 23 tháng đến thời điểm tốt nghiệp.",
+      "quote": "được dự thi Level I khi còn ≤ 23 tháng đến thời điểm tốt nghiệp",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F15", "topic": "requirements",
+      "statement": "Điều kiện dự thi (3): đủ 4 năm kinh nghiệm làm việc, hoặc kết hợp học vấn và kinh nghiệm tương đương 4 năm.",
+      "quote": "kinh nghiệm làm việc, hoặc kết hợp học vấn + kinh nghiệm tương đương 4 năm",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F16", "topic": "requirements",
+      "statement": "Ngoài điều kiện học vấn/kinh nghiệm, thí sinh cần hộ chiếu quốc tế còn hiệu lực, cam kết quy tắc đạo đức nghề nghiệp và thi bằng tiếng Anh.",
+      "quote": "Ngoài ra cần: hộ chiếu quốc tế còn hiệu lực, cam kết tuân thủ quy tắc đạo đức nghề nghiệp (Professional Conduct), và thi bằng tiếng Anh",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F17", "topic": "requirements",
+      "statement": "Đỗ cả 3 Level chưa tự động thành charterholder: cần thêm tối thiểu 4.000 giờ kinh nghiệm liên quan đầu tư trong ít nhất 36 tháng, thư giới thiệu và trở thành hội viên CFA Institute (đóng phí thường niên). Kinh nghiệm có thể tích lũy trước/trong/sau khi thi.",
+      "quote": "tối thiểu 4.000 giờ kinh nghiệm làm việc liên quan đầu tư, trong ít nhất 36 tháng",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F18", "topic": "pricing",
+      "statement": "Lệ phí thi CFA Institute (2026, USD, học viên tự nộp): Level I và II khoảng 1.140 (Early) / 1.490 (Standard); Level III khoảng 1.240 (Early) / 1.590 (Standard); dời lịch khoảng 250. Quy đổi tham khảo theo tỷ giá khoảng 25.500 VNĐ/USD (L1 Early khoảng 29 triệu).",
+      "quote": "L1 & L2: ~$1.140 (early) / ~$1.490 (standard); L3: ~$1.240 (early) / ~$1.590 (standard)",
+      "source": "cfa/prd-02-curriculum.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F19", "topic": "pricing",
+      "statement": "Phí enrollment (ghi danh) một lần đã được CFA Institute bỏ từ 2026 (trước đó 350 USD theo PRD_04).",
+      "quote": "Phí enrollment một lần đã được bỏ từ 2026",
+      "source": "cfa/prd-02-curriculum.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F20", "topic": "pricing",
+      "statement": "Học phí gốc niêm yết 2026 Level 1 tại SAPP: Blended 25.000.000, Online 12.000.000, Hybrid 22.000.000 (VNĐ), trước ưu đãi. Chỉ báo giá sau khi xác định đúng phân khúc.",
+      "quote": "Level 1 | 25.000.000 | 12.000.000 | 22.000.000",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F21", "topic": "pricing",
+      "statement": "Học phí gốc 2026 Level 2: Blended 27.000.000 / Online 12.000.000 / Hybrid 24.000.000; Level 3: Blended 30.000.000 / Online 12.000.000 / Hybrid 26.000.000 (VNĐ).",
+      "quote": "Level 2 | 27.000.000 | 12.000.000 | 24.000.000 | Level 3 | 30.000.000 | 12.000.000 | 26.000.000",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F22", "topic": "pricing",
+      "statement": "Học phí gốc combo Level 1+2+3: Blended 82.000.000 / Online 36.000.000 / Hybrid 72.000.000 (VNĐ). Combo càng dài ưu đãi càng sâu.",
+      "quote": "Level 1+2+3 | 82.000.000 | 36.000.000 | 72.000.000",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F23", "topic": "pricing",
+      "statement": "Ưu đãi từ T6/2026, Blended, Level 1 (VNĐ): HN UEL/AOF 22.500.000 (-10%), HCM sinh viên 22.500.000 (-10%), HCM người đi làm 23.000.000 (-8%), sinh viên FTU 18.750.000 (-25%).",
+      "quote": "Level 1 | 22.500.000 (–10%) | 22.500.000 (–10%) | 23.000.000 (–8%) | 18.750.000 (–25%)",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F24", "topic": "pricing",
+      "statement": "Ưu đãi từ T6/2026, Blended, combo Level 1+2+3 (VNĐ): HN UEL/AOF 49.200.000 (-40%), HCM sinh viên 52.480.000 (-36%), HCM người đi làm 57.400.000 (-30%), sinh viên FTU 45.100.000 (-45%).",
+      "quote": "Level 1+2+3 | 49.200.000 (–40%) | 52.480.000 (–36%) | 57.400.000 (–30%) | 45.100.000 (–45%)",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F25", "topic": "pricing",
+      "statement": "Đăng ký Blended (nội bộ gọi Face-to-face) được tặng tài khoản CFA Online Level 1 trị giá 12 triệu.",
+      "quote": "được tặng tài khoản CFA Online Level 1 (trị giá 12 triệu)",
+      "source": "cfa/prd-04-pricing.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F26", "topic": "policy",
+      "statement": "Cam kết đầu ra bằng văn bản: học lại miễn phí nếu hoàn thành đủ từ 80% lộ trình nhưng chưa pass. Đây là cam kết học lại, không phải cam kết đậu/pass 100%.",
+      "quote": "Cam kết đầu ra bằng văn bản — học lại MIỄN PHÍ nếu học viên hoàn thành đủ ≥80% lộ trình nhưng chưa pass",
+      "source": "cfa/prd-04-pricing.md", "status": "current"
+    },
+    {
+      "id": "F27", "topic": "duration",
+      "statement": "Level 1 Blended: 150h học tại trung tâm + 45h online + 70h Coaching + 40h Revision, tổng khoảng 305h (Hybrid cùng khối lượng, học qua Zoom; Online khoảng 250h+).",
+      "quote": "150h tại trung tâm | 45h online + 70h Coaching + 40h Revision | ~305h",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F28", "topic": "duration",
+      "statement": "Level 2 Blended: 141h tại trung tâm + 36h Revision, tổng khoảng 177h (Online khoảng 145h+).",
+      "quote": "141h tại trung tâm | 36h Revision | ~177h",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F29", "topic": "curriculum",
+      "statement": "Lộ trình 5 học phần cho Blended Level 1: Foundation 45h, Học chính thức 150h, LMS Pro 45h, Coaching 70h, Revision 4 Mock Tests 40h.",
+      "quote": "Foundation (45h) → Học chính thức (150h) → LMS Pro (45h) → Coaching (70h) → Revision 4 Mock Tests (40h)",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F30", "topic": "curriculum",
+      "statement": "SAPP có 7 Case Study độc quyền trên dữ liệu thị trường thực (VinHomes, Vinamilk, Khủng hoảng tài chính Châu Á...), học viên nhập vai ra quyết định đầu tư.",
+      "quote": "7 Case Study độc quyền trên dữ liệu thị trường thực: VinHomes, Vinamilk, Khủng hoảng tài chính Châu Á",
+      "source": "cfa/prd-02-curriculum.md", "status": "current"
+    },
+    {
+      "id": "F31", "topic": "outcomes",
+      "statement": "Proof point public được phép dùng: học viên Online đạt Top Score thế giới trên 1800 điểm.",
+      "quote": "Học viên Online đạt Top Score thế giới >1800 điểm",
+      "source": "cfa/brd-05-proof-points.md", "status": "current"
+    },
+    {
+      "id": "F32", "topic": "outcomes",
+      "statement": "Proof point kết quả public chính thức duy nhất: 1000+ học viên thành công chinh phục CFA.",
+      "quote": "1000+ học viên thành công chinh phục CFA ← proof point kết quả chính thức",
+      "source": "cfa/brd-05-proof-points.md", "status": "current"
+    },
+    {
+      "id": "F33", "topic": "faculty",
+      "statement": "24 giảng viên đang dạy và được public: 16 tại Hà Nội (NEU/FTU), 8 tại TP.HCM (UEH). Tài liệu ghi 8 GV được gắn nhãn CFA hợp lệ hiện tại.",
+      "quote": "24 GV đang dạy & được public: 16 HN (NEU/FTU), 8 HCM (UEH)",
+      "source": "cfa/prd-05-faculty.md", "status": "current"
+    },
+    {
+      "id": "F34", "topic": "faculty",
+      "statement": "Claim USP «100% giảng viên là CFA Charterholder hoặc đã vượt qua cả 3 Level» đang bị tài liệu gốc cảnh báo là có thể sai sự thật (xem F35); chưa dùng public khi chưa xử lý.",
+      "quote": "100% giảng viên là CFA Charterholder hoặc đã vượt qua cả 3 Level của kỳ thi CFA",
+      "source": "cfa/prd-05-faculty.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F35", "topic": "faculty",
+      "statement": "Theo file gốc, 3/24 giảng viên mới chỉ Pass Level 2 (chưa đủ 3 Level, chưa charterholder); PRD_05 yêu cầu chọn hướng xử lý (cập nhật tiến độ, loại khỏi nhóm gắn claim, hoặc đổi thành «hầu hết/đa số»).",
+      "quote": "3/24 GV mới chỉ Pass Level 2 (chưa đủ 3 Level, chưa charterholder)",
+      "source": "cfa/prd-05-faculty.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F36", "topic": "curriculum",
+      "statement": "3 hình thức học: Blended (offline tại trung tâm), Hybrid (live Zoom cùng lớp Blended), Online (video recorded trên LMS Pro). Trên content public dùng «Live Online / Recorded Online» và «Blended», không dùng «Face-to-face».",
+      "quote": "Blended / Hybrid / Online | Offline tại trung tâm / Live Zoom cùng lớp Blended / Video recorded trên LMS Pro",
+      "source": "cfa/brd-04-glossary.md", "status": "current"
+    },
+    {
+      "id": "F37", "topic": "requirements",
+      "statement": "SAPP có test năng lực đầu vào để điều hướng hình thức/lộ trình; với người trái ngành/mất gốc, test đầu vào là điểm vào rồi học Foundation (bổ trợ nền tảng + tiếng Anh chuyên ngành).",
+      "quote": "SAPP có test năng lực đầu vào để điều hướng hình thức/lộ trình phù hợp",
+      "source": "cfa/sls-03-faq-sales.md", "status": "current"
+    },
+    {
+      "id": "F38", "topic": "outcomes",
+      "statement": "Học xong, học viên hướng tới nền tảng bứt phá lên các vị trí Analyst, PM và lãnh đạo tài chính (mô tả định tính; chưa có số liệu thu nhập/thăng tiến).",
+      "quote": "nền tảng để bứt phá lên các vị trí Analyst, PM, và lãnh đạo tài chính",
+      "source": "cfa/prd-01-overview.md", "status": "current"
+    },
+    {
+      "id": "F39", "topic": "outcomes",
+      "statement": "PRD_01 liệt kê pass rate toàn cầu Level I khoảng 43-45% (theo kỳ, dùng dải); nhưng BRD_02 cấm nêu số pass rate cụ thể trên content public. Mâu thuẫn quy tắc, chưa xác định số global có được dùng public hay không.",
+      "quote": "Pass rate global Level I | ~43–45% (theo kỳ) | Dùng dải, không dùng 1 con số cố định",
+      "source": "cfa/prd-01-overview.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F40", "topic": "duration",
+      "statement": "SLS_02 nói CFA khối lượng khoảng 303-344h mỗi Level; không khớp bảng thời lượng PRD_02 (Level 1 khoảng 305h, Level 2 khoảng 177h, Level 3 khoảng 138h+). Chưa rõ 303-344h là giờ tự học hay giờ chương trình.",
+      "quote": "CFA khối lượng lớn (~303-344h/Level)",
+      "source": "cfa/sls-02-objection-library.md", "status": "needs_confirm"
+    },
+    {
+      "id": "F41", "topic": "positioning",
+      "statement": "SAPP là CFA Institute Prep Provider, được CFA Institute công nhận đào tạo CFA tại Việt Nam; kèm biểu trưng Recognition of Excellence.",
+      "quote": "đơn vị được CFA Institute công nhận đào tạo CFA tại Việt Nam",
+      "source": "cfa/brd-05-proof-points.md", "status": "current"
+    }
+  ],
+  "entities": [
+    { "name": "CFA", "type": "chứng chỉ", "definition": "Chartered Financial Analyst: chứng chỉ phân tích đầu tư - tài chính do CFA Institute cấp, 3 Level thi tuần tự." },
+    { "name": "CFA Institute", "type": "tổ chức cấp chứng chỉ", "definition": "Tổ chức Hoa Kỳ (thành lập 1947, kỳ thi CFA đầu tiên 1963) cấp chứng chỉ CFA; viết đúng «CFA Institute», không viết «Viện CFA»." },
+    { "name": "Charterholder", "type": "danh vị", "definition": "Người đỗ cả 3 Level, đủ 4.000h kinh nghiệm (tối thiểu 36 tháng), có thư giới thiệu và là hội viên CFA Institute; viết «CFA Charterholder»." },
+    { "name": "Candidate", "type": "danh vị", "definition": "Thí sinh đang trong quá trình thi CFA, chưa hoàn tất 3 Level (vd «CFA Level 1 Candidate» trên CV)." },
+    { "name": "Level I / II / III", "type": "phần thi", "definition": "Ba cấp thi tuần tự: nền tảng (MCQ), định giá và phân tích (item set), quản lý danh mục (essay + item set)." },
+    { "name": "CBE", "type": "thuật ngữ", "definition": "Computer-Based Exam: thi trên máy tại trung tâm khảo thí Pearson VUE." },
+    { "name": "MPS", "type": "thuật ngữ", "definition": "Minimum Passing Score: điểm đỗ tối thiểu do CFA Institute ấn định mỗi kỳ, không công bố; kết quả Pass/Fail." },
+    { "name": "Item set / Vignette", "type": "dạng câu hỏi", "definition": "Đoạn dữ kiện tình huống kèm nhóm câu hỏi (Level II, một phần Level III)." },
+    { "name": "Constructed response (Essay)", "type": "dạng câu hỏi", "definition": "Câu hỏi tự luận có cấu trúc, đặc trưng Level III." },
+    { "name": "IPS", "type": "thuật ngữ", "definition": "Investment Policy Statement: tài liệu chính sách đầu tư, năng lực cốt lõi ở Level III." },
+    { "name": "GIPS", "type": "chuẩn nghề nghiệp", "definition": "Tiêu chuẩn công bố kết quả đầu ra toàn cầu, học ở nhóm Đạo đức (Level 1) và Performance (Level 3)." },
+    { "name": "CPD", "type": "thuật ngữ", "definition": "Continuing Professional Development: CFA Institute khuyến khích (tự nguyện) phát triển chuyên môn liên tục, không bắt buộc thi lại." },
+    { "name": "CFA Society Vietnam", "type": "tổ chức", "definition": "Hội CFA tại Việt Nam, thuộc mạng lưới 150+ local societies." },
+    { "name": "CFA Institute Prep Provider", "type": "credential SAPP", "definition": "Danh xưng SAPP được CFA Institute công nhận đào tạo CFA tại VN; viết đúng nguyên văn, không viết «đơn vị được CFA ủy quyền»." },
+    { "name": "Recognition of Excellence", "type": "credential SAPP", "definition": "Biểu trưng do CFA Institute trao tặng; luôn viết hoa đầy đủ." },
+    { "name": "LMS Pro", "type": "hệ thống SAPP", "definition": "Hệ thống học tập độc quyền 8+ tính năng, thiết kế theo khung UDL, lộ trình cá nhân hóa 3 giai đoạn (Bổ trợ - Học chính thức - Ôn tập)." },
+    { "name": "SSE", "type": "chuẩn chất lượng SAPP", "definition": "SAPP Standard of Excellence: chuẩn chất lượng giảng dạy đồng nhất mọi lớp." },
+    { "name": "Blended / Hybrid / Online", "type": "hình thức học", "definition": "Offline tại trung tâm / live Zoom cùng lớp Blended / video recorded trên LMS; ngoài ra Recorded Online và Live Online." },
+    { "name": "Foundation", "type": "học phần SAPP", "definition": "Học phần bổ trợ nền tảng và tiếng Anh chuyên ngành, kích hoạt sau test đầu vào, điểm vào cho người trái ngành." },
+    { "name": "Coaching / Revision / Mock test", "type": "cấu phần SAPP", "definition": "Đồng hành và ôn luyện cuối khóa; Level 1 Blended có 70h Coaching + 40h Revision (4 Mock Tests)." },
+    { "name": "Top Score", "type": "thành tích", "definition": "Điểm cao nhất thế giới; SAPP dùng proof Top Score thế giới trên 1800 điểm (học viên Online)." },
+    { "name": "Cam kết đầu ra", "type": "chính sách SAPP", "definition": "Cam kết bằng văn bản: học lại miễn phí nếu hoàn thành từ 80% lộ trình mà chưa pass; không phải cam kết đậu." },
+    { "name": "Professional Finance Expert Hub", "type": "định vị", "definition": "Định vị tổng thể của SAPP: hub chuyên gia, không phải trung tâm luyện thi." },
+    { "name": "Analyst / Portfolio Manager (PM)", "type": "vị trí nghề", "definition": "Các vị trí tài liệu nêu làm đích nghề nghiệp: Analyst, Senior Analyst, Associate PM, PM, lãnh đạo tài chính (CIO, Head of Research...)." },
+    { "name": "Sell-side / Buy-side", "type": "thuật ngữ nghề", "definition": "Nhóm công việc tài chính - đầu tư mà CFA hướng tới (quỹ, IB, research) theo mô tả so sánh với ACCA." }
+  ],
+  "attributes": {
+    "root": [
+      "CFA là chứng chỉ phân tích đầu tư - tài chính do CFA Institute cấp, gồm 3 Level",
+      "Thi tuần tự L1, L2, L3 trên máy (CBE), bằng tiếng Anh, kết quả Pass/Fail theo MPS",
+      "Điều kiện dự thi: cử nhân, hoặc SV năm cuối (tối đa 23 tháng đến tốt nghiệp), hoặc 4 năm kinh nghiệm",
+      "Để thành charterholder cần thêm 4.000h kinh nghiệm trong tối thiểu 36 tháng và hội viên CFA Institute",
+      "Công nhận tại 160+ thị trường, 200.000+ charterholder"
+    ],
+    "unique": [
+      "CFA Institute Prep Provider + Recognition of Excellence",
+      "7 Case Study độc quyền trên dữ liệu thị trường thực (VinHomes, Vinamilk, khủng hoảng tài chính Châu Á)",
+      "LMS Pro 8+ tính năng, lộ trình cá nhân hóa 3 giai đoạn, đồng hành 1-1",
+      "Đội ngũ R&D chương trình là CFA Charterholder (tài liệu tự nhận đơn vị duy nhất, chưa có nguồn kiểm chứng)",
+      "Cam kết đầu ra bằng văn bản: học lại miễn phí nếu hoàn thành từ 80% lộ trình",
+      "3 hình thức Blended / Hybrid / Online; chuẩn SSE đồng nhất mọi lớp; 32+ sự kiện mỗi năm",
+      "Hệ sinh thái học tập và cộng đồng Charterholders & Leaders"
+    ],
+    "rare": [
+      "Foundation + test đầu vào dành riêng cho người trái ngành (SV và người đi làm)",
+      "Lộ trình cho du học sinh (Recorded Online, Live Online theo giờ VN)",
+      "Private 1-1 coaching cho người đi làm trên 5 năm (track Charter)",
+      "Khung 16 cluster năng lực (Level 1: 6, Level 2: 5, Level 3: 5) theo từng ICP",
+      "Học bổng giảm phí thi CFA Institute: SAPP chỉ hướng dẫn apply, không cam kết"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "ICP 01 - SV năm 1 ngành TC-NH (định hướng sớm; phụ huynh tham gia quyết định)",
+      "pains": ["Mông lung định hướng", "Nền tảng chuyên ngành và tiếng Anh còn mỏng", "Chưa tự chủ tài chính, phải thuyết phục phụ huynh"],
+      "goals": ["Đi trước bạn bè", "Xây nền tảng và tiếng Anh chuyên ngành sớm"],
+      "objections": ["Học sớm quá / có phí không", "Em phải hỏi bố mẹ", "Lộ trình dài, sợ bỏ ngang"]
+    },
+    {
+      "segment": "ICP 02 - SV năm 2-4 ngành TC-NH (nhóm doanh thu số 1)",
+      "pains": ["Cạnh tranh xin thực tập/việc làm", "CV thiếu tín hiệu chuyên môn", "Lo trượt vòng technical (Equity Research, IB)"],
+      "goals": ["Điểm nhấn CV, Level 1 sớm", "Vượt vòng technical trước mùa tuyển dụng"],
+      "objections": ["Bận học trường + thực tập", "Học phí so với thu nhập SV", "Học có kịp mùa tuyển không"]
+    },
+    {
+      "segment": "ICP 03 - SV trái ngành muốn pivot sang tài chính",
+      "pains": ["Thiếu nền tảng tài chính/kế toán và thuật ngữ", "Sợ đầu tư lớn mà không pivot được", "Tiếng ồn tiêu cực trên forum"],
+      "goals": ["Đổi hướng sang ngành thu nhập/uy tín cao hơn", "Tận dụng thế mạnh sẵn có (định lượng, ngoại ngữ)"],
+      "objections": ["Trái ngành mất gốc có theo nổi không", "Học xong có pivot được không"]
+    },
+    {
+      "segment": "ICP 04 - Người đi làm 0-3 năm (nhóm doanh thu số 2)",
+      "pains": ["Kiến thức trường khác thực tế", "Lương khởi điểm thấp, muốn tách khỏi fresher", "Áp lực đồng nghiệp đã pass L1/L2", "Rất ít thời gian"],
+      "goals": ["Lên Senior, tăng lương, vào quỹ/CTCK tốt hơn"],
+      "objections": ["Đi làm bận học kiểu gì", "CFA Level 1 có thực sự tăng lương/lên Senior không (ROI)"]
+    },
+    {
+      "segment": "ICP 05 - Người đi làm 3-5 năm (Senior Analyst/Associate PM)",
+      "pains": ["Chững ở trần thăng tiến", "Thiếu framework cho tài sản phức tạp", "Cân bằng công việc, gia đình, học"],
+      "goals": ["Lên PM/Manager, sang buy-side", "Hoàn tất Charter"],
+      "objections": ["Khóa có đủ sâu không", "Khác gì tự học/khóa khác"]
+    },
+    {
+      "segment": "ICP 06 - Người đi làm trên 5 năm (PM, Director, CFO, Founder quỹ)",
+      "pains": ["Cảm giác plateau", "Cần Charter để raise vốn/lên CIO/vào Board", "Từng bỏ dở vì bận"],
+      "goals": ["Hoàn tất CFA Charter", "Khẳng định vị thế lãnh đạo"],
+      "objections": ["Cực bận, từng bỏ dở", "Không học chung lớp đông", "Cần tin người tư vấn (Manager/Senior, không closing call đầu)"]
+    },
+    {
+      "segment": "ICP 07 - Người đi làm trái ngành chuyển nghề sang tài chính - đầu tư",
+      "pains": ["Trên 30 tuổi chuyển ngành có muộn không", "Không có nền tài chính, tiếng Anh học thuật", "Lo học xong khó xin việc đúng ngành", "Chi phí cơ hội cao"],
+      "goals": ["Tấm vé đổi ngành bài bản", "Biến thế mạnh ngành gốc thành lợi thế"],
+      "objections": ["Bỏ nghề đang ổn có liều không", "Đi làm full-time học lúc nào"]
+    },
+    {
+      "segment": "ICP 08 - Du học sinh Việt Nam ngành TC-NH",
+      "pains": ["Lệch múi giờ", "Khóa luyện thi CFA bản địa đắt", "Học một mình, thiếu cộng đồng cùng kỳ thi"],
+      "goals": ["Lợi thế xin thực tập/việc làm ở nước sở tại hoặc khi về VN", "Học bằng tiếng Việt, chi phí hợp lý"],
+      "objections": ["Học online xa có được đồng hành sát không", "Thanh toán quốc tế thế nào (chưa có cơ chế chốt)"]
+    }
+  ],
+  "intents": [
+    { "intent": "CFA là gì? Ai cấp chứng chỉ CFA?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F1", "F2", "F3", "F41"], "notes": "Dùng CFA như tính từ; có thể thêm CFA Institute thành lập 1947 (prd-01)." },
+    { "intent": "CFA gồm mấy Level và mỗi Level học gì?", "type": "Grouping", "funnel": "TOFU", "answerWith": ["F4", "F5", "F6", "F7"], "notes": "Chỉ có danh sách chủ đề Level I đầy đủ; Level II/III chỉ mô tả trọng tâm rút gọn trong PRD_02, chi tiết cluster trong PRD_06." },
+    { "intent": "Cấu trúc đề thi CFA từng Level (MCQ, item set, essay)", "type": "Definition", "funnel": "MOFU", "answerWith": ["F8", "F11"], "notes": "Không có tỷ trọng topic weight và số câu/thời lượng phòng thi (gap)." },
+    { "intent": "Lịch thi CFA năm nay / kỳ tới là khi nào?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F10", "F12"], "notes": "Lịch là của 2026, cần kiểm tra CFA Institute cho kỳ mới." },
+    { "intent": "Điều kiện đăng ký thi CFA là gì? Sinh viên năm mấy thi được?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F13", "F14", "F15", "F16"], "notes": "SLS_03 B2 nói SV năm 2-3 trở lên có thể bắt đầu, lệch với điều kiện sinh viên năm cuối (còn tối đa 23 tháng); nên bám F14, xem gaps." },
+    { "intent": "Làm sao thành CFA Charterholder? Cần bao nhiêu giờ kinh nghiệm?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F17", "cfa/prd-03-outcomes.md"], "notes": "Phí hội viên chưa có số (gap)." },
+    { "intent": "Lệ phí thi CFA bao nhiêu? Early và Standard khác gì?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F18", "F19"], "notes": "Số liệu 2026, cần cập nhật tỷ giá/lệ phí mùa mới." },
+    { "intent": "Học phí CFA tại SAPP bao nhiêu?", "type": "Grouping", "funnel": "BOFU", "answerWith": ["F20", "F21", "F22", "F23", "F24"], "notes": "Guard rail: chỉ báo giá sau khi xác định phân khúc (cơ sở, đối tượng, hình thức, lộ trình), không gửi nguyên bảng, không giảm ngoài chính sách. Bài blog nên dùng khoảng giá/ghi rõ cần xác nhận, không công bố ưu đãi phân khúc khác." },
+    { "intent": "Tổng chi phí học và thi CFA toàn lộ trình là bao nhiêu?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F18", "F20", "F22", "cfa/prd-04-pricing.md"], "notes": "PRD_04 có ví dụ 1 Level (khoảng 48-52 triệu gồm học phí Blended sau ưu đãi và lệ phí thi Early); phí hội viên chưa có." },
+    { "intent": "Có ưu đãi, học bổng, trả góp, hoàn tiền không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F23", "F24", "F25", "F26"], "notes": "Trả góp/phân kỳ và hoàn tiền: [CẦN XÁC NHẬN] với Finance. Học bổng CFA Institute: SAPP chỉ hướng dẫn apply, không cam kết." },
+    { "intent": "Học CFA mất bao lâu? Mỗi Level mấy tháng, bao nhiêu giờ?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F9", "F27", "F28", "F40"], "notes": "Có mâu thuẫn số giờ (F40) và 4-6 tháng vs 6 tháng; cần đối chiếu trước khi viết con số." },
+    { "intent": "CFA có khó không? Tỷ lệ đỗ bao nhiêu?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F11", "F32", "F39"], "notes": "Trả lời bằng MPS và proof 1000+ học viên; KHÔNG nêu pass rate SAPP; số global có mâu thuẫn quy tắc (F39). Không viết đảm bảo đậu." },
+    { "intent": "Điểm đỗ CFA là bao nhiêu? MPS là gì?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F11"], "notes": "Không công bố con số." },
+    { "intent": "Học CFA xong lương bao nhiêu? Cơ hội việc làm và thăng tiến thế nào?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F38", "cfa/prd-07-career-roadmap.md"], "notes": "Tài liệu KHÔNG có số liệu lương/thăng tiến sau CFA (PRD_03 ghi [CẦN SAPP CUNG CẤP]); chỉ có vị trí đích (Analyst, Senior Analyst, Associate PM, PM) và lộ trình. Khoảng thu nhập trong MKT_01 là ước lượng ICP đầu vào, chưa xác nhận, không dùng làm lương sau CFA. Cấm hứa việc làm." },
+    { "intent": "Lộ trình nghề nghiệp từ CFA Level 1 đến Charter và các vị trí công việc", "type": "How-to", "funnel": "MOFU", "answerWith": ["F17", "F38", "cfa/prd-07-career-roadmap.md", "cfa/mkt-01-icp-profile.md"], "notes": "PRD_07 mô tả lộ trình theo ICP (vd Level 1 trong 0-6 tháng; Level 2 6-18 tháng; Level 3 18-36 tháng cho NĐL 0-3 năm)." },
+    { "intent": "CFA vs ACCA: nên học chứng chỉ nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cfa/sls-02-objection-library.md"], "notes": "CFA thiên đầu tư và quản lý danh mục; ACCA thiên kế toán - kiểm toán - tài chính DN. Chọn theo định hướng nghề; không có số liệu học phí/thời gian ACCA." },
+    { "intent": "CFA vs CMA: khác nhau thế nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cfa/sls-02-objection-library.md"], "notes": "CMA thiên kế toán quản trị và tài chính DN; CFA thiên đầu tư và thị trường vốn. Chỉ có so sánh định tính." },
+    { "intent": "CFA vs MBA: nên chọn cái nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["cfa/sls-02-objection-library.md"], "notes": "MBA quản trị tổng quát 1,5-2 năm, chi phí cao; CFA chuyên sâu đầu tư. Hai chứng chỉ bổ trợ." },
+    { "intent": "Học CFA tự học, Blended, Hybrid hay Online: khác nhau thế nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F36", "F20", "F27", "F40", "cfa/sls-01-sales-script-framework.md"], "notes": "SLS_01 §4 có bảng điều hướng theo năng lực tự học, tiếng Anh, địa lý, thời gian, ngân sách. Tên Hybrid/Live Online chưa thống nhất (xem gaps)." },
+    { "intent": "Tự học CFA có được không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F40", "cfa/sls-02-objection-library.md"], "notes": "Trả lời: được, nhưng khối lượng lớn, cần kỷ luật và phương pháp; không có dữ liệu tỷ lệ bỏ cuộc (tài liệu nêu định tính)." },
+    { "intent": "Trái ngành (IT, ngoại ngữ, kế toán...) có học được CFA không?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F37", "cfa/prd-07-career-roadmap.md", "cfa/sls-02-objection-library.md"], "notes": "Dẫn bằng test đầu vào + Foundation; câu chữ gốc: Level 1 là phương pháp và kỷ luật, không phải năng khiếu. Dữ liệu «trái ngành đỗ tương đương» được nhắc nhưng chưa có nguồn số (gap)." },
+    { "intent": "Sinh viên năm nhất, năm hai có nên học CFA sớm không?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F13", "F14", "cfa/prd-07-career-roadmap.md"], "notes": "ICP 01: nuôi dưỡng, Foundation trước; ICP 02: Level 1 gắn mùa tuyển. Cần làm rõ lịch thi L1 theo điều kiện 23 tháng (gap)." },
+    { "intent": "Du học sinh học CFA online được không? Lệch múi giờ thì sao?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F36", "cfa/sls-03-faq-sales.md", "cfa/mkt-01-icp-profile.md"], "notes": "Recorded Online học mọi lúc, Live Online theo giờ VN; thanh toán quốc tế chưa xác nhận; không hứa việc làm." },
+    { "intent": "Ai chưa nên học CFA, hoặc chưa phù hợp thời điểm này?", "type": "Boolean", "funnel": "TOFU", "answerWith": ["F13", "F14", "F15", "F16", "F17", "cfa/prd-06-product-competency-framework.md"], "notes": "Cơ sở: chưa đủ điều kiện dự thi; không đọc hiểu tiếng Anh; ma trận năng lực đánh dấu Level 2/3 chưa phù hợp với SV năm 1-4 và NĐL trái ngành; CFA là cam kết dài hạn, không học một lần dùng mãi (PRD_03 §7). Tài liệu KHÔNG có tiêu chí loại bỏ nào khác." },
+    { "intent": "Giảng viên CFA tại SAPP là ai, trình độ thế nào?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F33", "F34", "F35", "cfa/prd-05-faculty.md"], "notes": "Chỉ gắn «, CFA» sau tên 8 GV hợp lệ. Không dùng claim 100% khi chưa xử lý; kinh nghiệm GV 5/7-12/7-15 năm mâu thuẫn (xem gaps)." },
+    { "intent": "SAPP có cam kết đầu ra hay đảm bảo đậu không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F26", "cfa/brd-02-cfa-compliance.md"], "notes": "Chỉ nói cam kết đầu ra = học lại miễn phí nếu hoàn thành từ 80% lộ trình; tuyệt đối không nói đảm bảo đậu." },
+    { "intent": "Học thử, test đầu vào miễn phí và cách bắt đầu học CFA tại SAPP", "type": "How-to", "funnel": "BOFU", "answerWith": ["F37", "cfa/mkt-02-customer-journey.md"], "notes": "Commitment Ladder L1-L7: ebook, test đầu vào, webinar, học thử LMS (48h), tư vấn 1:1, học thử module, đăng ký. CTA chuẩn: Đặt lịch tư vấn 1-1, Nhận lộ trình học miễn phí." }
+  ],
+  "comparisons": [
+    {
+      "vs": "ACCA",
+      "axes": [
+        { "axis": "Trọng tâm", "thisProduct": "Phân tích đầu tư và quản lý danh mục (buy-side/sell-side, quỹ, IB, research)", "other": "Kế toán - kiểm toán - tài chính doanh nghiệp (rộng)" },
+        { "axis": "Cấu trúc", "thisProduct": "10 môn / 3 Level, công nhận toàn cầu", "other": "Chưa có trong tài liệu" }
+      ],
+      "stance": "Hai chứng chỉ phục vụ mục tiêu khác nhau; mục tiêu nghề đầu tư - phân tích tài chính thì CFA đúng hướng. Không hạ thấp ACCA.",
+      "quote": "CFA và ACCA phục vụ mục tiêu khác nhau.",
+      "source": "cfa/sls-02-objection-library.md"
+    },
+    {
+      "vs": "CMA",
+      "axes": [
+        { "axis": "Trọng tâm", "thisProduct": "Đầu tư và phân tích thị trường vốn", "other": "Kế toán quản trị và quản trị tài chính doanh nghiệp" }
+      ],
+      "stance": "Chọn theo định hướng nghề; chỉ so sánh định tính, chưa có số liệu CMA trong tài liệu CFA.",
+      "quote": "CMA thiên kế toán quản trị & quản trị tài chính DN",
+      "source": "cfa/sls-02-objection-library.md"
+    },
+    {
+      "vs": "MBA",
+      "axes": [
+        { "axis": "Phạm vi", "thisProduct": "Chuyên sâu tài chính - đầu tư, chuẩn toàn cầu bất kể nơi học", "other": "Quản trị kinh doanh tổng quát" },
+        { "axis": "Thời gian và chi phí", "thisProduct": "Chi phí thấp hơn nhiều theo tài liệu (chưa có số)", "other": "1,5-2 năm, công nhận tùy trường, chi phí cao" }
+      ],
+      "stance": "Hai chứng chỉ bổ trợ; cần chiều sâu đầu tư thì CFA.",
+      "quote": "MBA = quản trị kinh doanh tổng quát (1.5-2 năm, công nhận tùy trường, chi phí cao)",
+      "source": "cfa/sls-02-objection-library.md"
+    },
+    {
+      "vs": "Tự học CFA",
+      "axes": [
+        { "axis": "Khối lượng và kỷ luật", "thisProduct": "Lộ trình hệ thống + đồng hành 1-1 + mock + cộng đồng", "other": "Khối lượng lớn, tự học rời rạc tỷ lệ bỏ cuộc cao (định tính, không có số)" }
+      ],
+      "stance": "Được, nhưng kỷ luật và phương pháp quyết định kết quả; SAPP tối ưu thời gian bằng lộ trình có hệ thống.",
+      "quote": "Được, nhưng CFA khối lượng lớn (~303-344h/Level), kỷ luật & phương pháp quyết định đậu.",
+      "source": "cfa/sls-02-objection-library.md"
+    },
+    {
+      "vs": "Đơn vị đào tạo CFA khác (nội bộ: SmartTrain, FTMS, Unitutor, CBS UEH)",
+      "axes": [
+        { "axis": "Hình thức đào tạo", "thisProduct": "Blended + Recorded Online + Hybrid", "other": "SmartTrain chỉ Hybrid" },
+        { "axis": "Cách phản công", "thisProduct": "Giá trị đầu ra, hệ sinh thái, cam kết bằng văn bản, không cạnh tranh về giá", "other": "SmartTrain: học phí thấp hơn; Unitutor: giá rẻ" }
+      ],
+      "stance": "CHỈ DÙNG NỘI BỘ: không nhắc tên đối thủ trên content public. Số liệu giá đối thủ trong MKT_04 từ 11/2024, đã cũ, không dùng.",
+      "quote": "SAPP Blended + Recorded Online + Hybrid (đa dạng) vs SmartTrain chỉ Hybrid",
+      "source": "cfa/mkt-04-competitor-landscape.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "The Excellence & Innovation Leader — bảo chứng chất lượng: trung tâm đào tạo CFA dẫn đầu về chất lượng và đổi mới tại Việt Nam. Core message: «SAPP Academy — Giải pháp đào tạo CFA toàn diện», không chỉ là khóa luyện thi; Professional Finance Expert Hub.",
+    "tagline": "Học viện đào tạo CFA hàng đầu Việt Nam.",
+    "pillars": [
+      { "name": "Thực chiến", "summary": "Biến lý thuyết CFA thành năng lực xử lý tình huống thật; 7 Case Study độc quyền trên dữ liệu thị trường." },
+      { "name": "Đồng hành đảm bảo chất lượng", "summary": "Lộ trình cá nhân hóa, LMS 1-1, chuẩn SSE, cam kết đầu ra bằng văn bản (học lại miễn phí nếu hoàn thành từ 80% lộ trình), phản hồi 2-4h. Không dùng ngôn ngữ đảm bảo đậu." },
+      { "name": "Hệ sinh thái tinh hoa", "summary": "Học trong hệ sinh thái chuyên gia, cộng đồng Charterholders & Leaders, 32+ sự kiện mỗi năm." },
+      { "name": "Uy tín tổ chức", "summary": "CFA Institute Prep Provider + Recognition of Excellence." }
+    ],
+    "proofPoints": [
+      { "point": "1000+ học viên thành công chinh phục CFA (proof point kết quả public chính thức)", "quote": "1000+ học viên thành công chinh phục CFA ← proof point kết quả chính thức", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "Học viên Online đạt Top Score thế giới trên 1800 điểm", "quote": "Học viên Online đạt Top Score thế giới >1800 điểm", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "Có học viên đạt Top Score chỉ sau 3 tháng học Online (LMS Pro)", "quote": "Có học viên đạt Top Score chỉ sau 3 tháng học Online (LMS Pro)", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "32+ sự kiện chuyên môn, workshop, webinar mỗi năm", "quote": "32+ sự kiện chuyên môn/event/workshop/webinar mỗi năm", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "Recognition of Excellence do CFA Institute trao tặng (viết hoa đầy đủ)", "quote": "Recognition of Excellence — biểu trưng do CFA Institute trao tặng", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "Trường đối tác: UEH, NEU, RMIT, FTU HN, FTU HCM, UEL, AOF", "quote": "UEH · NEU · RMIT · FTU HN · FTU HCM · UEL · AOF (Học viện Tài chính)", "source": "cfa/brd-05-proof-points.md" },
+      { "point": "Đội ngũ R&D sản phẩm là CFA Charterholder (tài liệu tự nhận «đơn vị duy nhất», chưa có nguồn kiểm chứng ngoài)", "quote": "Đội ngũ R&D sản phẩm là CFA Charterholder — đơn vị duy nhất", "source": "cfa/prd-02-curriculum.md" }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Tông Authoritative, Expert-Driven, Credible, Direct; như CFA Institute communications + Harvard Business Review",
+      "Sinh viên xưng «bạn»; người đi làm xưng «Anh/Chị» (viết hoa); thương hiệu tự xưng «SAPP» hoặc «chúng tôi»",
+      "Dùng từ khóa: Professional Finance Expert Hub, Giải pháp đào tạo toàn diện, Cam kết đầu ra bằng văn bản, Lộ trình học cá nhân hóa, Hệ sinh thái học tập, Thực chiến, CFA Charterholder, Top Score",
+      "Thay từ sáo rỗng bằng cụ thể (vd «1000+ học viên thành công chinh phục CFA», «giảng viên CFA Charterholder 7-12 năm»: số năm đang cần xác nhận)",
+      "CTA: Đặt lịch tư vấn 1-1; Giữ slot - lớp giới hạn số lượng; Nhận lộ trình học miễn phí; Trải nghiệm học thử miễn phí",
+      "Mentor, truyền cảm hứng bằng dữ liệu, không bằng hype (Design System: Formal, Authoritative, Practical, Reserved)"
+    ],
+    "dont": [
+      "Friendly quá mức, Salesy, sáo rỗng, năng động học đường, hype rẻ tiền; không giống TikTok edu hay trung tâm luyện thi",
+      "Cấm: «quý khách», «các bạn ơi», «mọi người ơi»; sai xưng hô (SV dùng Anh/Chị, NĐL dùng bạn)",
+      "Cấm: «nâng cao năng lực» (dùng «phát triển năng lực chuyên môn»), «mạng lưới kết nối» (dùng «hệ sinh thái chuyên gia» / «networking thực chiến»)",
+      "Cấm từ Design System: siêu rẻ, giá hời nhất thị trường, học là đỗ, bao đậu 100%, thần thánh, nổ não, cực phẩm, hack não, Top 1, Số 1 Việt Nam, ai cũng làm được, nhàn mà giàu, cam kết 100%, làm giàu nhanh",
+      "CTA không dùng: Đăng ký ngay, Liên hệ ngay, Đăng ký nhanh kẻo hết chỗ, Download tài liệu miễn phí, Học thử ngay",
+      "Hạn chế: chứng chỉ quốc tế, nền tảng vững chắc, đội ngũ chuyên nghiệp, chất lượng cao, cơ hội nghề nghiệp rộng mở"
+    ],
+    "notes": "Naming: SAPP Academy, CFA, CFA Institute, CFA Institute Prep Provider, CFA Charterholder, LMS Pro, Live Online / Recorded Online, Mock test, Top Score, Recognition of Excellence, pass rate. Hashtag: #MyCFAJourney #CFAatSAPP #ReviewhocCFAtaiSAPP #SAPPAcademy #CFAVietNam #FinanceExpert #HocCFAonline. Ba tuyến nội dung: Chuẩn Mực SAPP, Đổi Mới Học Tập, Cộng Đồng Tài Chính. Quảng cáo: emoji tối đa 1-2 mỗi câu và 4 mỗi bài, paid ads bỏ hashtag, headline tối đa 40 ký tự. Xung đột: Design System dùng «Đồng hành đến Pass» trong từ nên dùng, cần cân nhắc với quy tắc không hàm ý đảm bảo đậu."
+  },
+  "compliance": {
+    "mustSay": [
+      "Cuối ấn phẩm có dùng nhãn CFA: «CFA® là nhãn hiệu thuộc sở hữu của CFA Institute.»",
+      "Viết «CFA Institute Prep Provider» và «Recognition of Excellence» đúng nguyên văn, viết hoa đầy đủ",
+      "«Cam kết đầu ra» phải nói rõ là học lại miễn phí nếu hoàn thành từ 80% lộ trình (cam kết bằng văn bản)",
+      "Dùng «Blended» thay cho «Face-to-face» trên content public",
+      "Dùng CFA như tính từ: «A, CFA charterholder» / «A là CFA® charterholder»"
+    ],
+    "mustNotSay": [
+      "Đảm bảo đậu, pass 100%, chắc chắn đậu, bao đậu, học là đỗ, cam kết 100%",
+      "Số pass rate cụ thể (của SAPP hoặc so sánh với toàn cầu) trên content public; chỉ dùng proof «1000+ học viên thành công chinh phục CFA»",
+      "Gợi ý CFA Institute chứng thực số liệu của SAPP",
+      "«A là một CFA», «các CFAs» (danh từ/số nhiều); gắn «, CFA» sau tên người không phải charterholder hợp lệ (kể cả GV thực tế là charterholder nhưng chưa đủ điều kiện hiển thị)",
+      "«Trung tâm luyện thi», «ôn thi CFA»; nhắc tên hoặc so sánh trực tiếp đối thủ; dùng ngôn ngữ giá rẻ/tiết kiệm",
+      "Cam kết cấp học bổng CFA Institute; hứa việc làm/chắc chắn đổi được ngành",
+      "Số liệu quy mô thị trường CFA Việt Nam đang trôi nổi (nguồn cũ khoảng 2016, chưa xác minh)",
+      "Tuyên bố giảng viên 100% charterholder/qua 3 Level khi chưa xử lý dữ liệu GV",
+      "Xuất/hiển thị email và số điện thoại khách hàng/học viên/lead; dữ liệu HubSpot trước 2025-01-01 hoặc ngoài BU CFA"
+    ],
+    "disclaimers": [
+      "CFA® là nhãn hiệu thuộc sở hữu của CFA Institute.",
+      "Điều kiện dự thi, điều kiện nhận charter và lệ phí thi do CFA Institute quy định, không phải SAPP; kiểm tra CFA Institute trước mỗi mùa.",
+      "SAPP hỗ trợ hướng dẫn apply học bổng CFA Institute, không cam kết được cấp.",
+      "Bảo lưu, hoàn tiền, học lại theo điều khoản hợp đồng đăng ký."
+    ],
+    "rules": [
+      { "rule": "Không dùng từ cam kết kết quả thi (đảm bảo đậu, pass 100%, chắc chắn đậu)", "quote": "KHÔNG dùng từ cam kết kết quả thi: đảm bảo đậu, pass 100%, chắc chắn đậu", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Không nêu số pass rate cụ thể trên content public", "quote": "KHÔNG dùng số pass rate cụ thể trên content public (quy tắc KB)", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Không mạo danh/gợi ý CFA Institute chứng thực số liệu SAPP", "quote": "KHÔNG mạo danh/gợi ý CFA Institute chứng thực số liệu của SAPP", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Cam kết đầu ra = học lại miễn phí nếu hoàn thành ≥80% lộ trình, không đồng nghĩa cam kết đậu", "quote": "học lại miễn phí nếu hoàn thành ≥80% lộ trình (cam kết bằng văn bản)", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Dùng CFA như tính từ, không như danh từ/số nhiều", "quote": "Dùng CFA như tính từ", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Chỉ gắn ', CFA' sau tên charterholder hợp lệ", "quote": "Chỉ gắn , CFA cho người đang là charterholder hợp lệ", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Thêm dòng nhãn hiệu CFA® cuối ấn phẩm", "quote": "CFA® là nhãn hiệu thuộc sở hữu của CFA Institute", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Không định vị là trung tâm luyện thi / ôn thi CFA", "quote": "KHÔNG dùng ngôn ngữ ngụ ý trung tâm luyện thi / ôn thi CFA", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Không so sánh trực tiếp hay nhắc tên đối thủ trên content public", "quote": "KHÔNG so sánh trực tiếp hay nhắc tên đối thủ trên content public", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Học bổng CFA Institute: SAPP chỉ hướng dẫn apply, không cam kết", "quote": "SAPP hỗ trợ hướng dẫn apply", "source": "cfa/brd-02-cfa-compliance.md" },
+      { "rule": "Không gắn CFA sau tên GV chưa đủ điều kiện hiển thị, kể cả khi thực tế là charterholder", "quote": "TUYỆT ĐỐI không thêm CFA sau tên, kể cả khi họ thực tế là charterholder", "source": "cfa/prd-05-faculty.md" },
+      { "rule": "Guaranteed Pass là khái niệm nội bộ, không dùng câu hàm ý đảm bảo đậu trên ấn phẩm public", "quote": "dùng câu hàm ý đảm bảo đậu kỳ thi (cam kết đậu, đảm bảo pass 100%)", "source": "cfa/mkt-03-positioning.md" },
+      { "rule": "Không giảm giá ngoài chính sách để chốt deal", "quote": "Không giảm giá ngoài chính sách để chốt deal", "source": "cfa/prd-04-pricing.md" },
+      { "rule": "Không hứa việc làm khi tư vấn du học sinh", "quote": "lưu ý thanh toán quốc tế, KHÔNG hứa việc làm", "source": "cfa/sls-02-objection-library.md" },
+      { "rule": "Không hứa chuyển ngành chắc chắn cho người trái ngành", "quote": "KHÔNG hứa chắc chắn đổi được ngành/có việc", "source": "cfa/sls-02-objection-library.md" },
+      { "rule": "Không xuất/hiển thị email và số điện thoại khách hàng", "quote": "KHÔNG export, hiển thị, hay tạo file (Excel/CSV/…) chứa Email và Số điện thoại của khách hàng/học viên/lead", "source": "cfa/brd-03-data-privacy.md" },
+      { "rule": "Face-to-face chỉ dùng nội bộ", "quote": "Face-to-face: chỉ dùng nội bộ, KHÔNG dùng trên content public (dùng Blended)", "source": "cfa/brd-04-glossary.md" },
+      { "rule": "Design System cấm các từ over-promise (học là đỗ, bao đậu 100%)", "quote": "Học là đỗ / Bao đậu 100%", "source": "cfa/x-design-system-cfa.md" },
+      { "rule": "Design System cấm Top 1 / Số 1 Việt Nam", "quote": "Hack não / Top 1 / Số 1 Việt Nam", "source": "cfa/x-design-system-cfa.md" }
+    ]
+  },
+  "visual": {
+    "palette": [
+      { "name": "Deep Cyan-Green (green-500)", "hex": "#009C67", "role": "Màu chính: CTA secondary, active state, progress, icon action, badge primary" },
+      { "name": "green-600", "hex": "#007A50", "role": "Hover của nút secondary" },
+      { "name": "green-50", "hex": "#E0F5ED", "role": "Nền success/hover outline" },
+      { "name": "Interstellar Blue (blue-900)", "hex": "#05174D", "role": "Nền dark chủ đạo: sidebar, hero, dark card; icon knowledge" },
+      { "name": "blue-500", "hex": "#3A5FAD", "role": "Info" },
+      { "name": "Naples Yellow (amber-200)", "hex": "#FEE9A1", "role": "Điểm đầu gradient nút primary; heading trên nền dark" },
+      { "name": "Tawny Earth (amber-600)", "hex": "#D4A659", "role": "Điểm giữa gradient; sub-heading trên dark; icon achievement; warning" },
+      { "name": "Deep Amber (amber-900)", "hex": "#9B5E1A", "role": "Điểm cuối gradient nút primary" },
+      { "name": "amber-950", "hex": "#2E1800", "role": "Chữ trên nút gradient" },
+      { "name": "amber-400", "hex": "#F5C842", "role": "Hover gradient (đầu), warning border" },
+      { "name": "bg-page", "hex": "#EEF5F2", "role": "Nền trang" },
+      { "name": "bg-card", "hex": "#FFFFFF", "role": "Nền card" },
+      { "name": "bg-muted", "hex": "#E4F0EC", "role": "Nền phụ" },
+      { "name": "n-50", "hex": "#F5F6F8", "role": "Neutral sáng nhất" },
+      { "name": "n-900", "hex": "#0A0B0E", "role": "Neutral tối nhất" },
+      { "name": "danger-500", "hex": "#DC2626", "role": "Lỗi" }
+    ],
+    "style": "Hiện đại, chuẩn mực, đẳng cấp, tiết chế. Nền sáng xanh nhạt hoặc nền dark Interstellar Blue; nút primary là gradient 135° #FEE9A1 > #D4A659 > #9B5E1A, chữ #2E1800, không bao giờ solid amber; nút secondary xanh green-500. Chữ tiêu đề UPPERCASE, nội dung sentence case. Card radius 12px, nút/input radius 6px, bội số spacing 4px, shadow đổ bóng tông navy (5 cấp); glow chỉ dùng trên nền dark. Logo: không kéo méo, không đổi màu, không thêm shadow/glow, không đặt trên ảnh nhiễu hoặc nền tương phản dưới 3:1.",
+    "imagery": [
+      "Icon Tabler outline, stroke 1.5px, kích thước 20/24/32px, bộ gợi ý: certificate, chart-line, school, users, trophy, target, bulb, rocket",
+      "Màu icon: green-500 (hành động), blue-900 (kiến thức), amber-600 (thành tích)",
+      "Programme Card 3 biến thể: Default (viền n-200), Featured (viền 2px green-500 + badge), Dark Hero (nền blue-900 + glow)",
+      "Badge cao 22px, 11px, đậm, UPPERCASE; số liệu (stat) weight 900, tabular-nums",
+      "Ảnh trên website: hero banner PC 1500x500 (3:1), mobile 840x800, tablet 1024x500; thumb blog và sự kiện 1200x800 (3:2); ảnh trong bài 1200x628; ảnh LDP khóa học 1200x630; ảnh giảng viên và chân dung học viên 600x800 PNG (3:4); thumb chia sẻ social 800x800 (1:1)",
+      "Định dạng ưu tiên WebP (hoặc JPG); dung lượng: hero PC dưới 1MB, mobile dưới 300kb, tablet dưới 500kb, blog/trong bài/LDP/thumb dưới 150kb, sự kiện dưới 500kb, ảnh giảng viên/học viên dưới 250kb",
+      "Tên file ảnh: tiếng Việt không dấu, các từ cách nhau bằng dấu gạch ngang (vd cfa-charterholder-la-gi.webp); feed quảng cáo 1200x628, Reels/Story 1080x1920, vuông 1:1"
+    ],
+    "avoid": [
+      "Roboto hoặc Inter trong text hiển thị; chỉ dùng JetBrains Mono cho code/token",
+      "Heading viết thường/sentence case (heading luôn UPPERCASE)",
+      "Nút CTA chính màu amber đặc; dùng chung green và amber/blue cho một CTA; không lẫn amber/blue cho UI element chính",
+      "Glow trên nền sáng; spacing không phải bội số 4px",
+      "Logo bị bóp méo, đổi màu, thêm shadow/glow, đặt trên ảnh nhiễu hoặc contrast dưới 3:1, tách icon khỏi wordmark (trừ Lockup C)",
+      "Từ cấm trong text trên ảnh (bao đậu 100%, Top 1, Số 1 Việt Nam...), số pass rate/68% pass rate trên visual public",
+      "Không dùng logo thương hiệu lớn chèn vào ảnh (instruction marketing plan)"
+    ],
+    "typography": "SVN-Gilroy cho mọi role (display, body, UI, stat), fallback Inter, JetBrains Mono cho code. Heading SVN-Gilroy weight 900 UPPERCASE, letter-spacing 0.01-0.06em: display-2xl 60px, xl 48px, lg 36px, md 28px (800), sm 22px (700), overline 11px (700). Body: xl 18px, lg 16px, md 14px, sm 13px, caption 12px (sentence case); label/badge/nút 700 UPPERCASE. Số liệu stat weight 900, letter-spacing -0.03em, tabular-nums; trên nền dark numeral là Naples Yellow, đơn vị amber-600. Mâu thuẫn: BRD_01 ghi BEBAS là font tiêu đề chính; Design System v1.0 và BRD_01 tự mâu thuẫn (cùng ghi SVN-Gilroy duy nhất) nên ưu tiên Design System v1.0. Quy chuẩn ảnh chung: xem imagery (file _shared/quy-chuan-hinh-anh.md).",
+    "source": "cfa/x-design-system-cfa.md; cfa/brd-01-visual-identity.md; _shared/quy-chuan-hinh-anh.md"
+  },
+  "related": [
+    { "product": "ACCA", "relation": "Hay bị so sánh (sao không học ACCA): ACCA thiên kế toán - kiểm toán - tài chính DN, CFA thiên đầu tư" },
+    { "product": "CMA", "relation": "Hay bị so sánh (CFA vs CMA): CMA thiên kế toán quản trị và tài chính doanh nghiệp" },
+    { "product": "Foundation", "relation": "Học phần bổ trợ nền tảng + tiếng Anh chuyên ngành, điểm vào của người trái ngành trước Level 1 (tài liệu chưa nêu giá/giờ riêng)" }
+  ],
+  "docIndex": [
+    { "file": "cfa/00-index.md", "docType": "Mục lục bộ DNA CFA v1.2", "covers": ["20 file, task nào đọc file nào", "guardrails cốt lõi", "công việc còn mở và số liệu [CẦN XÁC NHẬN]"], "useFor": ["research", "fact_check", "seo_qa"] },
+    { "file": "cfa/readme-trang-thai-file.md", "docType": "Trạng thái phiên bản file", "covers": ["file v2.1 và v1.0", "việc còn để ngỏ"], "useFor": ["fact_check"] },
+    { "file": "cfa/prd-01-overview.md", "docType": "Product overview v2.1", "covers": ["định nghĩa CFA", "tagline", "elevator pitch", "uy tín CFA Institute", "proof points", "8 ICP theo doanh thu"], "useFor": ["research", "writer", "fact_check", "seo_qa"] },
+    { "file": "cfa/prd-02-curriculum.md", "docType": "Spec chương trình v1.0", "covers": ["3 Level", "syllabus", "điều kiện thi và charter", "quy chế thi 2026", "thời lượng theo hình thức", "tài liệu SAPP"], "useFor": ["research", "writer", "fact_check", "content_gap"] },
+    { "file": "cfa/prd-03-outcomes.md", "docType": "Outcomes v1.0", "covers": ["năng lực đầu ra", "giá trị chứng chỉ", "pass rate nội bộ", "timeline", "duy trì danh vị"], "useFor": ["fact_check", "seo_qa", "writer"] },
+    { "file": "cfa/prd-04-pricing.md", "docType": "Pricing v1.0 (nội bộ)", "covers": ["lệ phí CFA Institute", "học phí gốc 2026", "ưu đãi phân khúc từ T6/2026", "cam kết học lại", "guard rail báo giá"], "useFor": ["fact_check", "seo_qa", "writer"] },
+    { "file": "cfa/prd-05-faculty.md", "docType": "Đội ngũ giảng viên v1.0", "covers": ["24 GV", "quy tắc nhãn CFA", "cảnh báo claim 100%"], "useFor": ["fact_check", "seo_qa", "writer"] },
+    { "file": "cfa/prd-06-product-competency-framework.md", "docType": "Khung năng lực v2.1", "covers": ["16 cluster 3 Level", "ma trận năng lực theo ICP", "hình thức học"], "useFor": ["research", "writer", "content_gap"] },
+    { "file": "cfa/prd-07-career-roadmap.md", "docType": "Lộ trình nghề nghiệp v2.1", "covers": ["lộ trình 8 ICP", "before-after", "upsell", "ma trận lộ trình"], "useFor": ["research", "writer", "content_gap"] },
+    { "file": "cfa/mkt-01-icp-profile.md", "docType": "ICP Library v2.1", "covers": ["8 ICP", "pain", "friction", "kênh", "trigger", "bản đồ trường và ngành"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "cfa/mkt-02-customer-journey.md", "docType": "Customer journey v2.1", "covers": ["5 giai đoạn tâm lý", "commitment ladder", "điểm rò rỉ"], "useFor": ["research", "content_gap"] },
+    { "file": "cfa/mkt-03-positioning.md", "docType": "Định vị v2.1", "covers": ["3 trụ cột", "RTB", "quy tắc ngôn ngữ Guaranteed Pass", "thông điệp theo ICP"], "useFor": ["competitor", "writer", "seo_qa"] },
+    { "file": "cfa/mkt-04-competitor-landscape.md", "docType": "Đối thủ v1.0 (nội bộ)", "covers": ["SmartTrain, FTMS, Unitutor, CBS UEH", "số liệu 11/2024"], "useFor": ["competitor"] },
+    { "file": "cfa/msg-01-messaging-framework.md", "docType": "Messaging framework v2.1", "covers": ["core message", "message house", "proof library", "USP theo hình thức", "message theo ICP"], "useFor": ["writer", "competitor", "seo_qa"] },
+    { "file": "cfa/msg-02-content-pillars.md", "docType": "Content pillars v1.0", "covers": ["3 tuyến nội dung", "ma trận funnel và kênh"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "cfa/msg-03-tone-and-voice.md", "docType": "Tone & voice v1.0", "covers": ["xưng hô", "từ cấm", "brand language", "CTA", "màu tone content", "hashtag"], "useFor": ["writer", "seo_qa"] },
+    { "file": "cfa/brd-01-visual-identity.md", "docType": "Visual identity v1.0", "covers": ["7 nguyên tắc bất biến", "màu", "typography", "nút"], "useFor": ["image", "writer"] },
+    { "file": "cfa/brd-02-cfa-compliance.md", "docType": "Compliance v1.0 (guardrail)", "covers": ["nhãn CFA", "tuyên bố kết quả", "ngôn ngữ định vị", "checklist QC"], "useFor": ["writer", "seo_qa", "fact_check"] },
+    { "file": "cfa/brd-03-data-privacy.md", "docType": "Data privacy v1.0 (guardrail)", "covers": ["không lộ email/SĐT", "mốc dữ liệu từ 2025-01-01", "chỉ BU CFA"], "useFor": ["seo_qa"] },
+    { "file": "cfa/brd-04-glossary.md", "docType": "Glossary & naming v1.0", "covers": ["naming chuẩn", "thuật ngữ CFA và SAPP", "từ overused", "hashtag"], "useFor": ["writer", "seo_qa", "fact_check"] },
+    { "file": "cfa/brd-05-proof-points.md", "docType": "Proof points bank v1.0", "covers": ["credential", "social proof được dùng public", "USP theo hình thức", "đối tác", "footer"], "useFor": ["writer", "fact_check", "seo_qa"] },
+    { "file": "cfa/sls-01-sales-script-framework.md", "docType": "Sales script v2.1", "covers": ["4 bước Inbound", "GPCTBA", "điều hướng hình thức học", "điều chỉnh theo ICP"], "useFor": ["research", "content_gap"] },
+    { "file": "cfa/sls-02-objection-library.md", "docType": "Objection library v2.1", "covers": ["objection theo ICP", "so sánh CFA vs ACCA/MBA/CMA/tự học/đối thủ", "script"], "useFor": ["competitor", "research", "content_gap"] },
+    { "file": "cfa/sls-03-faq-sales.md", "docType": "FAQ sales v2.1", "covers": ["6 phần FAQ A-F: chứng chỉ, điều kiện, chương trình, kỳ thi, học phí, chính sách"], "useFor": ["research", "writer", "fact_check"] },
+    { "file": "cfa/instruction-marketing-plan-sapp.md", "docType": "Hướng dẫn vận hành marketing plan", "covers": ["quy trình KPI-campaign-ngân sách-idea", "cổng compliance kỹ thuật ads"], "useFor": ["content_gap"] },
+    { "file": "cfa/x-design-system-cfa.md", "docType": "Design system CFA v1.0 trích từ HTML", "covers": ["token màu, font, spacing", "buttons, badges, cards", "từ cấm", "7 nguyên tắc"], "useFor": ["image", "writer"] },
+    { "file": "_shared/quy-chuan-hinh-anh.md", "docType": "Quy chuẩn hình ảnh website SAPP (dùng chung)", "covers": ["kích thước, định dạng, dung lượng và đặt tên ảnh theo từng vị trí"], "useFor": ["image", "seo_qa"] }
+  ],
+  "gaps": [
+    "Chưa có: số liệu lương/thu nhập sau CFA, mức tăng thu nhập, tỷ lệ thăng tiến, ROI/payback (PRD_03 §3 và PRD_04 §6 ghi [CẦN SAPP CUNG CẤP]). Khoảng thu nhập trong MKT_01 (15-30tr, 30-60tr, 60-200tr+) là mức thu nhập đầu vào của ICP và đều [CẦN XÁC NHẬN], không phải lương sau CFA.",
+    "Chưa có: danh sách vị trí việc làm theo CFA kèm yêu cầu tuyển dụng thực tế (JD), chỉ có vị trí đích chung (Analyst, Associate PM, PM). Dữ liệu «trái ngành đỗ tương đương» được nhắc nhưng chưa có nguồn/số.",
+    "Chưa có: phí hội viên CFA Institute và phí society, chính sách trả góp/phân kỳ, chi tiết hoàn tiền/bảo lưu, cơ chế thanh toán quốc tế cho du học sinh (đều [CẦN XÁC NHẬN]).",
+    "Mâu thuẫn pass rate: BRD_02, MSG_01, PRD_03 cấm số pass rate public (chỉ dùng 1000+ học viên), trong khi PRD_01 liệt kê pass rate global (43-45%, 42-44%, ~50%) và Design System có 68% pass rate, «Hơn 68% học viên SAPP vượt qua CFA Level 1 ngay lần đầu», «6k+ học viên». Các số 68% và 6k+ không có trong tài liệu nào khác, mâu thuẫn trực tiếp với quy tắc compliance: coi là specimen minh họa, KHÔNG dùng.",
+    "Số học viên không thống nhất: 1000+ học viên thành công (proof public), hàng nghìn học viên mỗi năm (PRD_01/03, FAQ C1), 6k+ (Design System specimen).",
+    "Có dấu hiệu cũ: lịch thi và lệ phí là số liệu 2026 (hôm nay 01/12/2026), tỷ giá 25.500 cần cập nhật; ưu đãi áp dụng từ T6/2026 và PRD_04 tự hỏi «bảng giá & ưu đãi còn hiệu lực?»; MKT_04 dùng giá SAPP 11/2024 (CFA 1: 22.000.000; CFA 2: 24.200.000; CFA 1+2+3: 70.400.000) khác bảng giá hiện hành, không dùng.",
+    "Giá mâu thuẫn: Design System Programme Card hiển thị CFA Level 1 Online 15.900.000 và Level 2 Online 18.900.000 trong khi PRD_04 ghi Online 12.000.000 mỗi Level; giá Level 1 Offline HN 22.500.000 khớp ưu đãi HN UEL/AOF. Coi giá trong Design System là ví dụ.",
+    "Thời lượng không nhất quán: mỗi Level khoảng 6 tháng (PRD_02) so với lộ trình 4-6 tháng cho Level 1 (MKT_01, PRD_07) so với ~303-344h/Level (SLS_02) so với tổng 305h/177h/138h+ (PRD_02). Chưa có lịch khai giảng cụ thể và sĩ số lớp (SLS_03 C5 yêu cầu xác nhận với SX/CX).",
+    "Điều kiện thi vs lời tư vấn: PRD_02 dùng điều kiện sinh viên năm cuối (còn tối đa 23 tháng đến tốt nghiệp), SLS_03 B2 nói SV năm 2-3 trở lên có thể bắt đầu, PRD_07/ICP 01-02 kể SV năm 1-2 lấy Level 1; chưa có hướng dẫn rõ cách học trước, thi sau.",
+    "Giảng viên: claim 100% GV là charterholder/đã qua 3 Level bị chính PRD_05 cảnh báo sai (3/24 GV mới Pass Level 2; chờ chốt hướng xử lý); kinh nghiệm GV không thống nhất (tối thiểu 5 năm trong PRD_05 so với 7-12 năm trong BRD_04/MSG_01/MSG_03 và 7-15 năm kỹ năng sư phạm trong BRD_05); chưa có cột số năm để kiểm chứng. Tên GV trùng (hai người tên Phạm Hồng Quân) trong PRD_05.",
+    "Claim «đơn vị duy nhất có đội ngũ R&D là CFA Charterholder» và «hàng đầu Việt Nam» chưa có nguồn kiểm chứng độc lập; Design System cấm «Top 1/Số 1 Việt Nam», cần MKT Leader chốt cách dùng tagline.",
+    "Tên hình thức học chưa thống nhất: PRD dùng Blended / Hybrid / Online; BRD_04, MSG_01 dùng Blended / Recorded Online / Live Online; Hybrid được mô tả là live Zoom cùng lớp Blended, còn Live Online theo giờ VN (chưa rõ có phải một).",
+    "Nhận diện hình ảnh mâu thuẫn: BRD_01 §1 ghi BEBAS cho title và SVN-Gilroy cho subtitle nhưng cùng file §2 và Design System ghi SVN-Gilroy là font duy nhất; MSG_03 §10 dùng Navy #08247A, Beige #F4F2EE, #1C1C1C, Gold #C8A45D khác bảng token (#05174D, #EEF5F2, #D4A659); quy chuẩn ảnh hero banner PC ghi 1500x500 nhưng thông số export Illustrator ghi 1200x628. Chưa có hướng dẫn phong cách ảnh chụp/người thật, ảnh minh họa, logo file, hoặc mẫu infographic CFA.",
+    "Chưa có: chi tiết syllabus/topic weight từng Level, số câu và thời lượng phòng thi, lịch thi và lệ phí 2027, danh sách Level 2/3 topic đầy đủ như Level 1, tài liệu về Foundation (giờ/giá), lịch khai giảng, địa chỉ/hotline chi nhánh (KB-03 footer không nằm trong kho này).",
+    "Tài liệu nội bộ hỏng tham chiếu: PRD_06 tham chiếu PRD_15_career-roadmap (thực tế là PRD_07); SLS_01 và SLS_02 tham chiếu MKT_01 v2.0 trong khi file là v2.1; MKT_05 lifecycle bị hoãn; Level 3 gồm Wealth Planning trong PRD_02 nhưng không có cluster riêng trong PRD_06.",
+    "Chưa xác minh: số liệu quy mô thị trường CFA Việt Nam (số charterholder VN, % nữ) nguồn cũ khoảng 2016: tuyệt đối không dùng public (00-index)."
+  ]
+}

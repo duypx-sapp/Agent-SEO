@@ -1,9 +1,10 @@
 import { z } from "zod";
-import { ChangeLog, LinkProposal, PageDoc } from "@/lib/models";
+import { ChangeLog, LinkProposal, PageDoc, PostAudit } from "@/lib/models";
 import { insertLink, pageKey, validateProposals, MAX_LINKS_PER_PAGE, MIN_POS, MAX_POS, type SourcePage } from "@/lib/linkRules";
 import { askClaudeJson } from "../drivers/claudeWeb";
 import { readPage } from "../drivers/pageReader";
 import { setContent } from "../drivers/wordpress";
+import { isBridge, bridgeCall, WpEditSchema, WpRollbackSchema } from "@/lib/bridge";
 import { findTargets } from "@/lib/auditTargets";
 import { J, str, type Ctx } from "./common";
 
@@ -31,14 +32,14 @@ export async function auditPropose(ctx: Ctx) {
 
   for (const s of sources) {
     log(`Đọc bài nguồn: ${s.url}`);
-    const info = await readPage(s.url);
+    const info = await readPage(s.url, { log });
     if (info.error || !info.paragraphs.length) { log(`  bỏ qua (${info.error || "không có nội dung"})`); continue; }
     const sp: SourcePage = { url: s.url, title: info.title, paragraphs: info.paragraphs, existingLinks: info.links };
     loaded.set(pageKey(s.url), sp);
 
     const cand = targets.filter((t) => pageKey(t.url) !== pageKey(s.url) && !info.links.some((l) => pageKey(l.href) === pageKey(t.url)));
     if (!cand.length) continue;
-    const prompt = `Bạn là Audit Agent. Tìm đoạn nội dung CÓ NGỮ CẢNH PHÙ HỢP trong bài nguồn để đặt internal link tới các URL đích.
+    const prompt = `Bạn là Audit Internal Link Agent. Tìm đoạn nội dung CÓ NGỮ CẢNH PHÙ HỢP trong bài nguồn để đặt internal link tới các URL đích.
 Yêu cầu: tối đa ${MAX_LINKS_PER_PAGE} link; anchor tự nhiên, đúng ngữ cảnh, không nhồi từ khoá; anchor phải là cụm từ CÓ SẴN NGUYÊN VĂN trong đoạn (KHÔNG sửa nội dung để ép chèn); không dùng đoạn mở đầu (đoạn số 0); không đè lên link hiện có; mỗi URL đích tối đa 1 lần; không link tới chính bài.
 BÀI NGUỒN: ${s.url}
 Các đoạn (đánh số): ${J(info.paragraphs.slice(0, 40).map((t, i) => `${i}: ${t}`), 9000)}
@@ -70,6 +71,19 @@ export async function auditApply(ctx: Ctx) {
     log(`Sửa ${url} (${props.length} link)`);
     const applied: any[] = [];
     try {
+      if (isBridge()) {
+        const r = await bridgeCall("wp_edit", { pageUrl: url, links: props.map((p) => ({ anchor: p.anchor, href: p.targetUrl, context: p.context })) }, WpEditSchema, log);
+        const ok = new Set(r.applied);
+        const done = props.filter((p) => ok.has(p.anchor));
+        const bad = props.filter((p) => !ok.has(p.anchor));
+        r.failed.forEach((f) => log(`✗ không chèn được "${f.anchor}": ${f.reason}`));
+        if (done.length) {
+          await ChangeLog.create({ pageUrl: url, proposalId: done[0]._id, before: r.beforeHtml ?? "", after: "", viaRevision: !r.beforeHtml });
+          await LinkProposal.updateMany({ _id: { $in: done.map((d) => d._id) } }, { status: "applied" });
+        }
+        if (bad.length) await LinkProposal.updateMany({ _id: { $in: bad.map((d) => d._id) } }, { status: "failed" });
+        continue;
+      }
       const r = await setContent(
         url,
         (before) => {
@@ -99,9 +113,15 @@ export async function auditRollback(ctx: Ctx) {
   const { job, log } = ctx;
   const change: any = await ChangeLog.findById(job.input?.changeLogId);
   if (!change || change.rolledBack) throw new Error("ChangeLog không tồn tại hoặc đã rollback");
-  await setContent(change.pageUrl, () => change.before, log);
+  if (isBridge()) {
+    const r = await bridgeCall("wp_rollback", { pageUrl: change.pageUrl, beforeHtml: change.before || undefined, editedAt: change.createdAt }, WpRollbackSchema, log);
+    if (!r.ok) throw new Error("Phiên Claude Code báo chưa khôi phục được: " + (r.note || ""));
+  } else {
+    await setContent(change.pageUrl, () => change.before, log);
+  }
   change.rolledBack = true;
   await change.save();
-  await LinkProposal.updateMany({ sourceUrl: change.pageUrl, status: "applied" }, { status: "rolled_back" });
+  if (change.kind === "post_audit") await PostAudit.updateMany({ changeLogId: change._id, status: "applied" }, { status: "rolled_back" });
+  else await LinkProposal.updateMany({ sourceUrl: change.pageUrl, status: "applied" }, { status: "rolled_back" });
   log(`Đã khôi phục ${change.pageUrl}`);
 }

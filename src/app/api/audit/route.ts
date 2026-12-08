@@ -19,6 +19,11 @@ export async function POST(req: Request) {
         await PageDoc.updateOne({ projectId: project._id, url }, { $set: { queries }, $setOnInsert: { title: "" } }, { upsert: true });
       return NextResponse.json({ pages: byUrl.size, rows: rows.length });
     }
+    case "gsc_sync": { // đọc GSC + GA4 qua Chrome thay cho nhập CSV
+      if (await Job.exists({ agent: "gsc_sync", status: { $in: ["queued", "running"] } })) return NextResponse.json({ error: "Đang có lượt đồng bộ chạy" }, { status: 409 });
+      await Job.create({ agent: "gsc_sync", projectId: project._id });
+      return NextResponse.json({ ok: true });
+    }
     case "propose":
       await Job.create({ agent: "audit", projectId: project._id });
       return NextResponse.json({ ok: true });

@@ -1,6 +1,7 @@
 import type { Page } from "playwright";
 import type { ZodType } from "zod";
 import { withPage, waitForHuman, extractJson, sleep, jitter } from "../browser";
+import { isBridge, bridgeCall } from "@/lib/bridge";
 
 // Selector tập trung một chỗ — nếu claude.ai đổi giao diện, chỉ sửa ở đây.
 const SEL = {
@@ -47,8 +48,9 @@ export async function askClaudeWeb(prompt: string, log: (m: string) => void, tim
 }
 
 /** Hỏi và ép kết quả đúng schema; thử lại 1 lần nếu JSON sai. */
-export async function askClaudeJson<T>(prompt: string, schema: ZodType<T, any, any>, log: (m: string) => void): Promise<T> {
+export async function askClaudeJson<T>(prompt: string, schema: ZodType<T, any, any>, log: (m: string) => void, opts: { skill?: string } = {}): Promise<T> {
   const suffix = "\n\nChỉ trả lời bằng MỘT khối JSON hợp lệ (trong ```json), không giải thích thêm.";
+  if (isBridge()) return bridgeCall("ask", { prompt: prompt + suffix, ...(opts.skill ? { skill: opts.skill } : {}) }, schema, log);
   let lastErr = "";
   for (let attempt = 0; attempt < 2; attempt++) {
     const extra = attempt ? `\n\n(Lần trước JSON sai: ${lastErr}. Hãy sửa.)` : "";

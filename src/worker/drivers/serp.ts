@@ -1,4 +1,5 @@
 import { withPage, waitForHuman, jitter } from "../browser";
+import { isBridge, bridgeCall, SerpResultSchema } from "@/lib/bridge";
 
 export type SerpResult = {
   keyword: string;
@@ -10,6 +11,7 @@ export type SerpResult = {
 
 /** Mở Google trong tab thật, đọc SERP. Nếu gặp captcha → dừng chờ người giải. */
 export async function readSerp(keyword: string, log: (m: string) => void): Promise<SerpResult> {
+  if (isBridge()) return bridgeCall("serp", { keyword }, SerpResultSchema, log);
   return withPage(async (page) => {
     await page.goto(`https://www.google.com/search?q=${encodeURIComponent(keyword)}&hl=vi&gl=vn&num=10`, {
       waitUntil: "domcontentloaded",

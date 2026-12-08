@@ -2,7 +2,9 @@ import { z } from "zod";
 import { connectDB } from "@/lib/db";
 import { Artifact, Job, Lesson, Project, Topic } from "@/lib/models";
 import type { AgentName } from "@/lib/pipeline";
-import { knowledgeFor } from "@/lib/knowledge";
+import { detectProduct, knowledgeFor } from "@/lib/knowledge";
+import { brainCard, loadBrain, type BrainView } from "@/lib/brain";
+import { categoryOf } from "@/lib/categories";
 
 export type Ctx = {
   job: any;
@@ -48,9 +50,23 @@ export function brandBlock(project: any) {
     .join("\n\n");
 }
 
-/** Brand Knowledge chung + tài liệu nội bộ của đúng khoá học (theo từ khoá) cho một Agent. */
-export async function brandFor(ctx: Ctx, agent: AgentName): Promise<string> {
-  return brandBlock(ctx.project) + (ctx.topic ? await knowledgeFor(agent, ctx.topic.keyword) : "");
+/** Sản phẩm của chủ đề: ưu tiên danh mục blog đã chọn, không có thì đoán từ từ khoá. */
+export const productOf = (topic: any): string | null => categoryOf(topic?.category)?.product ?? (topic?.keyword ? detectProduct(topic.keyword) : null);
+
+const VIEW_OF: Partial<Record<AgentName, BrainView>> = { research: "research", competitor: "competitor", content_gap: "content_gap", fact_check: "fact_check", writer: "writer", seo_qa: "seo_qa" };
+
+/**
+ * Brand Knowledge chung + BRAIN MAP của đúng sản phẩm (thẻ gọn theo vai trò, trích dẫn đã kiểm chứng)
+ * + vài tài liệu nội bộ gốc để bổ sung chi tiết. `view` cho phép dùng thẻ khác vai trò (vd "enrich").
+ */
+export async function brandFor(ctx: Ctx, agent: AgentName, view?: BrainView): Promise<string> {
+  if (!ctx.topic) return brandBlock(ctx.project);
+  const product = productOf(ctx.topic);
+  const brain = product ? loadBrain(product) : null;
+  const v = view ?? VIEW_OF[agent];
+  const card = brain && v ? brainCard(brain, v, 5000, ctx.topic.keyword) : "";
+  const docs = await knowledgeFor(agent, ctx.topic.keyword, card ? 9000 : 14000, 3500, product ?? undefined);
+  return brandBlock(ctx.project) + card + docs;
 }
 
 export async function enqueue(agent: AgentName, topic: any, input: any = {}) {

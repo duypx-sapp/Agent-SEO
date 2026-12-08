@@ -11,7 +11,9 @@ export const metadata = {
 const nav = [
   ["/", "Dashboard"],
   ["/office", "Văn phòng ảo"],
-  ["/audit", "Audit"],
+  ["/audit", "Audit Internal Link"],
+  ["/post-audit", "Audit Post"],
+  ["/brain", "Brain map"],
   ["/measurement", "Measurement"],
   ["/learning", "Learning Loop"],
   ["/settings", "Cài đặt"],

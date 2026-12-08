@@ -2,6 +2,7 @@ import { ChangeLog, LinkProposal } from "@/lib/models";
 import { getProject, plain } from "@/lib/project";
 import { findTargets } from "@/lib/auditTargets";
 import { ActionButton, AutoRefresh, Badge, CsvImport, ProposalTable } from "@/components/ui";
+import { SyncPanel } from "@/components/SyncPanel";
 
 export const dynamic = "force-dynamic";
 
@@ -20,13 +21,15 @@ export default async function AuditPage() {
     <div className="space-y-6">
       <AutoRefresh ms={6000} />
       <div>
-        <h1 className="text-xl font-bold">Audit Agent — Internal Link</h1>
+        <h1 className="text-xl font-bold">Audit Internal Link Agent</h1>
         <p className="text-sm text-slate-600">Quy trình hằng tuần: nhập dữ liệu GSC → Agent đề xuất → bạn phê duyệt → Agent chèn link qua WordPress + ghi nhật ký → theo dõi thứ hạng → lặp lại.</p>
       </div>
 
       <section className="rounded border bg-white p-4">
         <h2 className="mb-2 font-semibold">1. Dữ liệu Google Search Console (3 tháng gần nhất)</h2>
         <p className="mb-2 text-xs text-slate-500">Xuất từ GSC → Hiệu suất → tab “Trang” + “Truy vấn” (CSV gồm Trang, Truy vấn, Số lần nhấp, Số lần hiển thị, CTR, Vị trí).</p>
+        <div className="mb-3"><SyncPanel projectId={project._id} /></div>
+        <p className="mb-1 text-xs text-slate-500">Hoặc nhập CSV thủ công:</p>
         <CsvImport />
         <p className="mt-2 text-sm">URL có từ khoá Top 4–15: <b>{targets.length}</b></p>
         {!!targets.length && (

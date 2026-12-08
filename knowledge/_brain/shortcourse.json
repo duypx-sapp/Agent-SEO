@@ -1,0 +1,792 @@
+{
+  "product": "shortcourse",
+  "label": "Tài chính cho Lãnh đạo",
+  "version": "Bộ tài liệu SC 2026: archetype v3.1 / commitment-ladder v1.1 / offer-architecture v1.1 (10/07/2026); input SEO 07/2026; moodboard T6/2026; các file 01-13 không ghi ngày (tagline xác nhận từ brochure 2026)",
+  "builtFrom": [
+    "tài chính cho lãnh đạo/01-product-overview.md",
+    "tài chính cho lãnh đạo/02-icp-profiles-updated.md",
+    "tài chính cho lãnh đạo/04-messaging-framework.md",
+    "tài chính cho lãnh đạo/06-objection-library.md",
+    "tài chính cho lãnh đạo/07-sales-script.md",
+    "tài chính cho lãnh đạo/08-offer-structure.md",
+    "tài chính cho lãnh đạo/10-competitive-positioning.md",
+    "tài chính cho lãnh đạo/11-campaign-playbook.md",
+    "tài chính cho lãnh đạo/12-social-proof.md",
+    "tài chính cho lãnh đạo/13-faq-library.md",
+    "tài chính cho lãnh đạo/buyer-archetype-analysis-sc-7-hinh-mau-sapp-academy-v3-1-20260710.md",
+    "tài chính cho lãnh đạo/campaign-plan-mkt-sc-n2-chien-luoc-v2-0-sapp-academy-20260710.md",
+    "tài chính cho lãnh đạo/commitment-ladder-sc-7-hinh-mau-sapp-academy-v1-1-20260710-1.md",
+    "tài chính cho lãnh đạo/commitment-ladder-sc-7-hinh-mau-sapp-academy-v1-1-20260710-2.md",
+    "tài chính cho lãnh đạo/offer-architecture-sc-7-hinh-mau-sapp-academy-v1-1-20260710.md",
+    "tài chính cho lãnh đạo/template-campaign-plan-mkt-v2-0.md",
+    "tài chính cho lãnh đạo/x-moodboard-full-course.md",
+    "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+    "_shared/quy-chuan-hinh-anh.md"
+  ],
+  "identity": {
+    "oneLiner": "Chuỗi chuyên đề tài chính thực chiến, mỗi chuyên đề 1 ngày thứ Bảy, giúp chủ doanh nghiệp, lãnh đạo và quản lý cấp cao không xuất thân kế toán đọc được con số, biết tiền đang ở đâu và ra quyết định kinh doanh bằng số.",
+    "whatItIs": "Chương trình đào tạo ngắn hạn modular của SAPP: 7 chuyên đề có phí (SC1, SC2, SC3, SC4, SC7, SC8, SC9) học độc lập, 1 ngày/chuyên đề, hybrid hoặc 100% online, giảng viên là CEO/CFO đang điều hành; mua lẻ hoặc theo gói 1/3/5/7 chuyên đề; gói 7 chuyên đề tặng kèm SC6 (Quản trị gia sản, học qua LMS) và bộ công cụ. Tên gọi trong tài liệu không thống nhất: 'Quản Trị Tài Chính Chiến Lược Doanh Nghiệp' (tên chính thức, nội bộ 'SC Core'), 'Quản Trị Tài Chính Doanh Nghiệp', 'Làm Chủ Tài Chính Toàn Diện' (tên gói 7 chuyên đề/Full Course), 'SC FINHub Elite' (tên gọi trong file input SEO). Chưa có tên thương mại duy nhất cho blog.",
+    "awardingBody": "Tổ chức bởi SAPP Edu (tài liệu 01) / SAPP Academy (tài liệu archetype, campaign, moodboard). Không phải chương trình thi chứng chỉ quốc tế; chỉ cấp chứng nhận hoàn thành (upload được lên LinkedIn).",
+    "audience": [
+      "Chủ doanh nghiệp nhỏ và vừa, founder phi tài chính (ICP 1, khoảng 55%)",
+      "Kế toán trưởng, trưởng phòng Tài chính - Kế toán muốn lên tầng quản trị (ICP 2, khoảng 30%)",
+      "Quản lý cấp trung vận hành: kinh doanh, marketing, vận hành, nhân sự (ICP 3, khoảng 15%)"
+    ],
+    "notFor": [
+      "Kế toán viên muốn học thêm kỹ thuật nghiệp vụ (hạch toán, VAS, phần mềm kế toán)",
+      "Người muốn thi lấy chứng chỉ quốc tế (hướng tới CMA/CFA/ACCA)",
+      "Sinh viên, nhân viên mới ra trường chưa có bối cảnh quản lý",
+      "Chủ hộ kinh doanh, doanh nghiệp siêu nhỏ dưới 20 người cần tuân thủ thuế và sổ sách cơ bản",
+      "Founder/CEO doanh nghiệp đang scale 20-200 người cần transformation và peer CEO network (hướng CEO VVIP)"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "topic": "positioning",
+      "statement": "Elevator pitch: chuỗi chuyên đề thực chiến 1 ngày cho doanh chủ, ban lãnh đạo, quản lý cấp cao, giúp đọc được con số, hiểu tiền đang ở đâu và ra quyết định tự tin mà không cần background kế toán.",
+      "quote": "Chuỗi chuyên đề thực chiến 1 ngày dành cho Doanh chủ, Ban Lãnh đạo và Quản lý cấp cao — giúp họ đọc được con số, hiểu được tiền đang ở đâu, và ra quyết định kinh doanh tự tin mà không cần background kế toán.",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F2",
+      "topic": "curriculum",
+      "statement": "Có 7 chuyên đề độc lập, học viên đăng ký từng chuyên đề theo tình huống, không bắt buộc học toàn bộ hay theo thứ tự.",
+      "quote": "7 chuyên đề độc lập. Học viên đăng ký từng chuyên đề phù hợp với tình huống hiện tại, không bắt buộc học toàn bộ theo thứ tự",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F3",
+      "topic": "duration",
+      "statement": "Mỗi chuyên đề học 1 ngày (6 tiếng): sáng 9h00-12h00, chiều 13h30-16h30.",
+      "quote": "1 ngày (6 tiếng) · Sáng 9h00–12h00 · Chiều 13h30–16h30",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F4",
+      "topic": "duration",
+      "statement": "Lớp học 100% vào thứ Bảy, không ảnh hưởng lịch làm việc trong tuần.",
+      "quote": "100% thứ Bảy — không ảnh hưởng lịch làm việc trong tuần",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F5",
+      "topic": "policy",
+      "statement": "Hình thức hybrid (offline và Zoom live cùng một buổi) hoặc 100% online.",
+      "quote": "Hybrid (Offline + Live Zoom cùng session) hoặc 100% Online",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F6",
+      "topic": "policy",
+      "statement": "Khu vực tổ chức: Hà Nội và TP. Hồ Chí Minh, có thể chuyển khu vực nếu cần.",
+      "quote": "Hà Nội và TP. Hồ Chí Minh · Có thể chuyển khu vực nếu cần",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F7",
+      "topic": "curriculum",
+      "statement": "Phương pháp: Active Learning + Case-based, tối thiểu 5 hoạt động thực tiễn mỗi ngày, ngồi theo nhóm, có tư vấn 1-1 với giảng viên tại lớp.",
+      "quote": "Active Learning + Case-based Method · Tối thiểu 5 hoạt động thực tiễn/ngày · Ngồi theo nhóm · Tư vấn 1-1 với GV ngay tại lớp",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F8",
+      "topic": "policy",
+      "statement": "Lịch khai giảng công bố trước 6-12 tháng; mỗi chuyên đề tổ chức 1 lần/khu vực/năm.",
+      "quote": "Công bố trước 6–12 tháng · Mỗi chuyên đề 1 lần/khu vực/năm",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F9",
+      "topic": "policy",
+      "statement": "Sau khoá học: video recording gửi lại, chứng nhận hoàn thành (upload LinkedIn), Zalo Group lớp học.",
+      "quote": "Video recording gửi lại · Chứng nhận hoàn thành (upload LinkedIn) · Zalo Group lớp học",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F10",
+      "topic": "pricing",
+      "statement": "Gói 'Giải Một Bài Toán' (1 chuyên đề bất kỳ): giá ưu đãi 4.500.000 đ, giá gốc 5.500.000 đ, thời hạn hợp đồng 1 tháng sau khi hoàn thành.",
+      "quote": "Giải Một Bài Toán | 1 CĐ bất kỳ | **4,500,000 đ** | ~~5,500,000~~ | 1 tháng sau hoàn thành",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F11",
+      "topic": "pricing",
+      "statement": "Gói 'Kiểm Soát Tài Chính Cốt Lõi' (3 chuyên đề bất kỳ): giá ưu đãi 13.200.000 đ, giá gốc 16.500.000 đ, thời hạn hợp đồng 12 tháng.",
+      "quote": "Kiểm Soát Tài Chính Cốt Lõi | 3 CĐ bất kỳ | **13,200,000 đ** | ~~16,500,000~~ | 12 tháng",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F12",
+      "topic": "pricing",
+      "statement": "Gói 'Vận Hành & Tăng Trưởng Vững' (5 chuyên đề bất kỳ): giá ưu đãi 16.100.000 đ, giá gốc 27.500.000 đ, thời hạn 18 tháng, bảo lưu 1 chuyên đề.",
+      "quote": "Vận Hành & Tăng Trưởng Vững | 5 CĐ bất kỳ | **16,100,000 đ** | ~~27,500,000~~ | 18 tháng | 1 CĐ",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F13",
+      "topic": "pricing",
+      "statement": "Gói 'Làm Chủ Tài Chính Toàn Diện' (7 chuyên đề bất kỳ): giá ưu đãi 20.200.000 đ, giá gốc 38.500.000 đ, thời hạn 24 tháng, bảo lưu 3 chuyên đề, tặng kèm SC6 và Bộ Công cụ. Đây là gói phổ biến nhất.",
+      "quote": "Làm Chủ Tài Chính Toàn Diện | 7 CĐ bất kỳ | **20,200,000 đ** | ~~38,500,000~~ | 24 tháng | 3 CĐ | SC6 + Bộ Công cụ",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F14",
+      "topic": "pricing",
+      "statement": "Giá quy đổi mỗi chuyên đề ở gói 7 chuyên đề khoảng 2.886.000 đ, thấp nhất trong các gói.",
+      "quote": "Giá/CĐ quy đổi | ~2,886,000 đ — thấp nhất trong tất cả các tier",
+      "source": "tài chính cho lãnh đạo/08-offer-structure.md",
+      "status": "current"
+    },
+    {
+      "id": "F15",
+      "topic": "pricing",
+      "statement": "Ưu đãi thêm: đăng ký nhóm từ 2 người (+3%), học viên cũ SAPP (+3%), gói doanh nghiệp từ 3 nhân sự (giá đặc biệt, liên hệ trực tiếp). Tài liệu không nói rõ +3% là giảm thêm 3% trên giá nào.",
+      "quote": "đăng ký nhóm từ 2 người (+3%), học viên cũ SAPP (+3%), và gói doanh nghiệp từ 3 nhân sự (giá đặc biệt, liên hệ trực tiếp)",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F16",
+      "topic": "policy",
+      "statement": "Ký hợp đồng đào tạo đầy đủ, xuất hoá đơn theo công ty hoặc cá nhân; doanh nghiệp có thể thanh toán theo đợt.",
+      "quote": "Có ký hợp đồng đào tạo đầy đủ và xuất hoá đơn theo công ty hoặc cá nhân tuỳ nhu cầu. Doanh nghiệp có thể thanh toán theo đợt.",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F17",
+      "topic": "policy",
+      "statement": "Bảo lưu: gói 5 chuyên đề bảo lưu 1 chuyên đề, gói 7 chuyên đề bảo lưu 3 chuyên đề; thời hạn hợp đồng 12-24 tháng ở các gói nhiều chuyên đề.",
+      "quote": "\"Vận Hành & Tăng Trưởng Vững\" bảo lưu 1 chuyên đề, \"Làm Chủ Tài Chính Toàn Diện\" bảo lưu 3 chuyên đề",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F18",
+      "topic": "pricing",
+      "statement": "Combo gợi ý phổ biến nhất là 5A 'Vận hành + Tăng trưởng' (SC1 + SC2 + SC4 + SC7 + SC9), dùng làm anchor khi tư vấn chủ doanh nghiệp. Tên combo/mã 3A, 5A là ký hiệu nội bộ.",
+      "quote": "là combo phổ biến nhất — anchor mặc định khi tư vấn ICP 1",
+      "source": "tài chính cho lãnh đạo/08-offer-structure.md",
+      "status": "current"
+    },
+    {
+      "id": "F19",
+      "topic": "outcomes",
+      "statement": "Đầu ra: tự đọc và phân tích báo cáo kết quả kinh doanh (P&L), bảng cân đối kế toán, báo cáo lưu chuyển tiền tệ mà không cần kế toán giải thích.",
+      "quote": "P&L, Balance Sheet, Cash Flow Statement mà không cần kế toán giải thích",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F20",
+      "topic": "outcomes",
+      "statement": "Đầu ra: quản lý dòng tiền, dự báo và phòng ngừa khủng hoảng tiền mặt.",
+      "quote": "dự báo và phòng ngừa khủng hoảng tiền mặt",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F21",
+      "topic": "outcomes",
+      "statement": "Đầu ra: giao tiếp với CFO, kế toán, nhà đầu tư bằng ngôn ngữ tài chính.",
+      "quote": "Giao tiếp hiệu quả với CFO, kế toán, và investor bằng ngôn ngữ tài chính",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F22",
+      "topic": "requirements",
+      "statement": "Không dành cho kế toán viên muốn học kỹ thuật nghiệp vụ: chương trình không dạy kỹ thuật kế toán, mọi nội dung là quản trị và ra quyết định (gợi ý Mini CMA).",
+      "quote": "SC Core không dạy kỹ thuật kế toán — mọi nội dung đều là quản trị và ra quyết định",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F23",
+      "topic": "requirements",
+      "statement": "Không phải chương trình thi chứng chỉ quốc tế; ai cần chứng chỉ được hướng sang CMA/CFA/ACCA.",
+      "quote": "SC Core không phải chương trình thi chứng chỉ",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F24",
+      "topic": "requirements",
+      "statement": "Chủ hộ kinh doanh, doanh nghiệp siêu nhỏ dưới 20 người không thuộc đối tượng (hướng SC Starter, theo tài liệu là sản phẩm chưa launch).",
+      "quote": "Chủ Hộ Kinh Doanh / DN siêu nhỏ dưới 20 người",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F25",
+      "topic": "requirements",
+      "statement": "Kế toán trưởng, trưởng phòng Tài chính - Kế toán không bị loại: họ thuộc nhóm ICP 2, học tư duy quản trị chứ không học thêm nghiệp vụ.",
+      "quote": "KTT / Trưởng phòng Tài chính - Kế toán không phải Negative ICP",
+      "source": "tài chính cho lãnh đạo/01-product-overview.md",
+      "status": "current"
+    },
+    {
+      "id": "F26",
+      "topic": "faculty",
+      "statement": "Giảng viên là người đang giữ vị trí CEO/CFO tại doanh nghiệp và tập đoàn, không phải giảng viên học thuật thuần tuý. Tài liệu không cung cấp tên giảng viên (xác nhận theo từng buổi).",
+      "quote": "Giảng viên là những người đang giữ vị trí CEO/CFO tại doanh nghiệp và tập đoàn — practitioner thực chiến, không phải giảng viên học thuật thuần tuý.",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F27",
+      "topic": "curriculum",
+      "statement": "Tài liệu biên soạn từ 100+ giờ nghiên cứu, tham chiếu chuẩn ACCA / CMA / CFA, cập nhật 3 tháng/lần, kèm template, checklist, case study.",
+      "quote": "Tài liệu biên soạn từ 100+ giờ nghiên cứu, tham chiếu chuẩn quốc tế ACCA / CMA / CFA, cập nhật định kỳ 3 tháng/lần.",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F28",
+      "topic": "exam",
+      "statement": "Cấp chứng nhận hoàn thành (upload được lên LinkedIn); không phải chứng chỉ quốc tế.",
+      "quote": "Có chứng nhận hoàn thành, upload được lên LinkedIn. Lưu ý: SC Core không phải chương trình thi chứng chỉ quốc tế.",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F29",
+      "topic": "policy",
+      "statement": "Giảng dạy bằng tiếng Việt, thuật ngữ tài chính giữ tiếng Anh kèm giải thích.",
+      "quote": "Giảng dạy bằng tiếng Việt; các thuật ngữ và khái niệm tài chính giữ nguyên tiếng Anh kèm giải thích",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md",
+      "status": "current"
+    },
+    {
+      "id": "F30",
+      "topic": "curriculum",
+      "statement": "SC1 (Phân tích chuyên sâu báo cáo tài chính): đọc thông 3 báo cáo cốt lõi (lãi/lỗ, tài sản, dòng tiền) không cần nền tảng kế toán; phần 2 phân tích báo cáo doanh nghiệp thật (Vinhomes); phần 3 bộ chỉ số đo khả năng trả nợ, hiệu suất vận hành, tỷ suất sinh lời.",
+      "quote": "đọc thông 3 báo cáo cốt lõi (lãi/lỗ, tài sản, dòng tiền) mà không cần nền tảng kế toán",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F31",
+      "topic": "curriculum",
+      "statement": "SC2 (Quản trị hiệu quả chi phí): xây hàng rào kiểm soát chi phí (mô hình 3 vòng phòng thủ, KPI chi phí theo phòng ban), phân biệt chi phí tạo giá trị với chi phí không hiệu quả, điểm hòa vốn và mô hình CVP để định giá và quyết định giữ/loại một mảng kinh doanh.",
+      "quote": "Xác định điểm hòa vốn và hiểu cách chi phí thay đổi theo khối lượng sản xuất/bán hàng (mô hình CVP)",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F32",
+      "topic": "curriculum",
+      "statement": "SC3 (Dữ liệu và công nghệ trong quản trị hiệu quả): hệ thống đo lường KPI nhất quán, chọn công nghệ CRM/ERP theo quy mô; học từ cách Vinamilk dùng dữ liệu tài chính và Maison RMI dùng dữ liệu vận hành.",
+      "quote": "Vinamilk dùng dữ liệu tài chính như thế nào, Maison RMI dùng dữ liệu vận hành để tối ưu hệ thống bán lẻ và kiểm soát biên lợi nhuận ra sao",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F33",
+      "topic": "curriculum",
+      "statement": "SC4 (Lập ngân sách theo chiến lược): dùng BSC biến mục tiêu kinh doanh thành chỉ tiêu tài chính định lượng; mô hình RACI cho lập và duyệt ngân sách; dự báo doanh thu và chi phí thay cho cách làm 'năm ngoái cộng thêm 10%'.",
+      "quote": "dùng BSC để biến mục tiêu kinh doanh trừu tượng thành con số định lượng cụ thể",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F34",
+      "topic": "curriculum",
+      "statement": "SC7 (Quản trị và tối ưu vốn lưu động): chu kỳ luân chuyển tiền mặt, tỷ lệ tiền mặt - công nợ - tồn kho, chấm điểm khách hàng và dự báo dòng tiền ngắn/trung hạn, mức tồn kho an toàn; tránh cạm bẫy doanh thu tốt nhưng hết tiền.",
+      "quote": "nắm Chu kỳ luân chuyển tiền mặt để cân bằng giữa mục tiêu tăng trưởng và sự an toàn của hệ thống thanh khoản",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F35",
+      "topic": "curriculum",
+      "statement": "SC8 (Tối ưu thuế và quản trị rủi ro tuân thủ): hoạch định thuế chủ động hợp pháp, 3 sắc thuế GTGT/TNDN/TNCN từ góc điều hành, chính sách lương thưởng đúng luật thuế, hồ sơ chứng từ và kịch bản ứng phó thanh kiểm tra thuế, hoá đơn điện tử.",
+      "quote": "Nắm 3 sắc thuế trọng yếu (GTGT, TNDN, TNCN) từ góc độ điều hành",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F36",
+      "topic": "curriculum",
+      "statement": "SC9 (Quản trị và tái cấu trúc vốn bền vững): đo sức khoẻ tài chính và nhu cầu vốn thực, đặc thù chi phí rủi ro từng dòng vốn (ngân hàng, quỹ đầu tư, đối tác chiến lược), tỷ trọng vốn vay/vốn chủ, nhận diện khủng hoảng dòng tiền, đàm phán giãn nợ, tái cấp vốn.",
+      "quote": "Nắm đặc thù, chi phí và rủi ro của từng dòng vốn (ngân hàng, quỹ đầu tư, đối tác chiến lược)",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F37",
+      "topic": "curriculum",
+      "statement": "SC6 (Quản trị gia sản toàn diện / Private Wealth Management) là học phần tặng kèm khi mua Full Course, không triển khai độc lập; gồm tách tài chính cá nhân khỏi doanh nghiệp, phân bổ tài sản, hưu trí, di sản thừa kế, tối ưu thuế TNCN. Tên SC6 khác nhau giữa các file (xem gaps).",
+      "quote": "Học phần tặng kèm khi mua Full Course — không triển khai độc lập",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F38",
+      "topic": "outcomes",
+      "statement": "Sau SC7, lãnh đạo dự báo dòng tiền 3-6 tháng tới để chủ động.",
+      "quote": "Dự báo dòng tiền 3–6 tháng tới để chủ động, không bị động",
+      "source": "tài chính cho lãnh đạo/x-sc-module-seo-input.md",
+      "status": "current"
+    },
+    {
+      "id": "F39",
+      "topic": "other",
+      "statement": "Lịch khai giảng 2026 trong playbook (ví dụ SC9 TP.HCM 26/12/2026; hầu hết mốc khác đã qua so với thời điểm dựng brain 01/12/2026; SC1 Hà Nội ghi Q1/2027, TBD). Cần lịch hiện hành trước khi nhắc ngày khai giảng.",
+      "quote": "SC9 — Tái cấu trúc | 26/12/2026 | 14/11/2026 | 12–26/12/2026",
+      "source": "tài chính cho lãnh đạo/11-campaign-playbook.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F40",
+      "topic": "other",
+      "statement": "Moodboard nói 'Học thử 7 ngày' cho lộ trình Làm Chủ Tài Chính Toàn Diện; tài liệu ladder lại nói video học thử miễn phí gồm 4 video SC1-SC4. Hai mô tả không khớp, chưa rõ chính sách học thử hiện hành.",
+      "quote": "Lộ trình Làm Chủ Tài Chính Toàn Diện — 7 chuyên đề. Học thử 7 ngày. Giảng dạy bởi CEO/CFO thực tế.",
+      "source": "tài chính cho lãnh đạo/x-moodboard-full-course.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F41",
+      "topic": "other",
+      "statement": "Video học thử miễn phí gồm 4 video (SC1, SC2, SC3, SC4), dùng ở bậc L6 cho nhóm N2, N3, ICP2, ICP3.",
+      "quote": "Video học thử miễn phí (4 video: SC1, SC2, SC3, SC4)",
+      "source": "tài chính cho lãnh đạo/commitment-ladder-sc-7-hinh-mau-sapp-academy-v1-1-20260710-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F42",
+      "topic": "positioning",
+      "statement": "Moodboard Full Course mô tả 7 chuyên đề theo tên khác (Dòng Tiền, Chi Phí, Ngân Sách, Đầu Tư, Báo Cáo, Phân Tích, Ra Quyết Định) và 'giảng dạy bởi CEO/CFO đang điều hành doanh nghiệp thực tế'. Danh sách này không khớp SC1-SC9; chỉ dùng cho carousel TOFU, chưa dùng làm danh mục chuyên đề.",
+      "quote": "Lộ trình Làm Chủ Tài Chính Toàn Diện: 7 chuyên đề được giảng dạy bởi CEO/CFO đang điều hành doanh nghiệp thực tế",
+      "source": "tài chính cho lãnh đạo/x-moodboard-full-course.md",
+      "status": "needs_confirm"
+    }
+  ],
+  "entities": [
+    { "name": "SC1 - Phân tích chuyên sâu báo cáo tài chính (Essential Financial Management Analysis)", "type": "chuyên đề", "definition": "Giải mã báo cáo lãi/lỗ, tài sản, dòng tiền không cần nền tảng kế toán; phân tích báo cáo thật của Vinhomes; bảng điều khiển chỉ số khả năng trả nợ, hiệu suất, sinh lời. Từ khoá người học: cách đọc báo cáo tài chính, ROE ROA, DuPont, cash flow statement, P&L." },
+    { "name": "SC2 - Quản trị hiệu quả chi phí doanh nghiệp (Effective Business Cost Management)", "type": "chuyên đề", "definition": "Kiểm soát chi phí từ gốc (chuẩn hoá mua hàng, số hoá, KPI chi phí phòng ban, 3 vòng phòng thủ), phân biệt chi phí tạo giá trị và chi phí cần cắt, điểm hòa vốn, CVP, định giá, giữ hay loại một mảng kinh doanh." },
+    { "name": "SC3 - Dữ liệu và công nghệ trong quản trị hiệu quả (Data & Technology for Performance Management)", "type": "chuyên đề", "definition": "Liên kết mục tiêu chiến lược với KPI xuyên Sales, Nhân sự, Vận hành trên một bảng điều khiển; chọn CRM/ERP theo quy mô; case Vinamilk và Maison RMI; kiểm soát biên lợi nhuận gộp và chi phí bán hàng." },
+    { "name": "SC4 - Lập ngân sách theo chiến lược doanh nghiệp (Effective Strategic Budgeting)", "type": "chuyên đề", "definition": "Biến tầm nhìn thành kế hoạch tài chính bằng BSC, chuẩn hoá lập và duyệt ngân sách bằng RACI, dự báo doanh thu chi phí theo dữ liệu, phân tích chênh lệch kế hoạch và thực tế." },
+    { "name": "SC7 - Quản trị và tối ưu hiệu quả vốn lưu động (Optimizing Working Capital Efficiency)", "type": "chuyên đề", "definition": "Chu kỳ luân chuyển tiền mặt, phân bổ tiền mặt - công nợ - tồn kho, chấm điểm khách hàng và cảnh báo sớm, dự báo dòng tiền, đàm phán kéo giãn thanh toán, mức tồn kho an toàn." },
+    { "name": "SC8 - Tối ưu thuế và quản trị rủi ro tuân thủ (Tax Planning & Compliance Risk Management)", "type": "chuyên đề", "definition": "Hoạch định thuế chủ động hợp pháp, ranh giới tối ưu hợp pháp và rủi ro pháp lý, GTGT/TNDN/TNCN từ góc điều hành, chính sách lương thưởng, kiểm soát nội bộ, hồ sơ chứng từ, ứng phó thanh kiểm tra thuế và hoá đơn điện tử." },
+    { "name": "SC9 - Quản trị và tái cấu trúc vốn bền vững (Resilient Capital Management)", "type": "chuyên đề", "definition": "Đo sức khoẻ tài chính và nhu cầu vốn, chọn kênh vốn (ngân hàng, quỹ đầu tư, đối tác chiến lược), tỷ trọng vốn vay/vốn chủ, chuẩn bị hồ sơ gọi vốn, tái cơ cấu nợ, chính sách phân phối lợi nhuận." },
+    { "name": "SC6 - Quản trị gia sản toàn diện (Private Wealth Management)", "type": "chuyên đề", "definition": "Học phần tặng kèm khi mua gói 7 chuyên đề, học qua LMS, không tổ chức lớp riêng, không dùng làm điểm nhấn quảng cáo. Nội dung: thẩm định sức khoẻ tài chính cá nhân (FHC), phân bổ tài sản (BĐS, cổ phiếu, vàng), hưu trí, di sản thừa kế, tối ưu thuế TNCN. Tên trong file 01: 'Quản lý Tài chính Cá nhân cho Nhà quản lý'." },
+    { "name": "Bộ Công cụ thực chiến", "type": "học liệu", "definition": "Template, checklist, case study biên soạn riêng, đưa kèm gói 7 chuyên đề (file 13 nói tài liệu/template/checklist đi kèm học phí)." },
+    { "name": "BSC (Balanced Scorecard)", "type": "thuật ngữ", "definition": "Công cụ dùng ở SC4 để biến mục tiêu kinh doanh trừu tượng thành chỉ tiêu tài chính định lượng; xuất hiện cả ở SC3 trong từ khoá. Tài liệu không giải thích sâu hơn." },
+    { "name": "RACI", "type": "thuật ngữ", "definition": "Mô hình phân định ai làm, ai duyệt, ai chịu trách nhiệm trong lập và duyệt ngân sách (SC4)." },
+    { "name": "CVP và điểm hòa vốn", "type": "thuật ngữ", "definition": "Mô hình CVP: hiểu cách chi phí thay đổi theo khối lượng sản xuất/bán hàng, xác định điểm hòa vốn (SC2)." },
+    { "name": "Chu kỳ luân chuyển tiền mặt (cash conversion cycle)", "type": "thuật ngữ", "definition": "Khái niệm nền của SC7 để cân bằng tăng trưởng và an toàn thanh khoản. Tài liệu chỉ nêu tên, chưa có công thức hay định nghĩa chi tiết." },
+    { "name": "Mô hình 3 vòng phòng thủ", "type": "thuật ngữ", "definition": "Khung phân quyền kiểm soát chi phí rõ ràng trong SC2. Tài liệu chưa mô tả 3 vòng cụ thể." },
+    { "name": "FHC", "type": "thuật ngữ", "definition": "Bộ công cụ thẩm định sức khoẻ tài chính cá nhân trong SC6; tài liệu không viết đầy đủ tên." },
+    { "name": "Giải Một Bài Toán", "type": "gói học phí", "definition": "Mã nội bộ A: 1 chuyên đề bất kỳ, 4.500.000 đ, hợp đồng 1 tháng sau hoàn thành. Điểm vào rủi ro thấp." },
+    { "name": "Kiểm Soát Tài Chính Cốt Lõi", "type": "gói học phí", "definition": "Mã nội bộ B: 3 chuyên đề bất kỳ, 13.200.000 đ, hợp đồng 12 tháng. Combo gợi ý: 3A Nền tảng Vận hành (SC1+SC2+SC7), 3B Kiểm soát & Kế hoạch (SC1+SC2+SC4), 3C Dòng tiền Toàn diện (SC2+SC4+SC7), 3D Scale có Kiểm soát (SC4+SC7+SC9), 3E Quản trị Hiện đại (SC1+SC3+SC4), 3F Bảo vệ & Tối ưu (SC1+SC8+SC9)." },
+    { "name": "Vận Hành & Tăng Trưởng Vững", "type": "gói học phí", "definition": "Mã nội bộ C: 5 chuyên đề bất kỳ, 16.100.000 đ, hợp đồng 18 tháng, bảo lưu 1 chuyên đề. Combo gợi ý 5A Vận hành + Tăng trưởng (SC1+SC2+SC4+SC7+SC9), 5B, 5C, 5D." },
+    { "name": "Làm Chủ Tài Chính Toàn Diện", "type": "gói học phí", "definition": "Mã nội bộ D: 7 chuyên đề, 20.200.000 đ, hợp đồng 24 tháng, bảo lưu 3 chuyên đề, tặng SC6 và Bộ Công cụ. Cũng là tên 'Full Course' trong moodboard." },
+    { "name": "ICP 1 - Chủ DN nhỏ và vừa / founder phi tài chính", "type": "chân dung", "definition": "Khoảng 55%. Phải cầm tài chính dù không xuất thân chuyên môn. Trong archetype v3.1 được chia theo ngưỡng tài chính N0-N4 (N0 hộ vừa lên đèn - nurture, không bán; N1 người sống sót; N2 người mù số - lõi; N3 người cất cánh; N4 người giữ thành)." },
+    { "name": "ICP 2 - Kế toán trưởng / trưởng phòng TC-KT", "type": "chân dung", "definition": "Khoảng 30%. Có kỹ thuật management accounting, muốn lên tầng quản trị; 4 làn: nhắm CFO/FD, KTT SME không được nghe, TP TC-KT startup scale, xây profile Fractional CFO." },
+    { "name": "ICP 3 - Quản lý cấp trung vận hành", "type": "chân dung", "definition": "Khoảng 15%. Muốn hiểu số để điều hành, bảo vệ ngân sách bộ phận; 4 làn: Kinh doanh, Marketing, Vận hành, Nhân sự. Không giới thiệu SC7/SC8/SC9." }
+  ],
+  "attributes": {
+    "root": [
+      "Đọc hiểu báo cáo tài chính (lãi/lỗ, bảng cân đối, dòng tiền)",
+      "Quản lý dòng tiền, vốn lưu động, công nợ, tồn kho",
+      "Quản trị chi phí, điểm hòa vốn",
+      "Lập ngân sách và phân tích chênh lệch kế hoạch - thực tế",
+      "Thuế doanh nghiệp (GTGT, TNDN, TNCN) ở góc nhìn điều hành",
+      "Huy động vốn, vay ngân hàng, cấu trúc vốn"
+    ],
+    "unique": [
+      "Modular: học từng chuyên đề theo bài toán đang gặp, không theo lộ trình cứng",
+      "1 ngày thứ Bảy (6 tiếng) ứng dụng được ngay, hybrid trong cùng một buổi",
+      "Thiết kế cho nhà quản lý không có nền kế toán: không bút toán, không chuẩn mực kế toán",
+      "Giảng viên là CEO/CFO đang điều hành thực tế",
+      "Case doanh nghiệp Việt (Vinhomes, Vinamilk, Maison RMI)",
+      "Tài liệu 100+ giờ nghiên cứu tham chiếu ACCA/CMA/CFA, cập nhật 3 tháng/lần",
+      "Lịch công bố trước 6-12 tháng; cộng đồng chủ doanh nghiệp, giám đốc cùng lớp",
+      "Gói theo tên bài toán (Giải Một Bài Toán, Kiểm Soát Tài Chính Cốt Lõi...)"
+    ],
+    "rare": [
+      "Mô hình CVP và định giá theo cấu trúc chi phí; quyết định giữ hay loại một mảng kinh doanh",
+      "RACI trong lập và duyệt ngân sách; BSC nối chiến lược với chỉ tiêu tài chính",
+      "WACC, đòn bẩy tài chính, tỷ lệ nợ/vốn chủ khi tái cấu trúc vốn (xuất hiện ở từ khoá SC9)",
+      "Ranh giới tối ưu thuế hợp pháp và rủi ro pháp lý; ứng phó thanh kiểm tra thuế",
+      "Tách tài chính cá nhân khỏi doanh nghiệp, hoạch định hưu trí, thừa kế (SC6)"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "ICP 1 - Chủ doanh nghiệp nhỏ và vừa, founder phi tài chính (khoảng 55%)",
+      "pains": [
+        "Doanh số tốt mà tiền vẫn hết, không giải thích được vì sao",
+        "Mỗi lần kế toán báo cáo chỉ gật đầu mà không thực sự hiểu",
+        "Ký phương án đầu tư nhưng không tự đọc được rủi ro",
+        "Cắt chi phí rồi mà lợi nhuận không tăng; ngân sách lập xong chênh lệch lớn",
+        "Lúng túng khi ngân hàng hoặc nhà đầu tư hỏi số liệu"
+      ],
+      "goals": [
+        "Tự đọc báo cáo tài chính, hiểu dòng tiền, ra quyết định không phụ thuộc kế toán",
+        "Làm chủ tài chính doanh nghiệp của mình, không chỉ trên danh nghĩa"
+      ],
+      "objections": [
+        "Tôi đã có kế toán/CFO rồi, học làm gì?",
+        "Tôi không có background tài chính, có theo kịp không?",
+        "Mắc quá / để sau / thứ Bảy còn đi làm",
+        "Học xong có áp dụng được hay chỉ lý thuyết?"
+      ]
+    },
+    {
+      "segment": "ICP 1 - Founder startup/scale-up (BP 1.1, 28-38 tuổi)",
+      "pains": ["Nhìn revenue dashboard ổn nhưng cuối tháng tài khoản gần cạn", "Không hiểu burn rate, sắp gọi vốn hoặc mở rộng"],
+      "goals": ["Kiểm soát dòng tiền, chuẩn bị gặp investor"],
+      "objections": []
+    },
+    {
+      "segment": "ICP 1 - Chủ DN thương mại/bán lẻ (BP 1.2, 38-52 tuổi, điều hành 10-80 người)",
+      "pains": ["Bán được hàng nhưng vốn lưu động thiếu, phải vay ngắn hạn trả lương hoặc nhập hàng", "Ngân hàng yêu cầu BCTC để xét hạn mức vay"],
+      "goals": ["Biết tiền nằm ở kho, công nợ hay đã ra khỏi tay"],
+      "objections": []
+    },
+    {
+      "segment": "ICP 1 - Founder dịch vụ chuyên nghiệp: agency, IT, tư vấn (BP 1.3, 30-42 tuổi)",
+      "pains": ["Dự án profitable trên giấy nhưng client chậm thanh toán thì dòng tiền âm"],
+      "goals": ["Biết dự án thực sự có lãi hay chỉ trông có vẻ có lãi"],
+      "objections": []
+    },
+    {
+      "segment": "ICP 1 - Thế hệ 2 tiếp quản doanh nghiệp gia đình (BP 1.4, 28-40 tuổi)",
+      "pains": ["Không đọc được sổ sách cũ, không biết công ty thực sự khoẻ hay không", "Kế toán nắm nhiều thông tin hơn chủ mới"],
+      "goals": ["Hiểu mình đang thừa kế gì, hiện đại hoá doanh nghiệp"],
+      "objections": []
+    },
+    {
+      "segment": "ICP 2 - Kế toán trưởng / trưởng phòng TC-KT (khoảng 30%)",
+      "pains": [
+        "Biết số tốt nhất công ty nhưng không có tiếng nói trong quyết định chiến lược",
+        "Làm báo cáo, cảnh báo rủi ro nhưng CEO vẫn quyết theo cảm tính",
+        "Bị bỏ qua khi đề bạt lên Finance Director/CFO"
+      ],
+      "goals": ["Chuyển từ kỹ thuật sang quản trị, tư vấn chiến lược cho CEO", "Lộ trình lên CFO/Finance Director hoặc làm Fractional CFO"],
+      "objections": ["SC có quá cơ bản với tôi không?", "Học cùng người không biết gì về tài chính có phù hợp không?", "Chứng nhận này có được công nhận không?"]
+    },
+    {
+      "segment": "ICP 3 - Quản lý cấp trung vận hành: Kinh doanh, Marketing, Vận hành, Nhân sự (khoảng 15%)",
+      "pains": [
+        "Đề xuất ngân sách bị cắt hoặc từ chối vì không justify được ROI bằng số",
+        "Bị nhìn nhận là cost center hoặc người thực thi, không đủ tầm chiến lược"
+      ],
+      "goals": ["Đủ năng lực tài chính để ra quyết định vận hành và bảo vệ business case, không cần thành chuyên gia tài chính"],
+      "objections": ["Công ty không có ngân sách đào tạo", "Quá học thuật"]
+    }
+  ],
+  "intents": [
+    { "intent": "Khoá học tài chính cho lãnh đạo / giám đốc / người không chuyên là gì?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F1", "F2", "F22"], "notes": "Từ khoá trong input SEO: khóa học tài chính cho giám đốc, tài chính cho người không chuyên. Cần chốt một tên thương mại (xem gaps)." },
+    { "intent": "Học tài chính cho lãnh đạo gồm những chuyên đề nào, học gì?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F2", "F30", "F31", "F32", "F33", "F34", "F35", "F36", "F37"], "notes": "Dùng 8 chuyên đề trong x-sc-module-seo-input.md; không dùng danh sách 7 chuyên đề của moodboard (F42)." },
+    { "intent": "Học phí khoá tài chính cho lãnh đạo / chủ doanh nghiệp bao nhiêu?", "type": "Definition", "funnel": "BOFU", "answerWith": ["F10", "F11", "F12", "F13", "F14", "F15"], "notes": "Dùng tên đối ngoại theo bài toán; không dùng mã A/B/C/D, 3A/5A trước khách. Nêu 'từ 4.500.000 đ' khi cần một con số mở đầu." },
+    { "intent": "Mỗi chuyên đề học bao lâu, học thứ mấy, online hay offline?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F3", "F4", "F5", "F6"], "notes": "Từ khoá hành vi: học online/offline, hybrid." },
+    { "intent": "Ai nên học và ai chưa nên học khoá tài chính cho lãnh đạo?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F22", "F23", "F24", "F25"], "notes": "Tài liệu chỉ nêu đối tượng không phù hợp và hướng thay thế (Mini CMA, CMA/CFA, SC Starter, CEO VVIP)." },
+    { "intent": "Không có nền kế toán có theo kịp khoá tài chính cho lãnh đạo không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F1", "F7", "tài chính cho lãnh đạo/13-faq-library.md"], "notes": "FAQ A-03 và O-12: chương trình thiết kế cho người không có nền kế toán." },
+    { "intent": "Khoá tài chính ngắn hạn này khác MBA như thế nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["tài chính cho lãnh đạo/10-competitive-positioning.md", "tài chính cho lãnh đạo/13-faq-library.md"], "notes": "Số liệu học phí MBA 150-500M+ và 1,5-2 năm là ước tính nội bộ của đội tư vấn, cần xác nhận trước khi đăng công khai." },
+    { "intent": "Khác gì CMA/CFA/ACCA, có được cấp chứng chỉ không?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F23", "F28"], "notes": "Chỉ cấp chứng nhận hoàn thành, không thi chứng chỉ quốc tế." },
+    { "intent": "Thuê CFO/kế toán trưởng ngoài hay tự học tài chính cho lãnh đạo?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["tài chính cho lãnh đạo/10-competitive-positioning.md"], "notes": "Số chi phí 15-40M/tháng là ước tính nội bộ, cần xác nhận." },
+    { "intent": "Cách đọc báo cáo tài chính không cần học kế toán", "type": "How-to", "funnel": "TOFU", "answerWith": ["F30", "F19"], "notes": "Cụm SC1. Từ khoá: cách đọc bảng cân đối kế toán, phân tích BCTC, đánh giá sức khoẻ tài chính doanh nghiệp, chỉ số tài chính doanh nghiệp. Tài liệu chỉ có mô tả chuyên đề, chưa có nội dung giải thích chỉ số." },
+    { "intent": "ROE, ROA là gì? Mô hình DuPont là gì?", "type": "Definition", "funnel": "TOFU", "answerWith": ["tài chính cho lãnh đạo/x-sc-module-seo-input.md"], "notes": "Chỉ có từ khoá trong input SEO; knowledge không có định nghĩa hay công thức, writer phải lấy nguồn ngoài hoặc bổ sung tài liệu." },
+    { "intent": "Lãi nhưng hết tiền / doanh số tốt mà vẫn hết tiền là do đâu?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F34", "F38"], "notes": "Cụm SC1 và SC7; hook TOFU trong moodboard. Moodboard nêu ý 'doanh thu ghi nhận khi xuất hoá đơn, tiền thực về tài khoản là chuyện khác'." },
+    { "intent": "Quản lý dòng tiền, vốn lưu động là gì, dự báo dòng tiền 3 tháng tới thế nào?", "type": "How-to", "funnel": "TOFU", "answerWith": ["F34", "F38", "F20"], "notes": "Cụm SC7. Từ khoá: working capital, cash conversion cycle, quản lý công nợ phải thu, giảm nợ khó đòi, tối ưu hàng tồn kho." },
+    { "intent": "Điểm hòa vốn là gì? Làm sao biết chi phí nào đang lãng phí?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F31"], "notes": "Cụm SC2. Từ khoá: break even point, CVP analysis, phân tích chi phí cố định biến đổi, kiểm soát chi phí hiệu quả. Chưa có định nghĩa chi tiết trong knowledge." },
+    { "intent": "Tại sao lợi nhuận thấp dù doanh thu cao? Cách định giá sản phẩm dựa trên chi phí", "type": "How-to", "funnel": "TOFU", "answerWith": ["F31"], "notes": "Cụm SC2; giữ tông thẳng thắn, không dọa." },
+    { "intent": "Xây dựng KPI doanh nghiệp, balanced scorecard, ERP hay CRM dùng cái nào trước?", "type": "How-to", "funnel": "TOFU", "answerWith": ["F32", "F33"], "notes": "Cụm SC3 (và BSC ở SC4). Từ khoá: chuyển đổi số doanh nghiệp vừa nhỏ, dashboard quản trị kinh doanh, data driven management." },
+    { "intent": "Cách lập ngân sách doanh nghiệp gắn với chiến lược; tại sao kế hoạch và thực tế luôn chênh nhau?", "type": "How-to", "funnel": "TOFU", "answerWith": ["F33"], "notes": "Cụm SC4. Từ khoá: quy trình lập ngân sách, budgeting là gì, budget variance analysis, BCTC dự phóng, thuyết phục sếp duyệt ngân sách bộ phận." },
+    { "intent": "Tối ưu thuế hợp pháp, chi phí nào được trừ thuế TNDN, bị thanh tra thuế cần chuẩn bị gì?", "type": "How-to", "funnel": "TOFU", "answerWith": ["F35"], "notes": "Cụm SC8. Cẩn trọng pháp lý: tài liệu không có điều khoản luật cụ thể; 'hoá đơn điện tử 2025' trong từ khoá có thể đã cũ." },
+    { "intent": "Huy động vốn, vay ngân hàng, tái cấu trúc nợ cho doanh nghiệp vừa và nhỏ", "type": "How-to", "funnel": "TOFU", "answerWith": ["F36"], "notes": "Cụm SC9. Từ khoá: gọi vốn SME, cấu trúc vốn tối ưu, tỷ lệ nợ vốn chủ, WACC, đòn bẩy tài chính, chuẩn bị gì trước khi gặp nhà đầu tư, nợ nhiều quá thì phải làm gì." },
+    { "intent": "Quản lý tài chính cá nhân, hoạch định hưu trí, thừa kế cho chủ doanh nghiệp", "type": "How-to", "funnel": "TOFU", "answerWith": ["F37"], "notes": "Cụm SC6. Chỉ là học phần tặng kèm, không bán độc lập và không dùng làm điểm nhấn quảng cáo; blog có thể làm TOFU nhưng CTA không được bán SC6 riêng." },
+    { "intent": "Nên bắt đầu từ chuyên đề nào trước?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["tài chính cho lãnh đạo/13-faq-library.md", "tài chính cho lãnh đạo/02-icp-profiles-updated.md"], "notes": "FAQ A-04: phần lớn bắt đầu SC1; lo dòng tiền SC7; cần ngân sách SC4. Theo ICP: ICP2 bắt đầu SC3/SC4, ICP3 không giới thiệu SC7/SC8/SC9." },
+    { "intent": "Gói học phí / combo nào phù hợp với tôi?", "type": "Grouping", "funnel": "BOFU", "answerWith": ["F10", "F11", "F12", "F13", "F18"], "notes": "Dùng tên gói đối ngoại; combo theo bài toán nằm trong file 08." },
+    { "intent": "Học xong áp dụng được gì ngay, có thực chiến không hay chỉ lý thuyết?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F7", "F19", "F20", "F21"], "notes": "Không có số liệu tỷ lệ áp dụng thật (slot S-03 còn trống); dùng authority proof, không bịa số." },
+    { "intent": "Giảng viên khoá tài chính cho lãnh đạo là ai?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F26"], "notes": "Chỉ có mô tả chung, KHÔNG có tên giảng viên; không tự điền tên." },
+    { "intent": "Lịch khai giảng 2026/2027 khoá tài chính cho lãnh đạo", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F8", "F39"], "notes": "Lịch trong tài liệu đã cũ so với 12/2026; cần lịch hiện hành." },
+    { "intent": "Có ưu đãi đăng ký nhóm / doanh nghiệp không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F15", "F16"], "notes": "Gói Kết Nối, Gói Tri Ân, Gói Doanh Nghiệp." },
+    { "intent": "Kế toán trưởng có nên học tài chính cho lãnh đạo để lên CFO?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F25", "tài chính cho lãnh đạo/02-icp-profiles-updated.md"], "notes": "ICP 2: dùng tài chính để tham mưu và ảnh hưởng quyết định; tuyệt đối không dùng frame 'học tài chính từ đầu'." },
+    { "intent": "Trưởng phòng kinh doanh/marketing/vận hành/nhân sự học tài chính để bảo vệ ngân sách", "type": "How-to", "funnel": "MOFU", "answerWith": ["tài chính cho lãnh đạo/02-icp-profiles-updated.md", "F33"], "notes": "ICP 3, hook ROI marketing, business case, chi phí nghỉ việc." },
+    { "intent": "Có học thử miễn phí không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F40", "F41"], "notes": "Hai nguồn mâu thuẫn (học thử 7 ngày vs 4 video học thử); chưa nên khẳng định cho đến khi xác nhận." }
+  ],
+  "comparisons": [
+    {
+      "vs": "MBA Executive / Thạc sĩ quản trị",
+      "axes": [
+        { "axis": "Thời gian", "thisProduct": "1 ngày/chuyên đề, linh hoạt", "other": "1,5-2 năm" },
+        { "axis": "Chi phí", "thisProduct": "4,5M (1 CĐ) đến 20,2M (7 CĐ)", "other": "150-500M+ (ước tính nội bộ)" },
+        { "axis": "Phạm vi", "thisProduct": "Tài chính doanh nghiệp chuyên sâu", "other": "Quản trị tổng thể (marketing, ops, HR, finance)" },
+        { "axis": "Áp dụng", "thisProduct": "Sau 1 ngày học", "other": "Sau 1,5-2 năm" }
+      ],
+      "stance": "Không cạnh tranh trực tiếp, hai nhu cầu khác nhau; nhiều người học SC trước để lấy nền rồi tính MBA sau. Số liệu MBA là ước tính của đội tư vấn, chưa có nguồn công khai.",
+      "quote": "Thời gian | 1,5–2 năm | 1 ngày/chuyên đề, linh hoạt",
+      "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+    },
+    {
+      "vs": "Khoá tài chính online/ngắn hạn phổ thông (ví dụ Edumall, Udemy)",
+      "axes": [
+        { "axis": "Thiết kế cho ai", "thisProduct": "Lãnh đạo và quản lý phi tài chính", "other": "Kế toán viên, chuyên viên tài chính" },
+        { "axis": "Ngôn ngữ", "thisProduct": "Ngôn ngữ ra quyết định kinh doanh", "other": "Kỹ thuật kế toán" },
+        { "axis": "Format", "thisProduct": "Live, tương tác, case thực tế", "other": "Pre-recorded, tự học" },
+        { "axis": "Giảng viên", "thisProduct": "Practitioner đang là CEO/CFO", "other": "Giảng viên học thuật" }
+      ],
+      "stance": "Không tấn công đối thủ: rẻ hơn không có nghĩa là phù hợp hơn; câu hỏi là khoá đó dạy làm kế toán hay dạy ra quyết định kinh doanh bằng số.",
+      "quote": "Thiết kế cho ai | Kế toán viên, chuyên viên tài chính | Lãnh đạo và quản lý phi tài chính",
+      "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+    },
+    {
+      "vs": "Thuê kế toán trưởng / CFO thuê ngoài",
+      "axes": [
+        { "axis": "Chi phí", "thisProduct": "4,5M-20,2M một lần", "other": "15-40M/tháng (ongoing, ước tính nội bộ)" },
+        { "axis": "Kết quả", "thisProduct": "Tự chủ, không phụ thuộc", "other": "Phụ thuộc người được thuê" }
+      ],
+      "stance": "SC không thay thế CFO; giúp lãnh đạo đủ kiến thức để làm việc và kiểm soát CFO tốt hơn.",
+      "quote": "Chi phí | 15–40M/tháng (ongoing) | 4,5M–20,2M (một lần)",
+      "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+    },
+    {
+      "vs": "Tự học (YouTube, sách, khoá online quốc tế)",
+      "axes": [
+        { "axis": "Hệ thống", "thisProduct": "Curriculum có cấu trúc, logic", "other": "Tự build, thiếu nhất quán" },
+        { "axis": "Bối cảnh", "thisProduct": "Case study doanh nghiệp Việt", "other": "Tự tìm hiểu bối cảnh Việt Nam" }
+      ],
+      "stance": "Tự học luôn là lựa chọn có sẵn; khác biệt ở cấu trúc, deadline và người hỏi khi bí.",
+      "quote": "Ngôn ngữ | Thường tiếng Anh, học thuật | 100% tiếng Việt, ngôn ngữ lãnh đạo",
+      "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+    },
+    {
+      "vs": "CMA / CFA / ACCA",
+      "axes": [
+        { "axis": "Mục tiêu", "thisProduct": "Dùng tài chính để ra quyết định, áp dụng ngay", "other": "Đào tạo chuyên sâu cho nghề tài chính - kế toán" },
+        { "axis": "Thời gian", "thisProduct": "1 ngày/chuyên đề", "other": "Nhiều năm" }
+      ],
+      "stance": "Ai cần chứng chỉ quốc tế nên chọn CMA; SC không phải chương trình thi.",
+      "quote": "Các chứng chỉ quốc tế đào tạo chuyên sâu cho nghề tài chính–kế toán, kéo dài nhiều năm.",
+      "source": "tài chính cho lãnh đạo/13-faq-library.md"
+    },
+    {
+      "vs": "CEO VVIP (hệ sinh thái SAPP Edu)",
+      "axes": [
+        { "axis": "Format", "thisProduct": "1 ngày/chuyên đề, modular", "other": "4,5-5 ngày x 2 đợt, cohort" },
+        { "axis": "Giá", "thisProduct": "4,5M-20,2M", "other": "40-80M/CEO" }
+      ],
+      "stance": "Founder/CEO đang scale cần transformation và peer CEO network phù hợp CEO VVIP hơn. Tài liệu nội bộ; không dùng làm nội dung blog đại trà.",
+      "quote": "Format | 1 ngày/chuyên đề, modular | 4,5-5 ngày × 2 đợt, cohort",
+      "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "Dành cho Doanh chủ, Ban Lãnh đạo và Quản lý cấp cao không có background kế toán, đây là chuỗi chuyên đề thực chiến 1 ngày giúp đọc được con số, hiểu tiền đang ở đâu và ra quyết định kinh doanh tự tin, khác các khoá tài chính thông thường vốn thiết kế cho kế toán và chuyên gia tài chính.",
+    "tagline": "Nâng tầm Quản trị Tài chính: Từ Phân tích Chuyên sâu đến Hành động Chiến lược Đột phá",
+    "pillars": [
+      { "name": "Học theo vấn đề", "summary": "7 chuyên đề độc lập, chọn đúng bài toán đang cần giải thay vì lộ trình cứng." },
+      { "name": "1 ngày, ứng dụng ngay", "summary": "6 tiếng thứ Bảy, có framework và công cụ dùng được trong tuần làm việc kế tiếp." },
+      { "name": "Cho nhà quản lý, không phải kế toán", "summary": "Không bút toán, không chuẩn mực kế toán; dịch sang ngôn ngữ ra quyết định." },
+      { "name": "Giảng viên là người đang điều hành", "summary": "CEO/CFO thực chiến, case thực tế." },
+      { "name": "Đọc số để hành động", "summary": "Core message dành cho giữa và cuối phễu: tài chính là ngôn ngữ của quyền lực trong doanh nghiệp; ở TOFU mở bằng pain, không mở bằng claim này." }
+    ],
+    "proofPoints": [
+      {
+        "point": "Format 1 ngày, hybrid, lịch công bố trước 6-12 tháng",
+        "quote": "Lịch công bố trước 6–12 tháng — lãnh đạo chủ động sắp xếp",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      },
+      {
+        "point": "Tài liệu 100+ giờ nghiên cứu, tham chiếu ACCA / CMA / CFA, cập nhật 3 tháng/lần",
+        "quote": "tham chiếu chuẩn quốc tế ACCA / CMA / CFA, cập nhật 3 tháng/lần",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      },
+      {
+        "point": "Giảng viên là practitioner đang giữ vị trí CEO/CFO (không điền tên nếu chưa xác nhận)",
+        "quote": "Giảng viên là practitioners đang nắm giữ vị trí CEO/CFO tại doanh nghiệp và tập đoàn lớn",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      },
+      {
+        "point": "Chứng nhận hoàn thành upload được lên LinkedIn",
+        "quote": "Chứng nhận hoàn thành — upload được lên LinkedIn ngay sau khoá",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Ngang hàng, đồng cảm với áp lực 'phải cầm tài chính dù không xuất thân chuyên môn' (ICP 1)",
+      "Peer-level với kế toán trưởng: không dạy tài chính họ đã biết, dạy cách dùng tài chính để lãnh đạo (ICP 2)",
+      "Thực chiến, rõ giới hạn 'học để ra quyết định, không phải làm nghiệp vụ' (ICP 3)",
+      "Mở đầu TOFU bằng pain hoặc câu hỏi thẳng, ví dụ 'Doanh số tốt mà tiền vẫn hết?'",
+      "Thẳng thắn, không dọa; số liệu phải có nguồn (theo campaign plan N2)",
+      "Giữ thuật ngữ tài chính tiếng Anh kèm giải thích tiếng Việt"
+    ],
+    "dont": [
+      "Hype, phóng đại kiểu '1 ngày cứu cả công ty'",
+      "Dùng frame 'học tài chính từ đầu' với kế toán trưởng",
+      "Tấn công đối thủ",
+      "Để mã nội bộ A/B/C/D, 3A/5A, N0-N4 lọt ra nội dung công khai",
+      "Dùng stock photo người cười nhìn camera, hình tiền mặt/đô la (visual)"
+    ],
+    "notes": "Tài liệu 05_brand-voice được các file khác tham chiếu nhưng không có trong thư mục Knowledge; voice trên chỉ suy ra từ file 04, 10, 12 và campaign plan. Core message: 'Tài chính là ngôn ngữ của quyền lực trong doanh nghiệp'."
+  },
+  "compliance": {
+    "mustSay": [
+      "Chương trình dành cho người ra quyết định kinh doanh, không dạy nghiệp vụ kế toán",
+      "Chỉ cấp chứng nhận hoàn thành, không phải chứng chỉ quốc tế"
+    ],
+    "mustNotSay": [
+      "Số liệu học viên, tỷ lệ áp dụng, doanh thu học viên khi chưa verify từ dữ liệu thật",
+      "Testimonial hoặc nhân vật tổng hợp trình bày như người thật",
+      "Tên giảng viên khi chưa xác nhận theo từng buổi",
+      "Cam kết kết quả kinh doanh chắc chắn sau 1 ngày học",
+      "Đếm ngược/urgency giả; ngày khai giảng hoặc số chỗ khi chưa có lịch hiện hành",
+      "Mã A/B/C/D, 3A/5A và nhãn N0-N4 trước khách hàng",
+      "Quảng cáo SC6 như một chuyên đề bán độc lập"
+    ],
+    "disclaimers": [
+      "Chưa có disclaimer pháp lý chính thức trong Knowledge (đặc biệt cho nội dung thuế, vay vốn, đầu tư cá nhân). Bài về SC8, SC9, SC6 nên bổ sung câu miễn trừ theo quy định của SAPP."
+    ],
+    "rules": [
+      {
+        "rule": "Không dùng số liệu giả định/placeholder trong tài liệu công khai",
+        "quote": "Không dùng số liệu giả định trong bất kỳ tài liệu công khai nào.",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      },
+      {
+        "rule": "Mã nội bộ tier A/B/C/D không xuất hiện trên tài liệu khách hàng",
+        "quote": "Không để mã A/B/C/D lọt ra tài liệu khách hàng.",
+        "source": "tài chính cho lãnh đạo/01-product-overview.md"
+      },
+      {
+        "rule": "Không tự điền tên giảng viên",
+        "quote": "không auto-điền tên GV — xác nhận per session trước khi dùng",
+        "source": "tài chính cho lãnh đạo/04-messaging-framework.md"
+      },
+      {
+        "rule": "Không ghép nhiều học viên thành nhân vật tổng hợp giả làm người thật",
+        "quote": "Mini case không được ghép từ nhiều học viên thành một nhân vật tổng hợp rồi trình bày như một người thật.",
+        "source": "tài chính cho lãnh đạo/12-social-proof.md"
+      },
+      {
+        "rule": "Không tấn công đối thủ",
+        "quote": "Không attack đối thủ — định vị SC Core là lựa chọn đúng cho đúng người, đúng lúc.",
+        "source": "tài chính cho lãnh đạo/10-competitive-positioning.md"
+      },
+      {
+        "rule": "SC6 và Bộ Công cụ không làm điểm nhấn quảng cáo",
+        "quote": "Không dùng làm điểm nhấn trong quảng cáo.",
+        "source": "tài chính cho lãnh đạo/01-product-overview.md"
+      },
+      {
+        "rule": "Không dùng thuật ngữ nội bộ trong material khách thấy",
+        "quote": "Không thuật ngữ nội bộ (N2, mã combo, taxonomy) trong material khách thấy.",
+        "source": "tài chính cho lãnh đạo/campaign-plan-mkt-sc-n2-chien-luoc-v2-0-sapp-academy-20260710.md"
+      },
+      {
+        "rule": "Urgency phải dựa căn cứ thật",
+        "quote": "Urgency chỉ dựa căn cứ thật",
+        "source": "tài chính cho lãnh đạo/offer-architecture-sc-7-hinh-mau-sapp-academy-v1-1-20260710.md"
+      },
+      {
+        "rule": "Không nêu tên giảng viên ở nội dung TOFU",
+        "quote": "Tên giảng viên ở TOFU — dành cho MOFU/BOFU, không TOFU",
+        "source": "tài chính cho lãnh đạo/x-moodboard-full-course.md"
+      }
+    ]
+  },
+  "visual": {
+    "palette": [
+      { "name": "Navy gradient (nền chính carousel)", "hex": "#0A1628 → #162D55", "role": "Nền 8 cards, tông quyền lực nghiêm túc" },
+      { "name": "Navy Brand 500", "hex": "#1B3C6B", "role": "Label tag, số thứ tự, divider mờ" },
+      { "name": "Amber accent", "hex": "#F8CA38", "role": "Label tag, divider 1-2px, CTA, highlight từ khoá (gradient #FAD451 → #E6B61F)" },
+      { "name": "Text trên amber", "hex": "#3D2A04", "role": "Chữ trên nền amber/CTA; tuyệt đối không dùng trắng #FFFFFF trên amber" },
+      { "name": "Electric Blue", "hex": "#1A9BFF", "role": "Điểm sáng, swipe hint, glow; dùng tiết chế" },
+      { "name": "SC1 BCTC", "hex": "#1B5E9E", "role": "Màu nhãn chuyên đề SC1 (file input SEO nội bộ)" },
+      { "name": "SC2 Chi phí", "hex": "#1A6B4A", "role": "Màu nhãn chuyên đề SC2" },
+      { "name": "SC3 Dữ liệu & CN", "hex": "#6B3FA0", "role": "Màu nhãn chuyên đề SC3" },
+      { "name": "SC4 Ngân sách", "hex": "#B84D00", "role": "Màu nhãn chuyên đề SC4" },
+      { "name": "SC6 Gia sản", "hex": "#8B6914", "role": "Màu nhãn chuyên đề SC6" },
+      { "name": "SC7 Vốn lưu động", "hex": "#0E6B7A", "role": "Màu nhãn chuyên đề SC7" },
+      { "name": "SC8 Thuế", "hex": "#8B1A1A", "role": "Màu nhãn chuyên đề SC8" },
+      { "name": "SC9 Tái cấu trúc vốn", "hex": "#2B5C2B", "role": "Màu nhãn chuyên đề SC9" },
+      { "name": "Navy (file input SEO)", "hex": "#1B3A5C", "role": "Màu chủ đạo của tài liệu input SEO" }
+    ],
+    "style": "Dark Navy Premium, abstract grid lines, amber highlight, clean structured, data-driven visual, authority tone. Dark-first, mỗi card một visual chủ đạo, tối đa 1-2 từ khoá màu accent, text dưới 20% diện tích card. Áp dụng cho carousel social TOFU 'Làm Chủ Tài Chính Toàn Diện'.",
+    "imagery": [
+      "Abstract object/visual metaphor cho TOFU không ảnh người: mục tiêu dart trúng tâm, kính lúp trên báo cáo, quân vua cờ vàng, bàn làm việc ngăn nắp, máy tính và bảng số, cột đồng tiền tăng dần",
+      "Ảnh người trong bối cảnh thực tế cho MOFU/BOFU, quote, testimonial: chủ DN lo lắng trước màn hình, lãnh đạo đọc báo cáo trầm tư, họp board CEO trình bày số liệu",
+      "Abstract grid lines mờ, SVG diagram, data visual; logo SAPP góc trên phải tối thiểu 80px trên mọi card",
+      "Carousel 8 cards 1080x1080px (1:1), JPG tối đa 30MB/file, padding 80px",
+      "Ảnh web SAPP: ảnh bài blog 1200x800 (3:2, WebP/JPG dưới 150kb), ảnh trong bài 1200x628, hero banner PC 1500x500 (dưới 1MB), tên file tiếng Việt không dấu nối bằng gạch ngang (ví dụ cach-doc-bao-cao-tai-chinh-la-gi.webp)"
+    ],
+    "avoid": [
+      "Stock photo người cười nhìn thẳng camera",
+      "Hình tiền mặt/đô la rời (thay bằng biểu đồ dữ liệu)",
+      "Nền sáng làm chủ đạo (cho carousel)",
+      "Chữ trắng đặt trực tiếp trên nền amber",
+      "Visual 3D CGI cường điệu, italic serif làm headline chính",
+      "Tên giảng viên, giá, ngày khai giảng trong creative TOFU"
+    ],
+    "typography": "Headline SVN-Bebas Neue Bold 28-38px, trắng; sub-line và body SVN-Gilroy 400-600 13-16px; label tag Inter 600 11px UPPERCASE amber letter-spacing 2px; CTA SVN-Gilroy 700 15px màu #3D2A04.",
+    "source": "tài chính cho lãnh đạo/x-moodboard-full-course.md; tài chính cho lãnh đạo/x-sc-module-seo-input.md (màu SC1-SC9); _shared/quy-chuan-hinh-anh.md"
+  },
+  "related": [
+    { "product": "Mini CMA / CMA", "relation": "Đường học chuyên sâu hơn cho kế toán muốn kỹ thuật nghiệp vụ và cho ICP 2 sau SC; nhắc trong file 01, 10, archetype" },
+    { "product": "CFA / ACCA", "relation": "Hướng cho người cần chứng chỉ quốc tế, không phải SC" },
+    { "product": "CEO VVIP", "relation": "Tier cao hơn cho founder/CEO scale 20-200 người (4,5-5 ngày x 2 đợt, 40-80M/CEO); Lớp 1 'Làm Chủ' ghi Q3/2026, Lớp 2 'Vươn Tầm' ghi Q2/2027 (có thể đã cũ)" },
+    { "product": "SC Starter", "relation": "Dành cho hộ kinh doanh/doanh nghiệp siêu nhỏ; archetype ghi là đề xuất, chưa launch" }
+  ],
+  "docIndex": [
+    { "file": "tài chính cho lãnh đạo/01-product-overview.md", "docType": "Tài liệu gốc sản phẩm", "covers": ["USP", "7 chuyên đề + SC6", "đầu ra", "negative ICP", "logistics", "học phí và gói"], "useFor": ["research", "fact_check", "writer", "content_gap"] },
+    { "file": "tài chính cho lãnh đạo/02-icp-profiles-updated.md", "docType": "ICP và buyer persona", "covers": ["3 ICP", "BP 1.1-3.4", "SC ưu tiên theo ICP", "hook"], "useFor": ["research", "writer", "content_gap"] },
+    { "file": "tài chính cho lãnh đạo/04-messaging-framework.md", "docType": "Messaging", "covers": ["positioning", "core message", "benefit ladder", "proof points", "tagline"], "useFor": ["writer", "seo_qa", "fact_check"] },
+    { "file": "tài chính cho lãnh đạo/06-objection-library.md", "docType": "Xử lý từ chối (nội bộ)", "covers": ["18 objection", "tín hiệu mua"], "useFor": ["content_gap", "writer"] },
+    { "file": "tài chính cho lãnh đạo/07-sales-script.md", "docType": "Kịch bản tư vấn (nội bộ)", "covers": ["3 touch point", "câu hỏi qualify"], "useFor": ["content_gap"] },
+    { "file": "tài chính cho lãnh đạo/08-offer-structure.md", "docType": "Cấu trúc offer", "covers": ["combo 3/5/7 chuyên đề", "ưu đãi", "giá quy đổi"], "useFor": ["fact_check", "writer"] },
+    { "file": "tài chính cho lãnh đạo/10-competitive-positioning.md", "docType": "Định vị cạnh tranh", "covers": ["battle card vs MBA, khoá online, CFO thuê ngoài, tự học, CEO VVIP"], "useFor": ["competitor", "writer", "content_gap"] },
+    { "file": "tài chính cho lãnh đạo/11-campaign-playbook.md", "docType": "Playbook campaign", "covers": ["lịch khai giảng 2026", "mùa vụ nội dung", "KPI"], "useFor": ["content_gap", "fact_check"] },
+    { "file": "tài chính cho lãnh đạo/12-social-proof.md", "docType": "Kho proof (placeholder)", "covers": ["slot stat S-01..S-06", "slot testimonial T-01..T-05", "quy tắc proof"], "useFor": ["fact_check", "seo_qa"] },
+    { "file": "tài chính cho lãnh đạo/13-faq-library.md", "docType": "FAQ công khai", "covers": ["38 câu hỏi về sản phẩm, học phí, lịch, ứng dụng"], "useFor": ["research", "writer", "fact_check", "content_gap"] },
+    { "file": "tài chính cho lãnh đạo/buyer-archetype-analysis-sc-7-hinh-mau-sapp-academy-v3-1-20260710.md", "docType": "Phân tích hình mẫu người mua v3.1 (10/07/2026)", "covers": ["N0-N4", "ICP2/ICP3 4 làn", "cờ tình huống", "combo theo hình mẫu"], "useFor": ["research", "content_gap"] },
+    { "file": "tài chính cho lãnh đạo/campaign-plan-mkt-sc-n2-chien-luoc-v2-0-sapp-academy-20260710.md", "docType": "Campaign plan N2 (nội bộ, nhiều ô trống)", "covers": ["message khoá N2", "pillar", "KPI tree", "guard rail"], "useFor": ["content_gap", "writer"] },
+    { "file": "tài chính cho lãnh đạo/commitment-ladder-sc-7-hinh-mau-sapp-academy-v1-1-20260710-1.md", "docType": "Thang cam kết L1-L7 (nội bộ)", "covers": ["lộ trình L1-L7 theo hình mẫu", "ưu đãi theo hình mẫu"], "useFor": ["content_gap"] },
+    { "file": "tài chính cho lãnh đạo/commitment-ladder-sc-7-hinh-mau-sapp-academy-v1-1-20260710-2.md", "docType": "Bản trùng của commitment-ladder -1 (chỉ khác 1 ký tự lỗi mã hoá)", "covers": ["như file -1"], "useFor": [] },
+    { "file": "tài chính cho lãnh đạo/offer-architecture-sc-7-hinh-mau-sapp-academy-v1-1-20260710.md", "docType": "Kiến trúc offer theo hình mẫu (nội bộ)", "covers": ["12 loại offer", "anti-pattern", "nguyên tắc cứng"], "useFor": ["content_gap", "seo_qa"] },
+    { "file": "tài chính cho lãnh đạo/template-campaign-plan-mkt-v2-0.md", "docType": "Template trống, không có dữ kiện sản phẩm", "covers": ["khung campaign plan"], "useFor": [] },
+    { "file": "tài chính cho lãnh đạo/x-moodboard-full-course.md", "docType": "Moodboard khoá Làm chủ tài chính toàn diện (T6/2026)", "covers": ["bảng màu", "typography", "layout carousel", "nên/không nên"], "useFor": ["image", "writer"] },
+    { "file": "tài chính cho lãnh đạo/x-sc-module-seo-input.md", "docType": "Mô tả 8 chuyên đề làm input SEO (07/2026)", "covers": ["8 chuyên đề", "kỹ năng đầu ra", "bài toán", "đối tượng", "ngôn ngữ tìm kiếm", "màu SC"], "useFor": ["research", "content_gap", "writer", "fact_check", "image"] },
+    { "file": "_shared/quy-chuan-hinh-anh.md", "docType": "Quy chuẩn hình ảnh website SAPP", "covers": ["kích thước, định dạng, dung lượng, đặt tên ảnh"], "useFor": ["image", "seo_qa"] }
+  ],
+  "gaps": [
+    "Tên sản phẩm không thống nhất: 'Quản Trị Tài Chính Chiến Lược Doanh Nghiệp (SC Core)' (file 01-13), 'Quản Trị Tài Chính Doanh Nghiệp' (archetype), 'Làm Chủ Tài Chính Toàn Diện' (tên gói D và moodboard), 'SC FINHub Elite' (input SEO), 'Tài chính cho Lãnh đạo' (nhãn brain map). Cần chốt một tên thương mại và quan hệ giữa chúng.",
+    "Mâu thuẫn danh mục chuyên đề: input SEO có 8 chuyên đề (SC1, 2, 3, 4, 7, 8, 9 + SC6 bonus, không có SC5) với tên khác file 01/13 (ví dụ SC1 'Phân Tích Chuyên Sâu Báo Cáo Tài Chính' vs 'Đọc hiểu & Phân tích BCTC cho Nhà quản lý'; SC6 'Quản Trị Gia Sản Toàn Diện' vs 'Quản lý Tài chính Cá nhân cho Nhà quản lý'); moodboard lại liệt kê 7 chuyên đề với tên hoàn toàn khác (Dòng Tiền, Chi Phí, Ngân Sách, Đầu Tư, Báo Cáo, Phân Tích, Ra Quyết Định). Cần xác nhận tên chính thức từng chuyên đề.",
+    "Tên đơn vị tổ chức: file 01 ghi SAPP Edu, các file còn lại ghi SAPP Academy. Cần xác nhận tên dùng trên blog.",
+    "Chưa có: tên giảng viên và hồ sơ giảng viên (tài liệu chỉ nói chung là CEO/CFO, cấm tự điền tên).",
+    "Chưa có: số liệu proof thật (số học viên, số ngành, tỷ lệ áp dụng, NPS), testimonial, mini case study; toàn bộ slot S-01..S-06 và T-01..T-05 trong file 12 còn placeholder.",
+    "Lịch khai giảng trong file 11 là lịch 2026 và đa số đã qua so với 12/2026 (mốc cuối: SC9 TP.HCM 26/12/2026); SC1 Hà Nội ghi Q1/2027 TBD. Chưa có lịch 2027. CEO VVIP Lớp 1 'Q3/2026' và Lớp 2 'Q2/2027' trong archetype cũng cần xác nhận.",
+    "Chính sách học thử mâu thuẫn: moodboard ghi 'Học thử 7 ngày'; commitment ladder ghi 4 video học thử miễn phí (SC1-SC4). Chưa rõ hiện hành.",
+    "Chưa có: chính sách hoàn học phí/huỷ lớp, sĩ số lớp, địa điểm cụ thể, thông tin về bù học ngoài việc chuyển online, mức giảm +3% áp dụng trên giá nào.",
+    "File 02-icp-profiles-updated.md vẫn là cấu trúc BP 1.1-1.4 cũ; archetype v3.1 tự ghi rằng khung N0-N4 chưa được đồng bộ vào file này. Dùng archetype v3.1 làm nguồn mới hơn cho phân khúc ICP 1.",
+    "Tên gói trong archetype ('combo A') và các tên combo (3A-3F, 5A-5D) là ký hiệu nội bộ; không nên đưa vào nội dung công khai.",
+    "Số liệu đối chiếu MBA (150-500M+, 1,5-2 năm), CFO thuê ngoài (15-40M/tháng), thu nhập KTT vs Finance Director chênh 20-50% là ước tính nội bộ, chưa có nguồn công khai.",
+    "Archetype v3.1 và offer-architecture v1.1 tự nhận ma trận là 'suy luận lần đầu', chưa pilot/validate; campaign plan N2 và template còn nhiều ô [ ] trống. Không dùng làm dữ kiện sản phẩm công khai.",
+    "Knowledge không có: định nghĩa, công thức và ví dụ cho các thuật ngữ SEO sẽ nhắm (ROE, ROA, DuPont, CCC, CVP, WACC, BSC, RACI, 3 vòng phòng thủ, FHC...); chỉ có tên và từ khoá. Writer phải bổ sung nguồn hoặc nhờ chuyên gia.",
+    "Chưa có: tài liệu 05_brand-voice (được tham chiếu trong file 12), 03_pain-point-map, 09 lịch content; file `quiz_chan_doan_tai_chinh.html` được nhắc nhưng không nằm trong Knowledge.",
+    "Từ khoá 'hóa đơn điện tử 2025' trong input SEO có thể đã cũ; archetype nhắc cải cách thuế hộ kinh doanh hiệu lực 1/1/2026 nhưng đó là bối cảnh N0, không phải nội dung SC. Cần chuyên gia thuế rà soát bài thuộc cụm SC8.",
+    "Màu SC1-SC9 chỉ xuất hiện trong file input SEO nội bộ (không có SC5); chưa rõ có phải màu nhận diện công khai của từng chuyên đề không. Moodboard chỉ áp dụng cho carousel social TOFU; chưa có bộ nhận diện riêng cho ảnh blog/landing của sản phẩm này ngoài quy chuẩn kích thước chung.",
+    "Hai file commitment-ladder (-1 và -2) gần như trùng nhau (khác một ký tự lỗi mã hoá); nên giữ một bản."
+  ]
+}

@@ -6,6 +6,7 @@ export const MAX_QA_ROUNDS = 3;
 export const AGENTS = [
   "research",
   "audit",
+  "post_audit",
   "competitor",
   "content_gap",
   "fact_check",
@@ -17,7 +18,8 @@ export type AgentName = (typeof AGENTS)[number];
 
 export const AGENT_LABEL: Record<AgentName, string> = {
   research: "Research Agent",
-  audit: "Audit Agent",
+  audit: "Audit Internal Link Agent",
+  post_audit: "Audit Post Agent",
   competitor: "Competitor Agent",
   content_gap: "Content Gap Agent",
   fact_check: "Fact Check Agent",
@@ -29,6 +31,7 @@ export const AGENT_LABEL: Record<AgentName, string> = {
 export const AGENT_DESC: Record<AgentName, string> = {
   research: "Hiểu thị trường: intent, query, entity, SERP, câu hỏi, nguồn → Research Brief có bằng chứng.",
   audit: "Tìm URL Top 4–20 từ GSC và đề xuất 3–5 internal link/bài, chờ duyệt, ghi nhật ký để rollback.",
+  post_audit: "Tăng trưởng từ bài đã đăng: URL Top 4–15, cannibalization, content gap so với Top 10, đề xuất Title + nội dung + internal link; bạn duyệt rồi mới sửa.",
   competitor: "Tại sao đối thủ thắng? Phân tích logic thứ hạng, không chỉ độ dài bài.",
   content_gap: "Người dùng cần câu trả lời nào mà thị trường chưa giải quyết tốt?",
   fact_check: "Claim → Source → Date → Evidence → Confidence. Đánh dấu thiếu nguồn / mâu thuẫn / cũ.",
@@ -44,6 +47,7 @@ export type Stage =
   | "fact_check"
   | "writer"
   | "seo_qa"
+  | "enrich" // Audit Post làm giàu bài sau khi SEO QA duyệt lượt 1
   | "ready_to_publish"
   | "published";
 
@@ -53,20 +57,29 @@ const NEXT: Record<string, Stage> = {
   content_gap: "fact_check",
   fact_check: "writer",
   writer: "seo_qa",
+  enrich: "seo_qa", // làm giàu xong → SEO QA duyệt lại bản đã làm giàu
 };
 
 export type Transition = { stage: Stage; status: "idle" | "needs_human"; qaRound: number; enqueue: AgentName | null };
 
-/** Quyết định bước kế tiếp sau khi một Agent hoàn tất. */
-export function nextStep(current: Stage, qaRound: number, verdict?: "approve" | "reject"): Transition {
+/**
+ * Quyết định bước kế tiếp sau khi một Agent hoàn tất.
+ * opts.enrich: SEO QA duyệt xong thì chuyển sang Audit Post làm giàu (chỉ lần đầu) thay vì sẵn sàng đăng.
+ * opts.enriched: bài đã làm giàu — QA reject thì quay lại làm giàu theo lý do QA (không bắt Writer viết lại từ đầu).
+ */
+export type NextOpts = { enrich?: boolean; enriched?: boolean };
+
+export function nextStep(current: Stage, qaRound: number, verdict?: "approve" | "reject", opts: NextOpts = {}): Transition {
   if (current === "seo_qa") {
     if (verdict === "approve") {
+      if (opts.enrich) return { stage: "enrich", status: "idle", qaRound, enqueue: "post_audit" };
       return { stage: "ready_to_publish", status: "idle", qaRound, enqueue: null };
     }
     const round = qaRound + 1;
     if (round >= MAX_QA_ROUNDS) {
       return { stage: "seo_qa", status: "needs_human", qaRound: round, enqueue: null };
     }
+    if (opts.enriched) return { stage: "enrich", status: "idle", qaRound: round, enqueue: "post_audit" };
     return { stage: "writer", status: "idle", qaRound: round, enqueue: "writer" };
   }
   const stage = NEXT[current];

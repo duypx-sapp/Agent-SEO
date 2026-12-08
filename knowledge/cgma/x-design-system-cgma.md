@@ -1,0 +1,88 @@
+# Design System CGMA (trích văn bản và biến thiết kế)
+
+> Nguồn: `Dữ liệu CGMA/CGMA Design System (Standalone).html` — văn bản trích tự động từ file gốc (không còn hình ảnh/định dạng).
+
+## Biến thiết kế (CSS custom properties)
+--bg-card:  #FFFFFF
+--bg-muted: #E6E6E6
+--bg-page:  #F5F5F5
+--danger-500:  #DC2626
+--danger-bd:   #FCA5A5
+--danger-bg:   #FEF2F2
+--danger-fg:   #991B1B
+--font-body:       'Inter', -apple-system, sans-serif
+--font-display:    'Heading Now', 'Inter', sans-serif
+--font-mono:       'JetBrains Mono', ui-monospace, monospace
+--font-signature:  'Motherland Signature', cursive
+--glow-gold:    0 0 60px rgba(251,176,59,.40),  0 0 24px rgba(251,176,59,.25
+--glow-magenta: 0 0 80px rgba(212,33,106,.40), 0 0 32px rgba(212,33,106,.25)
+--glow-pink:    0 0 120px rgba(196,32,110,.50), 0 0 48px rgba(196,32,110,.30
+--gold-500:  #FBB03B
+--gold-950:  #2E1C00
+--gold-dark: #C8860A
+--gold:active 
+--gold:hover 
+--grad-card:     linear-gradient(135deg, #5C1050 0%, #8B1560 60%, #A8185F 100
+--grad-hero-alt: linear-gradient(160deg, #4A0A2E 0%, #8B1560 50%, #D4216A 100
+--grad-hero:     linear-gradient(145deg, #3D0622 0%, #7A1055 45%, #A8185F 80%
+--info-500:    #3B82F6
+--info-bd:     #93C5FD
+--info-bg:     #EFF6FF
+--info-fg:     #1E40AF
+--magenta-100:  #F5C2E0
+--magenta-200:  #EC85C1
+--magenta-500:  #A8185F
+--magenta-50:   #FCE8F3
+--magenta-600:  #8C1250
+--magenta-700:  #6B0D3D
+--magenta-900:  #3D0622
+--magenta:active 
+--magenta:hover 
+--n-0:   #FFFFFF
+--n-1000: #000000
+--n-100: #E6E6E6
+--n-200: #CCCCCC
+--n-300: #B3B3B3
+--n-400: #999999
+--n-500: #808080
+--n-50:  #F5F5F5
+--n-600: #666666
+--n-700: #4D4D4D
+--n-800: #333333
+--n-900: #1A1A1A
+--r-full: 9999px
+--r-lg:   16px
+--r-md:   8px
+--r-none: 0
+--r-sm:   4px
+--r-xl:   24px
+--r-xs:   2px
+--ring-focus:   0 0 0 3px rgba(251,176,59,.35), 0 0 0 1px var(--gold-500)
+--ring-gold:    0 0 0 2px rgba(251,176,59,.50)
+--ring-magenta: 0 0 0 2px rgba(168,24,95,.45)
+--shadow-1: 0 1px 3px rgba(0,0,0,.04),  0 1px 2px rgba(0,0,0,.06)
+--shadow-2: 0 2px 8px rgba(0,0,0,.07),  0 1px 3px rgba(0,0,0,.04)
+--shadow-3: 0 4px 16px rgba(0,0,0,.09), 0 2px 6px rgba(0,0,0,.05)
+--shadow-4: 0 8px 28px rgba(0,0,0,.12), 0 4px 10px rgba(0,0,0,.06)
+--shadow-5: 0 16px 48px rgba(0,0,0,.16),0 6px 14px rgba(0,0,0,.08)
+--space-12: 48px
+--space-16: 64px
+--space-1: 4px
+--space-24: 96px
+--space-2: 8px
+--space-3: 12px
+--space-4: 16px
+--space-5: 20px
+--space-6: 24px
+--space-8: 32px
+--success-500: #10B981
+--success-bd:  #A7F3D0
+--success-bg:  #ECFDF5
+--success-fg:  #065F46
+--warning-500: #F59E0B
+--warning-bd:  #FCD34D
+--warning-bg:  #FFFBEB
+--warning-fg:  #92400E
+
+CGMA Fast-Track — Design System v2.0 
+ Unpacking...

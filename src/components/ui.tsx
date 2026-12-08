@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
+import { CATEGORIES } from "@/lib/categories";
 
 export function AutoRefresh({ ms = 4000 }: { ms?: number }) {
   const r = useRouter();
@@ -42,6 +43,7 @@ export function ActionButton({
 export function NewTopicForm() {
   const r = useRouter();
   const [kw, setKw] = useState("");
+  const [category, setCategory] = useState("");
   const [auto, setAuto] = useState(true);
   const [err, setErr] = useState("");
   return (
@@ -49,19 +51,48 @@ export function NewTopicForm() {
       className="flex flex-wrap items-center gap-2"
       onSubmit={async (e) => {
         e.preventDefault();
-        const res = await fetch("/api/topics", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ keyword: kw, auto }) });
+        if (!category) return setErr("Chọn danh mục blog trước khi Research");
+        const res = await fetch("/api/topics", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ keyword: kw, auto, category }) });
         const j = await res.json();
         if (!res.ok) return setErr(j.error);
-        setKw(""); r.push(`/topics/${j.id}`);
+        setKw(""); setErr(""); r.push(`/topics/${j.id}`);
       }}
     >
       <input value={kw} onChange={(e) => setKw(e.target.value)} placeholder="Từ khoá, ví dụ: học phí CFA" className="w-72 rounded border px-3 py-1.5 text-sm" />
+      <select value={category} onChange={(e) => { setCategory(e.target.value); setErr(""); }} required className="rounded border px-3 py-1.5 text-sm" aria-label="Danh mục blog">
+        <option value="">Chọn danh mục blog… (bắt buộc)</option>
+        {CATEGORIES.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}
+      </select>
       <label className="flex items-center gap-1 text-sm text-slate-600">
         <input type="checkbox" checked={auto} onChange={(e) => setAuto(e.target.checked)} /> tự chạy cả pipeline
       </label>
-      <button className="rounded bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-indigo-700">Bắt đầu Research</button>
+      <button disabled={!category || !kw.trim()} className="rounded bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50">Bắt đầu Research</button>
       {err && <span className="text-xs text-red-600">{err}</span>}
     </form>
+  );
+}
+
+/** Chọn/đổi danh mục blog cho chủ đề (chủ đề cũ chưa có danh mục phải chọn trước khi đăng). */
+export function CategoryPicker({ topicId, value }: { topicId: string; value?: string }) {
+  const r = useRouter();
+  const [err, setErr] = useState("");
+  return (
+    <span className="inline-flex items-center gap-1 text-sm">
+      Danh mục blog:
+      <select
+        value={value || ""}
+        className={`rounded border px-2 py-0.5 text-sm ${value ? "" : "border-red-400 bg-red-50"}`}
+        onChange={async (e) => {
+          const res = await fetch(`/api/topics/${topicId}/action`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "set_category", category: e.target.value }) });
+          const j = await res.json().catch(() => ({}));
+          if (!res.ok) setErr(j.error || "Lỗi"); else { setErr(""); r.refresh(); }
+        }}
+      >
+        <option value="" disabled>Chưa chọn</option>
+        {CATEGORIES.map((c) => <option key={c.key} value={c.key}>{c.label}</option>)}
+      </select>
+      {err && <span className="text-xs text-red-600">{err}</span>}
+    </span>
   );
 }
 

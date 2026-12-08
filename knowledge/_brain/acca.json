@@ -1,0 +1,736 @@
+{
+  "product": "acca",
+  "label": "ACCA",
+  "version": "ACCA Mastery v1.1 (06/2026, chờ Hải sign-off); sapp-acca-icp-final-2025 là bản 2025 cũ hơn",
+  "builtFrom": [
+    "acca/1-product-overview-acca-v1-1.md",
+    "acca/2-product-curriculum-acca-v1-1.md",
+    "acca/3-product-outcomes-acca-v1-1.md",
+    "acca/4-product-differentiation-acca-v1-1.md",
+    "acca/5-product-pricing-acca-v1-1.md",
+    "acca/6-icp-profile-acca-v1-1.md",
+    "acca/7-customer-journey-acca-v1-1.md",
+    "acca/8-messaging-framework-acca-v1-1.md",
+    "acca/9-content-pillars-acca-v1-1.md",
+    "acca/10-sales-script-framework-acca-v1-1.md",
+    "acca/11-objection-library-acca-v1-1.md",
+    "acca/12-faq-sales-acca-v1-1.md",
+    "acca/13-tone-and-voice-acca-v1-1.md",
+    "acca/sapp-acca-icp-final-2025.md",
+    "_shared/quy-chuan-hinh-anh.md"
+  ],
+  "identity": {
+    "oneLiner": "ACCA Mastery là chương trình ACCA full-track cao cấp của SAPP Academy, do mentor đa lanes dẫn dắt, đưa sinh viên kế-kiểm-tài chính tới International Career Track (Big 4, MNC Finance, Top MT) trong khoảng 3-4 năm.",
+    "whatItIs": "ACCA (Association of Chartered Certified Accountants) là chứng chỉ kế toán - tài chính quốc tế gồm 13 môn chia 3 cấp (Applied Knowledge, Applied Skills, Strategic Professional), thi trên máy (CBE). Tại SAPP, sản phẩm tên thương mại là ACCA Mastery với 3 SKU (Full Track, Module Track, Single Subject), học theo mô hình Hybrid (Live Class, LMS, Question Bank + Mock Exam, Mentor 1-1) và triết lý Conceptual Mastery + Case Application. Lưu ý: các thành phần Hybrid và mentor đa lanes trong tài liệu còn đánh dấu cần xác nhận.",
+    "awardingBody": "ACCA Global (Anh Quốc, thành lập 1904, trụ sở London). SAPP chỉ là đơn vị đào tạo, không phải tổ chức cấp chứng chỉ; hạng Approved Learning Partner của SAPP chưa được xác nhận trong tài liệu.",
+    "audience": [
+      "P1 Premium Career Aspirant: sinh viên năm 2-3 ngành kế, kiểm, tài chính, nhắm International Career Track (nhóm trọng tâm)",
+      "P2 Early Strategic: học sinh THPT lớp 11-12 hoặc sinh viên năm 1, phụ huynh là người quyết định tài chính",
+      "P3 Career Upgrader: người đi làm 0-3 năm ngành kế, kiểm, tài chính muốn nâng credential hoặc chuyển sang Big 4, MNC Finance, DN lớn quốc tế"
+    ],
+    "notFor": [
+      "Người chỉ muốn pass nhanh, không cần hiểu sâu",
+      "Người ngân sách là tiêu chí số 1 (học phí cao hơn thị trường khoảng 30% theo tài liệu)",
+      "Người chỉ cần học 1-2 môn cho công việc (gợi ý Single Subject)",
+      "Người thiếu kỷ luật tự học hoặc không chấp nhận mô hình Hybrid có LMS tự học",
+      "Học sinh chưa tốt nghiệp THPT (cần qua FIA trước; SAPP có FIA hay không chưa xác nhận)",
+      "Người nhắm Banking MT hoặc Retail MNC (ngoài phạm vi ICT của SAPP theo tài liệu)"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "topic": "other",
+      "statement": "Tổ chức cấp chứng chỉ là ACCA Global (Anh Quốc, thành lập 1904 tại Glasgow, trụ sở chính London). SAPP chỉ là đơn vị đào tạo.",
+      "quote": "ACCA Global (UK, thành lập 1904 tại Glasgow, trụ sở chính London)",
+      "source": "acca/1-product-overview-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F2",
+      "topic": "positioning",
+      "statement": "Tài liệu mô tả ACCA là hiệp hội kế toán công chứng quốc tế lâu đời nhất thế giới. Đây là câu so sánh cực đại (lâu đời nhất), cần dẫn nguồn ACCA Global trước khi dùng công khai.",
+      "quote": "hiệp hội kế toán công chứng quốc tế lâu đời nhất thế giới (Anh Quốc, thành lập 1904)",
+      "source": "acca/1-product-overview-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F3",
+      "topic": "curriculum",
+      "statement": "ACCA có 3 cấp độ: Applied Knowledge (3 môn), Applied Skills (6 môn), Strategic Professional (4 môn), tổng 13 môn.",
+      "quote": "3 cấp độ của ACCA: Applied Knowledge (3 môn) / Applied Skills (6 môn) / Strategic Professional (4 môn). Tổng số môn để hoàn thành ACCA: 3 + 6 + 4 = 13.",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F4",
+      "topic": "curriculum",
+      "statement": "Mã môn: AK gồm BT, MA, FA; AS gồm LW, PM, TX, FR, AA, FM; SP gồm 2 môn Essentials (SBL, SBR) và chọn 2 trong 4 môn Options (AFM, APM, AAA, ATX).",
+      "quote": "13 môn chia 3 cấp: Applied Knowledge (3 môn: BT/MA/FA), Applied Skills (6 môn: LW/PM/TX/FR/AA/FM), Strategic Professional (4 môn: 2 Essentials SBL+SBR + chọn 2 trong 4 Options AFM/APM/AAA/ATX).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F5",
+      "topic": "exam",
+      "statement": "Toàn bộ 13 môn thi trên máy (CBE). Applied Knowledge thi on-demand; Applied Skills và Strategic Professional thi theo 4 kỳ mỗi năm (tháng 3, 6, 9, 12).",
+      "quote": "Toàn bộ 13 môn thi CBE (Computer-Based Exam). Applied Knowledge thi on-demand (sit anytime). Applied Skills + Strategic Professional thi session 4 kỳ/năm: March / June / September / December.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F6",
+      "topic": "exam",
+      "statement": "Điểm đỗ là 50/100 cho tất cả 13 môn; không giới hạn số lần thi lại (mỗi lần thi lại phải nộp lệ phí mới).",
+      "quote": "50/100 cho tất cả 13 môn. Không có giới hạn số lần thi lại.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F7",
+      "topic": "requirements",
+      "statement": "Để nhận ACCA Membership cần: pass 13 môn (hoặc được miễn), hoàn thành Ethics and Professional Skills (EPS) Module online, và đáp ứng PER gồm 36 tháng kinh nghiệm thực tế cùng 9 Performance Objectives.",
+      "quote": "Pass 13 môn (hoặc được miễn theo bằng cấp / chứng chỉ liên quan) - Hoàn thành Ethics and Professional Skills (EPS) Module online - Đáp ứng PER — 36 tháng kinh nghiệm thực tế + 9 Performance Objectives",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F8",
+      "topic": "requirements",
+      "statement": "Sau khi pass 13 môn và EPS thì là Affiliate; đủ PER 36 tháng mới trở thành Member chính thức.",
+      "quote": "Sau khi pass 13 môn + EPS, học viên là Affiliate; sau khi đủ PER (36 tháng) trở thành Member chính thức.",
+      "source": "acca/3-product-outcomes-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F9",
+      "topic": "requirements",
+      "statement": "EPS là module online khoảng 20 giờ, tự học, gồm 9 module về ethics, professional skepticism, leadership; bắt buộc để nhận Affiliate/Member.",
+      "quote": "Ethics and Professional Skills Module — module online ~20 giờ self-paced, gồm 9 module về ethics, professional skepticism, leadership.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F10",
+      "topic": "requirements",
+      "statement": "Sau khi thành Member phải duy trì CPD 40 units mỗi năm để giữ Membership hợp lệ.",
+      "quote": "Continuing Professional Development — yêu cầu duy trì chuyên môn 40 units/năm để giữ ACCA Membership hợp lệ.",
+      "source": "acca/3-product-outcomes-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F11",
+      "topic": "pricing",
+      "statement": "Phí hội viên ACCA Global hàng năm ước tính khoảng 123 bảng/năm (Student/Affiliate) và 246 bảng/năm (Member); số liệu ước tính 2025-2026, tài liệu yêu cầu verify tại accaglobal.com.",
+      "quote": "Phí hội viên ACCA Global hàng năm — ~£123/năm (Student/Affiliate) / ~£246/năm (Member).",
+      "source": "acca/5-product-pricing-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F12",
+      "topic": "pricing",
+      "statement": "Tổng lệ phí ACCA Global cho cả lộ trình (đăng ký + phí hàng năm 4 năm + 13 môn thi, đỗ lần đầu) ước tính 2.500-2.800 bảng, khoảng 75-85 triệu đồng. Con số này mâu thuẫn với dải 80-90 triệu ở F13.",
+      "quote": "Initial + Annual (4 năm) + 13 môn exam = ~£2.500-2.800 ≈ 75-85 triệu VNĐ",
+      "source": "acca/5-product-pricing-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F13",
+      "topic": "pricing",
+      "statement": "Khi tư vấn, tài liệu yêu cầu dùng dải khoảng 80-90 triệu đồng cho toàn bộ lệ phí ACCA Global trong 3-4 năm (không dùng số cứng vì tỷ giá GBP/VNĐ biến động). Khác với dải 75-85 triệu ở F12.",
+      "quote": "khoảng 80-90 triệu cho toàn bộ lệ phí ACCA Global trong 3-4 năm",
+      "source": "acca/5-product-pricing-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F14",
+      "topic": "pricing",
+      "statement": "SAPP có 3 SKU ACCA Mastery: Full Track (13 môn, flagship), Module Track (theo 1 level AK/AS/SP) và Single Subject (1 môn lẻ).",
+      "quote": "3 SKUs: Full Track (toàn bộ 13 môn — flagship), Module Track (1 level — AK / AS / SP), Single Subject (1 môn lẻ).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F15",
+      "topic": "pricing",
+      "statement": "Học phí ACCA Mastery được định vị cao hơn trung bình thị trường ACCA Việt Nam khoảng 30% trở lên. Tài liệu không có số học phí đối thủ để kiểm chứng.",
+      "quote": "Học phí ACCA Mastery cao hơn trung bình thị trường ACCA Việt Nam khoảng 30% trở lên.",
+      "source": "acca/1-product-overview-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F16",
+      "topic": "pricing",
+      "statement": "SAPP không công bố học phí công khai; học phí cung cấp qua tư vấn 1-1 (3 SKU, payment plan tùy persona). Bảng học phí niêm yết trong tài liệu còn trống.",
+      "quote": "Học phí được cung cấp qua tư vấn 1-1 — vì có 3 SKU + payment plan customize theo persona.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F17",
+      "topic": "duration",
+      "statement": "Thời gian hoàn thành: trung bình 3-4 năm; sinh viên năm 2-3 khoảng 3-4 năm, học sinh THPT/sinh viên năm 1 khoảng 4-5 năm, người đi làm 0-3 năm khoảng 2-3 năm.",
+      "quote": "Trung bình 3-4 năm cho người học từ đầu, tùy persona. SV năm 2-3 (P1): 3-4 năm. THPT/SV năm 1 (P2): 4-5 năm. Người đi làm 0-3 năm (P3): 2-3 năm.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F18",
+      "topic": "requirements",
+      "statement": "Miễn môn tùy bằng cấp: cử nhân kế-kiểm-tài chính thuộc trường ACCA-accredited được miễn AK và một số môn AS; cử nhân kinh tế khác miễn 1-3 môn AK. Chỉ ACCA Global mới verify chính thức. Mục chi tiết về miễn môn (Mục 3 bản v1.0) không có trong repo.",
+      "quote": "Bằng đại học kế-kiểm-tài chính ACCA-accredited: miễn được AK + một số AS. Bằng đại học kinh tế khác: miễn 1-3 môn AK.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F19",
+      "topic": "requirements",
+      "statement": "Học sinh chưa tốt nghiệp THPT cần qua FIA (Foundations in Accountancy) rồi mới chuyển sang ACCA; tài liệu chưa xác nhận SAPP có FIA hay không.",
+      "quote": "Chưa tốt nghiệp THPT → cần qua FIA (Foundations in Accountancy) trước, sau đó chuyển sang ACCA.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F20",
+      "topic": "requirements",
+      "statement": "Không cần IELTS cao: cần tiếng Anh chuyên ngành (khoảng 500 từ cốt lõi) và kỹ năng đọc hiểu cấu trúc đề.",
+      "quote": "Cần tiếng Anh chuyên ngành (~500 từ cốt lõi) + reading comprehension cấu trúc đề. KHÔNG cần IELTS 8.0.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F21",
+      "topic": "positioning",
+      "statement": "ACCA được công nhận tại 180+ quốc gia và được 7.000+ doanh nghiệp toàn cầu (gồm Big 4, hầu hết MNC top-tier, các nhà tuyển dụng MT) ưu tiên trong tuyển dụng. Đây là số liệu 2025, tài liệu yêu cầu verify tại accaglobal.com mỗi 6 tháng.",
+      "quote": "Được công nhận tại 180+ quốc gia và được 7.000+ doanh nghiệp toàn cầu (bao gồm Big 4 + hầu hết MNC top-tier + MT employers) ưu tiên trong tuyển dụng.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F22",
+      "topic": "outcomes",
+      "statement": "Lane A (Big 4): lương Junior 2026 ước tính khoảng 15-18 triệu/tháng, so với khoảng 8-10 triệu cho fresher DN thường không có ACCA. Chỉ là benchmark ước đoán, chưa có dữ liệu alumni SAPP.",
+      "quote": "~15-18 triệu/tháng cho Junior fresher 2026 (so với ~8-10 triệu cho fresher DN thường không có ACCA).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F23",
+      "topic": "outcomes",
+      "statement": "Lane B (MNC Finance): lương fresher 2026 ước tính khoảng 16-22 triệu/tháng tùy ngành. Chỉ là benchmark ước đoán, cần verify.",
+      "quote": "~16-22 triệu/tháng tùy ngành (FMCG/Banking thường cao hơn Industrial).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F24",
+      "topic": "outcomes",
+      "statement": "Lane C (Top MT): lương fresher ước tính khoảng 22-30 triệu/tháng; tài liệu tự nhận có thể ước cao (base thực tế có thể 18-25 triệu). Không dùng để hứa hẹn.",
+      "quote": "~22-30 triệu/tháng cho MT premium programs (UFLP, P&G FL, Heineken GP, Mondelez MIBP).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F25",
+      "topic": "outcomes",
+      "statement": "Tỷ lệ nhận vào MT top-tier rất thấp: UFLP khoảng 3.000+ hồ sơ mỗi năm cho khoảng 5-10 suất (dưới 1%). Số này là ước tính của tác giả tài liệu, cần verify nguồn công khai.",
+      "quote": "UFLP ~3000+ apply / năm cho ~5-10 offers (<1%).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F26",
+      "topic": "positioning",
+      "statement": "International Career Track (ICT) là khái niệm định vị của SAPP gồm 3 lanes: Lane A Big 4, Lane B MNC Finance, Lane C Top MT. Đây là thuật ngữ nội bộ SAPP, không phải thuật ngữ của ACCA Global.",
+      "quote": "Umbrella term định vị mới của ACCA Mastery (v1.1). Bao gồm 3 lanes premium career path mà ACCA mở ra: (Lane A) Big 4, (Lane B) MNC Finance, (Lane C) Top MT.",
+      "source": "acca/1-product-overview-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F27",
+      "topic": "outcomes",
+      "statement": "Tỷ trọng mục tiêu giữa các lane là Big 4 50-60%, MNC Finance 20-25%, Top MT 20-25%. Đây là giả thuyết định hướng nội dung và sales, chưa có dữ liệu phân bố alumni thực tế.",
+      "quote": "A = Big 4 (50-60%) / B = MNC Finance như Unilever/Samsung/HSBC (20-25%) / C = Top MT như UFLP/P&G FL (20-25%).",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F28",
+      "topic": "positioning",
+      "statement": "Phạm vi ICT: Lane C chỉ gồm MT FMCG/Pharma top-tier (UFLP, P&G FL, Heineken GP, Mondelez MIBP, Pepsi MT, Nestle MT); Lane B gồm MNC Finance ngành FMCG, Banking, Tech, Pharma, Industrial. Banking MT trong nước và Retail MNC nằm ngoài phạm vi.",
+      "quote": "ICT chỉ cover Lane C MT từ FMCG/Pharma top-tier (UFLP, P&G FL, Heineken GP, Mondelez MIBP, Pepsi MT, Nestle MT) và Lane B MNC Finance từ FMCG + Banking + Tech + Pharma + Industrial top-tier.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F29",
+      "topic": "curriculum",
+      "statement": "Triết lý đào tạo của SAPP: pass exam là byproduct của hiểu sâu, không phải đích đến (Conceptual Mastery + Case Application).",
+      "quote": "Pass exam là byproduct của hiểu sâu — không phải đích đến.",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F30",
+      "topic": "curriculum",
+      "statement": "SAPP chia việc học thành 3 tầng: hiểu kiến thức, luyện kỹ năng làm bài, hình thành tư duy nghề nghiệp.",
+      "quote": "(1) Hiểu kiến thức (Conceptual), (2) Luyện kỹ năng làm bài (Skills), (3) Hình thành tư duy nghề nghiệp (Professional Mindset).",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F31",
+      "topic": "curriculum",
+      "statement": "Mô hình Hybrid 4 thành phần: Live Class, LMS self-paced, Question Bank + Mock Exam, Mentor 1-1. Cấu trúc thực tế (số buổi mentor 1-1, cấu trúc Mock) vẫn đánh dấu cần xác nhận.",
+      "quote": "Hybrid 4 thành phần đầy đủ: (1) Live Class (offline/online tương tác), (2) LMS Self-paced Video, (3) Question Bank + Mock Exam, (4) Mentor 1-1 coaching.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F32",
+      "topic": "faculty",
+      "statement": "Mentor được mô tả là ACCA holders đang hoặc đã làm ở Big 4, MNC Finance và alumni MT. Chưa có thống kê (census) thành phần mentor; tài liệu cảnh báo không được claim đa lanes nếu pool gần như toàn Big 4.",
+      "quote": "Mentor ACCA Mastery là ACCA holders đa lanes — đang/đã làm việc tại Big 4 (Lane A)",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F33",
+      "topic": "policy",
+      "statement": "Lịch học thiết kế cho người đi làm: Live Class chủ yếu cuối tuần, LMS tự học bất kỳ lúc nào.",
+      "quote": "Live Class chủ yếu cuối tuần (không xung đột với job 9-5). LMS Self-paced học bất kỳ lúc nào.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F34",
+      "topic": "policy",
+      "statement": "Lịch khai giảng thông thường khoảng 2-4 cohort mỗi năm cho mỗi level, không phải hàng tháng; tài liệu ghi cần xác nhận lịch cohort.",
+      "quote": "Thông thường 2-4 cohort/năm cho mỗi level — không phải monthly.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F35",
+      "topic": "policy",
+      "statement": "Phương án thanh toán trong tài liệu: trả góp 0% qua thẻ tín dụng, phân kỳ nội bộ SAPP 3-4 đợt, hoặc đóng theo level. Cấu trúc cụ thể và ngân hàng đối tác chưa xác nhận.",
+      "quote": "Trả góp 0% qua thẻ tín dụng (3/6/9/12 tháng tùy ngân hàng), (2) Phân kỳ nội bộ SAPP 3-4 đợt theo level, (3) Module-by-module cho P3 (đóng theo level).",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F36",
+      "topic": "policy",
+      "statement": "Chính sách bảo hành học lại mới là khung đề xuất: học lại miễn phí nếu tham gia hơn 80% Live Class và hoàn thành 100% Mock Exam của môn; chưa được duyệt. Chính sách bảo lưu và hoàn tiền cũng chỉ là đề xuất.",
+      "quote": "1. Tham gia >80% Live Class 2. Hoàn thành đủ 100% Mock Exam của môn đó",
+      "source": "acca/5-product-pricing-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F37",
+      "topic": "exam",
+      "statement": "Pass rate toàn cầu ACCA chỉ là ước tính lịch sử (AK khoảng 78-85%, AS khoảng 45-55%, SP Essentials khoảng 45-50%, SP Options khoảng 35-45%), chưa lấy số live 2026; không dùng công khai khi chưa verify.",
+      "quote": "~78-85% ~45-55% ~45-50% ~35-45%",
+      "source": "acca/3-product-outcomes-acca-v1-1.md",
+      "status": "needs_confirm"
+    },
+    {
+      "id": "F38",
+      "topic": "outcomes",
+      "statement": "SAPP chưa công bố pass rate cụ thể của học viên SAPP; số liệu pass rate SAPP, tổng số học viên, số alumni ở từng lane đều chưa có trong tài liệu.",
+      "quote": "SAPP chưa public con số cụ thể",
+      "source": "acca/4-product-differentiation-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F39",
+      "topic": "outcomes",
+      "statement": "Lộ trình sau ACCA theo mục tiêu: đầu tư/quản lý quỹ đi CFA; kế toán quản trị/Business Partner (từ Lane B/C) đi CMA hoặc CGMA; Big 4 nâng cao đi DipIFR + AAA; kiểm toán nội bộ đi CIA.",
+      "quote": "(1) Investment / Asset Management → CFA, (2) Industry Management Accounting / Business Partner (từ Lane B/C) → CMA hoặc CGMA, (3) Big 4 Audit nâng cao (Lane A) → DipIFR + ACCA AAA, (4) Internal Audit → CIA.",
+      "source": "acca/12-faq-sales-acca-v1-1.md",
+      "status": "current"
+    },
+    {
+      "id": "F40",
+      "topic": "outcomes",
+      "statement": "Giá trị của ACCA khác nhau theo lane; với Lane C (MT) ACCA chủ yếu là tín hiệu credential và rèn tư duy phân tích cho case interview, không phải kỹ năng dùng hằng ngày.",
+      "quote": "Lane C — Top MT: UFLP/P&G FL/Heineken GP/Mondelez MIBP — ACCA = signal credential + analytical training cho case interview",
+      "source": "acca/2-product-curriculum-acca-v1-1.md",
+      "status": "current"
+    }
+  ],
+  "entities": [
+    { "name": "ACCA Global", "type": "tổ chức cấp", "definition": "Tổ chức cấp chứng chỉ ACCA (Anh Quốc, thành lập 1904, trụ sở London)." },
+    { "name": "ACCA Mastery", "type": "sản phẩm SAPP", "definition": "Tên thương mại chính thức của chương trình ACCA tại SAPP Academy; không rút gọn thành Mastery." },
+    { "name": "Applied Knowledge (AK)", "type": "cấp độ", "definition": "Cấp 1, 3 môn BT, MA, FA, thi on-demand." },
+    { "name": "Applied Skills (AS)", "type": "cấp độ", "definition": "Cấp 2, 6 môn LW, PM, TX, FR, AA, FM, thi theo 4 kỳ/năm." },
+    { "name": "Strategic Professional (SP)", "type": "cấp độ", "definition": "Cấp 3, 4 môn: SBL, SBR (Essentials) và 2 trong 4 môn AFM, APM, AAA, ATX (Options)." },
+    { "name": "CBE", "type": "thuật ngữ", "definition": "Computer-Based Exam, hình thức thi trên máy áp dụng cho cả 13 môn." },
+    { "name": "EPS", "type": "yêu cầu", "definition": "Ethics and Professional Skills Module, module online bắt buộc để nhận Affiliate/Member." },
+    { "name": "PER", "type": "yêu cầu", "definition": "Practical Experience Requirements: 36 tháng kinh nghiệm và 9 Performance Objectives." },
+    { "name": "ACCA Affiliate", "type": "danh vị", "definition": "Danh vị sau khi pass 13 môn và EPS, trước khi đủ PER." },
+    { "name": "ACCA Member", "type": "danh vị", "definition": "Hội viên chính thức sau khi đủ PER 36 tháng; phải duy trì CPD 40 units/năm." },
+    { "name": "CPD", "type": "yêu cầu", "definition": "Continuing Professional Development, 40 units/năm để giữ Membership." },
+    { "name": "FIA", "type": "chứng chỉ nền", "definition": "Foundations in Accountancy, lộ trình cho người chưa tốt nghiệp THPT trước khi vào ACCA." },
+    { "name": "Approved Learning Partner (ALP)", "type": "danh hiệu đơn vị đào tạo", "definition": "Đơn vị đào tạo được ACCA công nhận, 3 hạng Bronze, Silver, Platinum; hạng của SAPP chưa xác nhận." },
+    { "name": "International Career Track (ICT)", "type": "khái niệm định vị SAPP", "definition": "Umbrella outcome gồm 3 lanes: Big 4, MNC Finance, Top MT." },
+    { "name": "Lane A - Big 4", "type": "lane nghề nghiệp", "definition": "Deloitte, EY, KPMG, PwC; Audit/Tax/Advisory; ACCA dùng hằng ngày." },
+    { "name": "Lane B - MNC Finance", "type": "lane nghề nghiệp", "definition": "Vị trí Finance/Accounting tại MNC top-tier (FMCG, Banking, Tech, Pharma, Industrial); ACCA áp dụng trực tiếp." },
+    { "name": "Lane C - Top MT", "type": "lane nghề nghiệp", "definition": "Chương trình Management Trainee FMCG/Pharma như UFLP, P&G Future Leaders, Heineken GP, Mondelez MIBP; ACCA là tín hiệu và rèn tư duy." },
+    { "name": "Full Track / Module Track / Single Subject", "type": "SKU SAPP", "definition": "Gói 13 môn; gói theo 1 level; gói 1 môn lẻ." },
+    { "name": "Mentor đa lanes", "type": "mô hình giảng dạy", "definition": "ACCA holders đang hoặc đã ở Big 4, MNC Finance, MT dẫn dắt học viên; chưa có census." },
+    { "name": "Conceptual Mastery + Case Application", "type": "triết lý đào tạo", "definition": "Hiểu bản chất trước công thức, rồi áp dụng vào case thật từ 3 lanes." }
+  ],
+  "attributes": {
+    "root": [
+      "ACCA là chứng chỉ kế toán - tài chính quốc tế do ACCA Global cấp",
+      "13 môn chia 3 cấp: AK, AS, SP",
+      "Thi trên máy (CBE), điểm đỗ 50/100, 4 kỳ thi/năm với AS và SP",
+      "Affiliate sau 13 môn + EPS; Member sau PER 36 tháng; duy trì CPD",
+      "Công nhận tại 180+ quốc gia (số liệu cần verify)",
+      "Miễn môn theo bằng cấp, do ACCA Global xác nhận"
+    ],
+    "unique": [
+      "Mentor đa lanes (Big 4, MNC Finance, MT alumni) - cần census trước khi claim công khai",
+      "Triết lý Conceptual Mastery + Case Application, 3 tầng học",
+      "Định vị International Career Track 3 lanes thay vì chỉ Big 4 prep",
+      "Hệ sinh thái career-long: ACCA, vị trí ICT, rồi CFA/CMA/CGMA/DipIFR trong SAPP",
+      "Hybrid 4 thành phần: Live, LMS, Question Bank + Mock, Mentor 1-1 (cần xác nhận)"
+    ],
+    "rare": [
+      "ACCA cho Lane C MT: giá trị là tín hiệu credential và tư duy case interview, không phải kỹ năng Finance hằng ngày",
+      "Lộ trình khác nhau theo persona: sinh viên năm 2-3, THPT/năm 1, người đi làm",
+      "Học sinh THPT chưa đủ điều kiện phải qua FIA",
+      "Lệ phí ACCA Global tính bằng bảng Anh, biến động theo tỷ giá",
+      "Lộ trình sau ACCA: CFA, CMA, CGMA, DipIFR, CIA tùy mục tiêu nghề"
+    ]
+  },
+  "audience": [
+    {
+      "segment": "P1 Premium Career Aspirant (sinh viên năm 2-3)",
+      "pains": [
+        "Hoang mang kép: giữa các chứng chỉ (ACCA/CFA/CPA) và giữa các lane nghề (Big 4/MNC/MT)",
+        "Lo chọn sai hướng nghề nghiệp sớm",
+        "Áp lực từ phụ huynh và bạn bè đã bắt đầu học ACCA",
+        "Tiếng Anh chuyên ngành yếu",
+        "Sợ học 3-4 năm rồi bỏ giữa chừng"
+      ],
+      "goals": [
+        "Vào được employer top-tier trong ICT từ năm 3-4 đại học",
+        "Có lộ trình ACCA rõ ràng từ năm 2",
+        "CV nổi bật so với bạn cùng trang lứa"
+      ],
+      "objections": [
+        "Học phí cao hơn thị trường, phụ huynh sẽ thấy đắt",
+        "Tự học BPP/Kaplan có đủ không",
+        "Tiếng Anh chỉ trung bình"
+      ]
+    },
+    {
+      "segment": "P2 Early Strategic (học sinh THPT 11-12 / sinh viên năm 1, kèm phụ huynh)",
+      "pains": [
+        "Phụ huynh lo thị trường lao động top-tier cạnh tranh và sợ con tụt lại",
+        "Học viên mơ hồ về định hướng, bị thúc đẩy bởi phụ huynh, sợ burnout",
+        "Phụ huynh cần justify ROI của học phí cao hơn khoảng 30%"
+      ],
+      "goals": [
+        "Con có lợi thế cạnh tranh sớm khi vào vòng tuyển top-tier",
+        "Con có định hướng nghề rõ ràng từ sớm với nhiều lựa chọn lane"
+      ],
+      "objections": [
+        "Học sớm có hiệu quả không, con có theo nổi không",
+        "Sao đắt hơn các trung tâm khác 30%+",
+        "Sao không học sau khi tốt nghiệp đại học",
+        "Nếu con đổi hướng nghề giữa chừng thì sao"
+      ]
+    },
+    {
+      "segment": "P3 Career Upgrader (đi làm 0-3 năm)",
+      "pains": [
+        "Hối tiếc vì trì hoãn ACCA, cảm giác thua peer đã có ACCA",
+        "Bị mắc kẹt ở vị trí hiện tại, lương đứng yên",
+        "Sợ vừa đi làm vừa học sẽ kiệt sức",
+        "Đã research nhiều (kháng thể marketing)"
+      ],
+      "goals": [
+        "Lên Senior hoặc chuyển sang Big 4, MNC Finance, DN lớn quốc tế trong 12-24 tháng",
+        "Có credential để thương lượng lương"
+      ],
+      "objections": [
+        "Mình đã muộn rồi",
+        "Hành trình 3-4 năm quá dài",
+        "Tự học BPP đã từng bỏ giữa chừng",
+        "Chưa chắc đáng 30% học phí cao hơn đối thủ"
+      ]
+    }
+  ],
+  "intents": [
+    { "intent": "ACCA là gì? Chứng chỉ ACCA do tổ chức nào cấp?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F1", "F2", "F21"], "notes": "Viết đầy đủ ACCA Global / Association of Chartered Certified Accountants lần đầu; không dịch tiếng Việt." },
+    { "intent": "ACCA có bao nhiêu môn, chia mấy cấp độ?", "type": "Grouping", "funnel": "TOFU", "answerWith": ["F3", "F4"], "notes": "3 cấp, 13 môn; AK 3, AS 6, SP 4 (2 Essentials + 2 Options trong 4)." },
+    { "intent": "Các môn ACCA gồm những gì (BT, MA, FA, LW, PM, TX, FR, AA, FM, SBL, SBR, AFM, APM, AAA, ATX)?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F4"], "notes": "Syllabus chi tiết từng môn (Mục 2 v1.0) không có trong repo; chỉ liệt kê mã môn." },
+    { "intent": "Thi ACCA như thế nào: hình thức, kỳ thi, điểm đỗ?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F5", "F6"], "notes": "CBE; AK thi bất kỳ lúc nào; AS/SP 4 kỳ/năm; đỗ 50/100; không giới hạn số lần thi lại." },
+    { "intent": "Điểm đỗ ACCA là bao nhiêu, rớt có được thi lại không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F6"], "notes": "Mỗi lần thi lại phải nộp lệ phí thi mới." },
+    { "intent": "Học ACCA mất bao lâu? Từ đầu đến hết 13 môn mất mấy năm?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F17"], "notes": "Dải 2-5 năm tùy đối tượng; khoảng 3-4 năm cho người học từ đầu." },
+    { "intent": "ACCA có khó không? Tỷ lệ đỗ ACCA là bao nhiêu?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F37", "F38"], "notes": "Chỉ dùng dải ước tính toàn cầu có nhãn chưa verify; không nêu pass rate SAPP; không viết ACCA dễ pass." },
+    { "intent": "Học phí ACCA là bao nhiêu? Học ACCA ở SAPP tốn bao nhiêu tiền?", "type": "Definition", "funnel": "BOFU", "answerWith": ["F14", "F15", "F16"], "notes": "Không công bố học phí SAPP công khai; hướng sang tư vấn. Chỉ có thể nói về lệ phí ACCA Global." },
+    { "intent": "Lệ phí thi và phí hội viên ACCA Global là bao nhiêu?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F11", "F12", "F13"], "notes": "Số 2025 ước tính, biến động theo tỷ giá; hai dải 75-85 và 80-90 triệu mâu thuẫn nhau, phải xác nhận trước khi đăng." },
+    { "intent": "Điều kiện để học ACCA là gì? Học sinh THPT có học được không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F19", "F18", "F20"], "notes": "THPT chưa tốt nghiệp cần FIA; SAPP có FIA chưa xác nhận." },
+    { "intent": "ACCA được miễn môn như thế nào?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F18"], "notes": "Chỉ ACCA Global verify chính thức; tham chiếu exemptions calculator của ACCA Global." },
+    { "intent": "Cần gì để trở thành ACCA Affiliate và ACCA Member? PER và EPS là gì?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F7", "F8", "F9"], "notes": "Pass 13 môn + EPS thành Affiliate; đủ PER 36 tháng thành Member." },
+    { "intent": "CPD của ACCA là gì, sau khi thành Member phải làm gì?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F10", "F11"], "notes": "40 units/năm; phí hội viên hàng năm cần verify." },
+    { "intent": "Học ACCA có cần tiếng Anh giỏi không?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F20"], "notes": "Không cần IELTS 8.0; với Lane C MT, tiếng Anh giao tiếp và case interview cần đầu tư riêng." },
+    { "intent": "Có ACCA thì làm được những vị trí nào, ở Big 4, công ty đa quốc gia hay MT?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F26", "F28", "F40", "F21"], "notes": "3 lanes ICT; không cam kết kết quả; ghi rõ lane là khái niệm của SAPP." },
+    { "intent": "Lương người có ACCA là bao nhiêu (Big 4, MNC, MT)?", "type": "Definition", "funnel": "MOFU", "answerWith": ["F22", "F23", "F24"], "notes": "Tất cả là benchmark ước đoán chưa verify; chỉ dùng dải có nhãn ước tính, không cam kết lương." },
+    { "intent": "Học ACCA có chắc vào được Big 4 hoặc UFLP không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F25", "F40", "F26"], "notes": "Câu trả lời đúng: không đảm bảo; ACCA chỉ tăng cơ hội. Tuyệt đối không hứa vào Big 4 hoặc MT." },
+    { "intent": "ACCA hay CFA: chọn chứng chỉ nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F39"], "notes": "So sánh theo category (technical accounting/audit/finance và investment), không xếp hạng tốt hơn." },
+    { "intent": "ACCA khác CPA (Mỹ) thế nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["acca/12-faq-sales-acca-v1-1.md"], "notes": "Chỉ có một dòng về CPA Mỹ; không có dữ liệu CPA Việt Nam." },
+    { "intent": "ACCA khác CMA và CGMA thế nào?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F39", "acca/13-tone-and-voice-acca-v1-1.md"], "notes": "CGMA là management accounting; CMA/CGMA là bước tiếp theo cho người đi hướng Industry Management Accounting." },
+    { "intent": "Ai nên học ACCA và ai chưa nên học?", "type": "Boolean", "funnel": "MOFU", "answerWith": ["F17", "F19", "F15"], "notes": "Xem identity.audience và notFor; người chỉ muốn pass nhanh hoặc ngân sách là ưu tiên số 1 không phải đối tượng chính." },
+    { "intent": "Lộ trình học ACCA cho sinh viên năm 2-3, học sinh THPT và người đi làm?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F17", "F3", "F4"], "notes": "Mỗi persona có lộ trình riêng (file 2 Mục 7); mốc tuyển dụng Big 4 và MT chưa thống nhất giữa các file." },
+    { "intent": "Vừa đi làm vừa học ACCA có được không?", "type": "How-to", "funnel": "MOFU", "answerWith": ["F33", "F17"], "notes": "Giờ học mỗi tuần không thống nhất giữa các file (8-10 hay 8-12); không đưa con số cụ thể cho đến khi xác nhận." },
+    { "intent": "Tự học ACCA (BPP, Kaplan, YouTube) có đủ không?", "type": "Comparison", "funnel": "MOFU", "answerWith": ["F30", "F29"], "notes": "Tài liệu thừa nhận có người tự học pass; không phủ nhận. Điểm SAPP nhấn là tầng 3 tư duy nghề nghiệp." },
+    { "intent": "SAPP khác gì các trung tâm ACCA khác (FTMS, Smart Train, tutoring 1-1)?", "type": "Comparison", "funnel": "BOFU", "answerWith": ["F31", "F32", "F26"], "notes": "Nội dung nội bộ; không so sánh kiểu tốt hơn, không nêu học phí đối thủ." },
+    { "intent": "Chương trình ACCA Mastery của SAPP gồm những gì, có những gói nào?", "type": "Definition", "funnel": "BOFU", "answerWith": ["F14", "F31", "F32"], "notes": "3 SKU; mô hình Hybrid 4 thành phần (cần xác nhận)." },
+    { "intent": "SAPP có trả góp, bảo lưu, hoàn tiền, học lại khi rớt môn không?", "type": "Boolean", "funnel": "BOFU", "answerWith": ["F35", "F36"], "notes": "Chỉ có khung đề xuất, chưa duyệt; không cam kết refund hoặc học lại miễn phí trên nội dung công khai." },
+    { "intent": "Sau khi học xong ACCA nên học chứng chỉ gì tiếp theo?", "type": "Grouping", "funnel": "MOFU", "answerWith": ["F39"], "notes": "Chỉ nhắc CFA/CMA/CGMA như bước tiếp theo tự nhiên, không cross-sell khuyến mãi." },
+    { "intent": "ICT (International Career Track) và Lane A, B, C là gì?", "type": "Definition", "funnel": "TOFU", "answerWith": ["F26", "F27", "F28", "F40"], "notes": "Thuật ngữ nội bộ của SAPP; giải thích khi xuất hiện lần đầu." }
+  ],
+  "comparisons": [
+    {
+      "vs": "CFA",
+      "axes": [
+        { "axis": "Trọng tâm nghề", "thisProduct": "Technical accounting, audit, Finance; mở 3 lanes ICT", "other": "Investment và asset management" },
+        { "axis": "Bước tiếp theo trong hệ sinh thái SAPP", "thisProduct": "Nền tảng kế-tài chính", "other": "Alumni ACCA đi investment/asset management có thể học CFA" }
+      ],
+      "stance": "Khác category, không xếp hạng. Cấm viết ACCA tốt hơn CFA. Khuyến nghị học tuần tự (ACCA trước), không học song song hai chứng chỉ cùng lúc.",
+      "quote": "ACCA: technical accounting + audit + Finance (mở 3 lanes ICT). CFA: investment + asset management.",
+      "source": "acca/12-faq-sales-acca-v1-1.md"
+    },
+    {
+      "vs": "CPA (Mỹ)",
+      "axes": [
+        { "axis": "Phạm vi", "thisProduct": "Technical accounting + audit + Finance quốc tế", "other": "US-focused practice" }
+      ],
+      "stance": "Khác category. Không viết học ACCA dễ hơn CPA. Chưa có dữ liệu so sánh CPA Việt Nam hay ICAEW.",
+      "quote": "CPA Mỹ: US-focused practice.",
+      "source": "acca/12-faq-sales-acca-v1-1.md"
+    },
+    {
+      "vs": "CGMA",
+      "axes": [
+        { "axis": "Trọng tâm", "thisProduct": "Technical accounting credential mở 3 lanes ICT", "other": "Management accounting" }
+      ],
+      "stance": "Được phép giải thích khác biệt category; CGMA là bước tiếp theo cho alumni Lane B/C, không cross-sell khuyến mãi.",
+      "quote": "ACCA là technical accounting credential mở 3 lanes ICT, CFA là investment focus, CGMA là management accounting",
+      "source": "acca/13-tone-and-voice-acca-v1-1.md"
+    },
+    {
+      "vs": "CMA",
+      "axes": [
+        { "axis": "Vai trò sau ACCA", "thisProduct": "Chứng chỉ nền và cửa vào ICT", "other": "Industry Management Accounting / Business Partner (cùng CGMA)" }
+      ],
+      "stance": "Tài liệu chỉ có 1 dòng về CMA như bước tiếp theo; thiếu dữ liệu so sánh chi tiết.",
+      "quote": "Industry Management Accounting / Business Partner (từ Lane B/C) → CMA hoặc CGMA",
+      "source": "acca/12-faq-sales-acca-v1-1.md"
+    },
+    {
+      "vs": "Trung tâm ACCA premium (FTMS, Smart Train)",
+      "axes": [
+        { "axis": "Thâm niên thị trường", "thisProduct": "Chưa có số năm SAPP đào tạo ACCA", "other": "15-25+ năm trong thị trường ACCA Việt Nam (theo tài liệu)" },
+        { "axis": "Học phí", "thisProduct": "Cao hơn trung bình khoảng 30% (nội bộ)", "other": "Chưa có số liệu đối thủ" }
+      ],
+      "stance": "Nội bộ, không dùng công khai. Cấm so sánh trực tiếp kiểu tốt hơn, cấm nêu học phí đối thủ bằng số, cấm nói xấu đối thủ.",
+      "quote": "Thâm niên thương hiệu: 15-25+ năm trong thị trường ACCA Việt Nam.",
+      "source": "acca/4-product-differentiation-acca-v1-1.md"
+    }
+  ],
+  "messaging": {
+    "positioning": "ACCA Mastery là chương trình full-track ACCA cao cấp của SAPP, do mentor đa lanes (Big 4, MNC Finance, MT alumni) dẫn dắt, đào tạo chuyên gia tài chính thực chiến (không chỉ ACCA holder) và là cửa vào hệ sinh thái nghề nghiệp dài hạn gồm International Career Track rồi CFA/CMA/CGMA. Tuyên bố trong tài liệu rằng SAPP là trung tâm ACCA duy nhất tại Việt Nam định vị ICT 3 lanes chưa được kiểm chứng.",
+    "tagline": "Advance your career",
+    "pillars": [
+      { "name": "Mentor-led 3 lanes", "summary": "Người dạy là ACCA holders đang/đã ở Big 4, MNC Finance và alumni Top MT, không phải lecturer thuần học thuật. Chỉ dùng công khai khi mentor pool thực sự đủ 3 lanes." },
+      { "name": "Conceptual Mastery", "summary": "Pass exam là byproduct của hiểu sâu; 3 tầng học: hiểu kiến thức, luyện kỹ năng, tư duy nghề nghiệp." },
+      { "name": "Hệ sinh thái 3 lanes career-long", "summary": "ACCA là cửa vào, không phải đích đến: ACCA, vị trí ICT, rồi CFA/CMA/CGMA trong SAPP." },
+      { "name": "Direction & Clarity", "summary": "Roadmap rõ ràng giữa rừng chứng chỉ và rừng lựa chọn nghề (Big 4, MNC Finance, MT)." }
+    ],
+    "proofPoints": [
+      {
+        "point": "ACCA là chứng chỉ kế-tài chính quốc tế, công nhận tại 180+ quốc gia (mức tin cậy A trong tài liệu, nguồn ACCA Global, cần verify định kỳ)",
+        "quote": "ACCA — chứng chỉ kế-tài chính quốc tế lâu đời nhất, công nhận tại 180+ quốc gia",
+        "source": "acca/8-messaging-framework-acca-v1-1.md"
+      },
+      {
+        "point": "Triết lý đào tạo Conceptual Mastery + Case Application, 3 tầng học (mức tin cậy A, dùng được công khai)",
+        "quote": "Pass exam là byproduct của hiểu sâu — không phải đích đến.",
+        "source": "acca/2-product-curriculum-acca-v1-1.md"
+      },
+      {
+        "point": "Hơn 7.000 doanh nghiệp toàn cầu ưu tiên ACCA trong tuyển dụng (số liệu của ACCA Global, cần verify)",
+        "quote": "Được công nhận tại 180+ quốc gia và được 7.000+ doanh nghiệp toàn cầu (bao gồm Big 4 + hầu hết MNC top-tier + MT employers) ưu tiên trong tuyển dụng.",
+        "source": "acca/12-faq-sales-acca-v1-1.md"
+      }
+    ]
+  },
+  "voice": {
+    "do": [
+      "Chia hai lớp voice: Outer (brand-facing: aspirational, nhiều chữ tiếng Anh, tagline Advance your career) và Inner (content-facing: mentor ấm, tiếng Việt, xưng Bạn)",
+      "Viết như đàn anh đã đi qua chính hành trình, có câu chuyện cá nhân và câu hỏi mở",
+      "Cụ thể, có nguồn khi nêu số liệu (ví dụ Theo data SAPP Q1/2026); thừa nhận điểm yếu thẳng thắn",
+      "Dùng chương trình, lộ trình, ACCA Mastery; xưng Chú/Cô với phụ huynh, Bạn với học viên",
+      "Giữ nguyên thuật ngữ tiếng Anh: ACCA, Big 4, IFRS, PER, EPS, MT, UFLP, MNC, Affiliate/Member",
+      "Giải thích Conceptual Mastery, 3 tầng học, ICT khi xuất hiện lần đầu"
+    ],
+    "dont": [
+      "Không gọi là khóa học ACCA",
+      "Không mix Outer và Inner voice trong cùng một câu",
+      "Không dịch tagline thành Tiến xa sự nghiệp / Nâng tầm sự nghiệp",
+      "Không xưng bạn với phụ huynh; không xưng anh/em với học viên",
+      "Không dùng sáo rỗng (đội ngũ tận tâm, chất lượng hàng đầu, lộ trình tối ưu)",
+      "Không tạo urgency giả, không FOMO, không quảng cáo discount công khai",
+      "Không nói ACCA chỉ để vào Big 4; không nói xấu hay so sánh kiểu tốt hơn với FTMS, Smart Train"
+    ],
+    "notes": "Brand personality: Mentor, Trustworthy, Warm, Pragmatic. Outer Voice dùng cho hero, ads, brochure; Inner Voice dùng cho bài viết, email, sales, CX. Với blog SEO dùng Inner Voice. Tài liệu đang chờ Hải sign-off nên nên coi quy tắc xưng hô và từ cấm là bản nháp v1.1."
+  },
+  "compliance": {
+    "mustSay": [
+      "Viết đầy đủ ACCA Global hoặc ACCA — Association of Chartered Certified Accountants khi giới thiệu lần đầu",
+      "Với số liệu: ghi nguồn và thời điểm (ví dụ Theo data SAPP Q1/2026; pass rate ACCA Global môn X kỳ tháng Y); khi chưa có data thì dùng framing định tính",
+      "Với Lane C MT: ACCA tăng cơ hội nhưng không đảm bảo, tỷ lệ nhận vào MT dưới 1%",
+      "Tư vấn học phí qua liên hệ tư vấn (không công bố giá)"
+    ],
+    "mustNotSay": [
+      "Chắc chắn vào Big 4 hoặc MT; đảm bảo Big 4/MT placement",
+      "Đảm bảo pass 100%, ACCA dễ pass, chỉ cần học vài tháng",
+      "Cam kết mức lương cụ thể (ví dụ ACCA → MT lương 25tr)",
+      "Số liệu pass rate cụ thể của SAPP khi chưa có nguồn verify",
+      "Học phí công khai, giảm giá, ưu đãi, đếm ngược, chỉ còn X slot",
+      "ACCA tốt hơn CFA, học ACCA dễ hơn CPA, SAPP tốt hơn FTMS/Smart Train",
+      "Học phí hay số liệu cụ thể của đối thủ",
+      "Hứa hoàn tiền 100% hoặc học lại miễn phí khi chưa có chính sách chính thức",
+      "Tên alumni cụ thể, ảnh học viên/phụ huynh khi chưa có consent",
+      "Logo ACCA Global, logo Big 4, logo MNC/MT trong creative ngoài brand guideline (chỉ dùng tên chữ)",
+      "Claim mentor đa lanes khi pool chủ yếu Big 4; claim hợp tác hay Approved Employer với MNC/MT cụ thể khi chưa có thỏa thuận"
+    ],
+    "disclaimers": [
+      "Lệ phí ACCA Global tính bằng bảng Anh, biến động theo tỷ giá và thay đổi hằng năm; cần xem accaglobal.com",
+      "Miễn môn do ACCA Global xác nhận chính thức",
+      "Lương, tỷ lệ nhận vào MT là ước tính tham khảo, không phải cam kết",
+      "ICT 3 lanes là định vị của SAPP, không phải thuật ngữ của ACCA Global"
+    ],
+    "rules": [
+      {
+        "rule": "Không hứa hẹn kết quả: không viết chắc chắn vào Big 4/MT, đảm bảo pass 100%, cam kết lương.",
+        "quote": "KHÔNG dùng: “chắc chắn vào Big 4 / MT”, “đảm bảo pass 100%”, “cam kết lương X triệu”",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Không promise ACCA dẫn tới UFLP hoặc lương MT cao; frame ACCA là tín hiệu và rèn luyện, không guarantee.",
+        "quote": "KHÔNG bao giờ promise “ACCA → vào UFLP” hoặc “ACCA → MT salary 25tr+”",
+        "source": "acca/5-product-pricing-acca-v1-1.md"
+      },
+      {
+        "rule": "Không truyền thông học phí công khai.",
+        "quote": "KHÔNG truyền thông học phí công khai",
+        "source": "acca/8-messaging-framework-acca-v1-1.md"
+      },
+      {
+        "rule": "Không giảm giá ngoài chính sách để chốt deal.",
+        "quote": "Không giảm giá ngoài chính sách để chốt deal.",
+        "source": "acca/5-product-pricing-acca-v1-1.md"
+      },
+      {
+        "rule": "Không tạo urgency giả.",
+        "quote": "Đăng ký ngay kẻo hết / Chỉ còn X slot",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Chỉ dùng số liệu đã verify và có nguồn.",
+        "quote": "Chỉ sử dụng số liệu đã verify nội bộ + có nguồn rõ ràng.",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Không so sánh ACCA hơn kém với chứng chỉ khác.",
+        "quote": "KHÔNG được: “ACCA tốt hơn CFA” / “Học ACCA dễ hơn CPA” — sai positioning + sai compliance.",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Không nói xấu đối thủ; chỉ định vị dựa trên sự thật kiểm chứng được.",
+        "quote": "Không nói xấu đối thủ — chỉ định vị dựa trên sự thật kiểm chứng được.",
+        "source": "acca/4-product-differentiation-acca-v1-1.md"
+      },
+      {
+        "rule": "Không gọi sản phẩm là khóa học.",
+        "quote": "KHÔNG gọi là “khóa học”",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Không dịch tagline.",
+        "quote": "Không dịch tagline thành “Tiến xa sự nghiệp” / “Nâng tầm sự nghiệp” — phá tính nhất quán brand.",
+        "source": "acca/1-product-overview-acca-v1-1.md"
+      },
+      {
+        "rule": "Không dùng logo MNC/MT trong creative; chỉ dùng tên chữ.",
+        "quote": "KHÔNG được: Logo Unilever / P&G / Samsung / HSBC trong creative (trademark). Chỉ dùng tên chữ.",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Không public hợp tác hay Approved Employer với MNC/MT cụ thể khi chưa có thỏa thuận.",
+        "quote": "KHÔNG public hợp tác / Approved Employer status với specific MNC/MT employer nếu chưa có agreement chính thức.",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      },
+      {
+        "rule": "Logo ACCA Approved Learning Partner chỉ dùng theo ACCA Brand Guideline.",
+        "quote": "chỉ dùng theo ACCA Brand Guideline chính thức.",
+        "source": "acca/13-tone-and-voice-acca-v1-1.md"
+      }
+    ]
+  },
+  "visual": {
+    "palette": [],
+    "style": "",
+    "imagery": [],
+    "avoid": [],
+    "typography": "",
+    "source": ""
+  },
+  "related": [
+    { "product": "CFA", "relation": "Bước tiếp theo cho alumni ACCA đi hướng investment/asset management" },
+    { "product": "CMA", "relation": "Bước tiếp theo cho alumni ACCA đi hướng Industry Management Accounting/Business Partner (Lane B/C)" },
+    { "product": "CGMA", "relation": "Bước tiếp theo cho alumni ACCA đi hướng management accounting, strategic management (Lane B/C)" },
+    { "product": "IFRS", "relation": "DipIFR được nhắc như bước tiếp theo cho alumni Lane A muốn đi sâu IFRS Reporting" }
+  ],
+  "docIndex": [
+    { "file": "acca/1-product-overview-acca-v1-1.md", "docType": "Product overview (cửa ngõ)", "covers": ["tên sản phẩm, tagline", "positioning statement", "uy tín ACCA Global", "ICT/Lane A-B-C", "ICP tóm tắt", "vai trò chiến lược"], "useFor": ["research", "writer", "fact_check"] },
+    { "file": "acca/2-product-curriculum-acca-v1-1.md", "docType": "Curriculum / spec chương trình", "covers": ["13 môn 3 cấp", "điều kiện Membership, PER", "triết lý 3 tầng học", "lộ trình theo persona"], "useFor": ["research", "writer", "fact_check", "content_gap"] },
+    { "file": "acca/3-product-outcomes-acca-v1-1.md", "docType": "Outcomes", "covers": ["kỹ năng đầu ra", "outcome theo persona x lane", "pass rate", "CPD", "alumni network"], "useFor": ["research", "fact_check", "content_gap"] },
+    { "file": "acca/4-product-differentiation-acca-v1-1.md", "docType": "Competitive / khác biệt", "covers": ["3 nhóm đối thủ", "điểm yếu SAPP", "3 lợi thế cốt lõi", "khi nào SAPP không phù hợp"], "useFor": ["competitor", "content_gap", "writer"] },
+    { "file": "acca/5-product-pricing-acca-v1-1.md", "docType": "Pricing / ROI", "covers": ["lệ phí ACCA Global", "3 SKU", "payment plan", "khung bảo hành/hoàn tiền", "salary benchmark, ROI"], "useFor": ["fact_check", "research", "seo_qa"] },
+    { "file": "acca/6-icp-profile-acca-v1-1.md", "docType": "ICP (3 persona)", "covers": ["P1, P2 + phụ huynh, P3", "pain, friction, kênh, trigger"], "useFor": ["research", "content_gap", "writer"] },
+    { "file": "acca/7-customer-journey-acca-v1-1.md", "docType": "Customer journey + Operating DNA", "covers": ["5 giai đoạn tâm lý", "commitment ladder", "operating actions", "metrics"], "useFor": ["content_gap", "research"] },
+    { "file": "acca/8-messaging-framework-acca-v1-1.md", "docType": "Messaging", "covers": ["core message", "4 pillars", "proof point library", "guard rails 3 lớp"], "useFor": ["writer", "seo_qa", "fact_check"] },
+    { "file": "acca/9-content-pillars-acca-v1-1.md", "docType": "Content pillars", "covers": ["5 trụ nội dung", "ma trận trụ x funnel x kênh", "cân bằng 60/20/20 theo lane"], "useFor": ["content_gap", "research", "writer"] },
+    { "file": "acca/10-sales-script-framework-acca-v1-1.md", "docType": "Sales script", "covers": ["diagnostic-first", "lane discipline", "red flag", "guard rails pháp lý"], "useFor": ["research", "seo_qa"] },
+    { "file": "acca/11-objection-library-acca-v1-1.md", "docType": "Objection library", "covers": ["objection giá, thời gian, tự học, đối thủ, phụ huynh, lane"], "useFor": ["content_gap", "writer"] },
+    { "file": "acca/12-faq-sales-acca-v1-1.md", "docType": "FAQ", "covers": ["quy chế ACCA", "curriculum và thi", "SKU, giá, thanh toán", "lương, MT accept rate", "so sánh chứng chỉ"], "useFor": ["research", "fact_check", "writer", "content_gap"] },
+    { "file": "acca/13-tone-and-voice-acca-v1-1.md", "docType": "Tone & voice", "covers": ["Outer/Inner voice", "xưng hô", "từ cấm / nên dùng", "guard rails", "lưu ý khi viết về ACCA"], "useFor": ["writer", "seo_qa", "image"] },
+    { "file": "acca/sapp-acca-icp-final-2025.md", "docType": "Báo cáo ICP 2025 (7 nhóm), phiên bản cũ", "covers": ["7 nhóm ICP sinh viên năm 1-4, nhắm tầm cao, mới đi làm, đình trệ", "cơ hội nghề ngoài Big 4", "thời điểm vàng chuyển đổi"], "useFor": ["research", "content_gap"] },
+    { "file": "_shared/quy-chuan-hinh-anh.md", "docType": "Quy chuẩn kỹ thuật ảnh website SAPP (dùng chung)", "covers": ["kích thước, định dạng, dung lượng, cách đặt tên ảnh theo loại"], "useFor": ["image", "seo_qa"] }
+  ],
+  "gaps": [
+    "Chưa có: học phí niêm yết 3 SKU SAPP (Full Track, Module Track, Single Subject), mức ưu đãi Early Bird/Alumni/Group và khả năng cộng dồn (toàn bộ ghi CẦN BỔ SUNG).",
+    "Chưa có: pass rate của SAPP theo môn/level/kỳ, tổng số học viên ACCA đã đào tạo, số năm SAPP đào tạo ACCA, số alumni ICT theo từng lane, tỷ lệ chuyển đổi sang CFA/CMA/CGMA. Tài liệu xác nhận 6 proof point mức C chưa dùng được.",
+    "Chưa có: census mentor theo 3 lanes. Tài liệu tự cảnh báo nếu pool khoảng 95% Big 4 thì claim mentor đa lanes là rỗng; không dùng claim này công khai khi chưa xác nhận.",
+    "Chưa có: hạng Approved Learning Partner của SAPP (Bronze/Silver/Platinum); SAPP có FIA không; quy mô cohort; lịch khai giảng cụ thể; địa điểm lớp offline (chỉ ghi HN/TPHCM cần xác nhận); số buổi mentor 1-1; cấu trúc Mock Exam thực tế; Career Service (CV review, mock interview) có hay không.",
+    "Chính sách bảo lưu, hoàn tiền, bảo hành học lại mới là khung đề xuất chờ Hải/Legal/Finance xác nhận; không dùng làm cam kết.",
+    "Mâu thuẫn: tổng lệ phí ACCA Global là 75-85 triệu (file 5, mục 1) so với dải 80-90 triệu (file 5, mục 1 lưu ý và FAQ D5); FAQ D5 cũng ghi Exam Fees 13 môn khoảng 2.000+ bảng. Bảng phí chi tiết theo level trong file 5 bị lộn do PDF, không đọc chắc được từng dòng.",
+    "Mâu thuẫn: thời lượng học mỗi tuần ghi 8-12 giờ (FAQ F3.2, Obj 3.1) và 8-10 giờ (Obj 3.2); thời gian học P1 ghi 3-4 năm nhưng bảng lộ trình ghi khoảng 3,5 năm; mùa tuyển MT ghi Jul-Aug + Jan-Feb (file 6, 9) nhưng Aug-Sep trong file 2, 7; PER ghi 9 Performance Objectives (file 2) và 9 trong 16 (FAQ A5).",
+    "Tài liệu có dấu hiệu cũ: số liệu ACCA Global (7.000+ employer, 180+ quốc gia, 800.000+ thành viên, lệ phí £89/£123/£246) là dữ liệu 2025 và yêu cầu verify 6 tháng/lần hoặc mỗi năm; hôm nay là 12/2026 và tất cả bản v1.1 (06/2026) còn ghi chờ Hải sign-off. Học phí ACCA Global, syllabus SBL/SBR, pass rate toàn cầu chưa cập nhật 2026.",
+    "Benchmark lương ba lane (15-18, 16-22, 22-30 triệu), tỷ lệ nhận vào MT (<1%), khả năng vào Big 4 (30-50%) và các số khác như giảm 70% nguy cơ bỏ giữa chừng, 30-40% P3 bỏ trong 6 tháng, ưu tiên hơn 70% ứng viên đều là ước tính của tác giả tài liệu (ghi CẦN VERIFY), không có nguồn; không dùng làm số liệu công khai.",
+    "Cảnh báo claim chưa kiểm chứng: SAPP là trung tâm ACCA duy nhất tại Việt Nam định vị ICT 3 lanes; FTMS/Smart Train chủ yếu position Big 4 prep; các case alumni cụ thể trong Obj 7.2 (Senior Deloitte 24 tuổi, Manager Unilever 26 tuổi) chưa có consent hay nguồn.",
+    "Mâu thuẫn phiên bản: sapp-acca-icp-final-2025 chia 7 nhóm ICP (sinh viên năm 1-4, nhắm tầm cao, mới đi làm, đình trệ) và liệt kê ngân hàng trong nước, startup, đi nước ngoài là cơ hội ACCA, trong khi bản v1.1 dùng 3 persona và 3 lanes, loại Banking MT trong nước và Retail MNC ra khỏi phạm vi ICT. Cần Hải chốt bản nào là chuẩn; v1.1 mới hơn nên được ưu tiên.",
+    "Chưa có: syllabus chi tiết từng môn, quy chế thi, hồ sơ đăng ký và danh sách trường miễn môn (Mục 2-6 của bản v1.0 'giữ nguyên' nhưng không được đưa vào repo); phí thi ACCA Global theo từng level (bảng lộn do PDF).",
+    "Chưa có: so sánh chi tiết với CPA (chỉ một dòng CPA Mỹ, không có CPA Việt Nam), CMA, ICAEW; nội dung content-pillars có nhắc ICAEW nhưng không có dữ liệu.",
+    "Chưa có nhận diện hình ảnh ACCA (palette, font, moodboard, design system); visual để trống. Chỉ có gợi ý Outer Voice trong file 13 (cảnh văn phòng Big 4, MNC Finance, khoảnh khắc MT graduate, phong cách như Apple/McKinsey) nhưng đó là mô tả tone chứ không phải nhận diện. File _shared/quy-chuan-hinh-anh.md chỉ là quy chuẩn kỹ thuật (kích thước, định dạng, dung lượng, tên file) và áp dụng được cho mọi sản phẩm.",
+    "Văn bản nguồn là PDF nên nhiều bảng bị lộn thứ tự (ví dụ bảng lương lane ở file 3, bảng phí ở file 5, bảng proof point ở file 8); các fact lấy từ bảng đã chọn dòng văn xuôi sạch hơn trong FAQ để tránh sai."
+  ]
+}
