@@ -37,7 +37,7 @@ export default async function Dashboard() {
         <div className="flex flex-wrap items-center gap-1 text-sm">
           {FLOW.map((s, i) => (
             <span key={s} className="flex items-center gap-1">
-              <span className="rounded bg-indigo-600 px-3 py-1 text-white">{FLOW_LABEL[s]}</span>
+              <span className="rounded bg-primary px-3 py-1 text-primary-foreground">{FLOW_LABEL[s]}</span>
               {i < FLOW.length - 1 && <span>→</span>}
             </span>
           ))}
@@ -45,7 +45,7 @@ export default async function Dashboard() {
           <span className="rounded bg-emerald-600 px-3 py-1 text-white">Measurement</span>
           <span>↺ Research</span>
         </div>
-        <p className="mt-1 text-xs text-slate-500">Observe → Research → Reason → Execute → Measure → Learn → Repeat. SEO QA có quyền reject, quay lại Writer (tối đa 3 vòng).</p>
+        <p className="mt-1 text-xs text-muted-foreground">Observe → Research → Reason → Execute → Measure → Learn → Repeat. SEO QA có quyền reject, quay lại Writer (tối đa 3 vòng).</p>
       </section>
 
       <section>
@@ -59,10 +59,10 @@ export default async function Dashboard() {
           {AGENTS.map((a) => {
             const j = lastByAgent[a];
             return (
-              <div key={a} className="rounded border bg-white p-3">
+              <div key={a} className="rounded-xl border bg-card p-3 shadow-sm">
                 <div className="flex items-center justify-between"><b className="text-sm">{AGENT_LABEL[a]}</b>{j && <Badge s={j.status} />}</div>
-                <p className="mt-1 text-xs text-slate-600">{AGENT_DESC[a]}</p>
-                {j?.error && <p className="mt-1 text-xs text-red-600">{j.error.slice(0, 120)}</p>}
+                <p className="mt-1 text-xs text-muted-foreground">{AGENT_DESC[a]}</p>
+                {j?.error && <p className="mt-1 text-xs text-destructive">{j.error.slice(0, 120)}</p>}
               </div>
             );
           })}
@@ -71,17 +71,17 @@ export default async function Dashboard() {
 
       <section>
         <h2 className="mb-2 font-semibold">Chủ đề</h2>
-        <table className="w-full rounded border bg-white text-left text-sm">
-          <thead className="border-b text-xs uppercase text-slate-500"><tr><th className="p-2">Từ khoá</th><th>Giai đoạn</th><th>Trạng thái</th><th>Vòng QA</th><th>URL</th></tr></thead>
+        <table className="w-full rounded-lg border bg-card text-left text-sm">
+          <thead className="border-b text-xs font-medium text-muted-foreground"><tr><th className="p-2">Từ khoá</th><th>Giai đoạn</th><th>Trạng thái</th><th>Vòng QA</th><th>URL</th></tr></thead>
           <tbody>
             {topics.map((t: any) => (
               <tr key={t._id} className="border-b">
-                <td className="p-2"><Link className="text-indigo-700 hover:underline" href={`/topics/${t._id}`}>{t.keyword}</Link></td>
+                <td className="p-2"><Link className="text-primary hover:underline" href={`/topics/${t._id}`}>{t.keyword}</Link></td>
                 <td>{t.stage}</td><td><Badge s={t.status} /></td><td>{t.qaRound}</td>
                 <td className="max-w-60 truncate">{t.publishedUrl}</td>
               </tr>
             ))}
-            {!topics.length && <tr><td colSpan={5} className="p-4 text-center text-slate-400">Chưa có chủ đề nào</td></tr>}
+            {!topics.length && <tr><td colSpan={5} className="p-4 text-center text-muted-foreground">Chưa có chủ đề nào</td></tr>}
           </tbody>
         </table>
       </section>
@@ -90,10 +90,10 @@ export default async function Dashboard() {
         <h2 className="mb-2 font-semibold">Job gần đây (worker: <code>npm run worker</code>)</h2>
         <div className="space-y-2">
           {jobs.map((j: any) => (
-            <details key={j._id} className="rounded border bg-white p-2 text-sm">
-              <summary className="flex cursor-pointer items-center gap-2"><Badge s={j.status} /><b>{j.agent}</b><span className="text-xs text-slate-500">{new Date(j.createdAt).toLocaleString("vi-VN")}</span>
-                {j.error && <span className="truncate text-xs text-red-600">{j.error}</span>}</summary>
-              <pre className="mt-2 max-h-48 overflow-auto whitespace-pre-wrap text-xs text-slate-700">{(j.log || []).join("\n") || "(chưa có log)"}</pre>
+            <details key={j._id} className="rounded-xl border bg-card p-2 shadow-sm text-sm">
+              <summary className="flex cursor-pointer items-center gap-2"><Badge s={j.status} /><b>{j.agent}</b><span className="text-xs text-muted-foreground">{new Date(j.createdAt).toLocaleString("vi-VN")}</span>
+                {j.error && <span className="truncate text-xs text-destructive">{j.error}</span>}</summary>
+              <pre className="mt-2 max-h-48 overflow-auto whitespace-pre-wrap text-xs text-foreground/80">{(j.log || []).join("\n") || "(chưa có log)"}</pre>
               {["failed", "needs_human"].includes(j.status) && <ActionButton url="/api/misc" body={{ action: "retry", id: j._id }}>Chạy lại</ActionButton>}
             </details>
           ))}

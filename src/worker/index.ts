@@ -11,12 +11,14 @@ import { measure } from "./agents/measurement";
 import { postAudit, postAuditApply } from "./agents/postAudit";
 import { enrichDraft } from "./agents/enrich";
 import { syncSearchData } from "./agents/searchSync";
+import { orchestrateFinal, orchestratePlan, sweepRuns } from "./agents/orchestrator";
 
 const handlers: Record<string, (c: Ctx) => Promise<void>> = {
   research, competitor, content_gap: contentGap, fact_check: factCheck, writer, seo_qa: seoQa,
   publish, audit: auditPropose, audit_apply: auditApply, audit_rollback: auditRollback, measurement: measure,
   // post_audit có chủ đề = làm giàu bài vừa qua QA; không có chủ đề = audit bài đã đăng theo URL/GSC
   gsc_sync: syncSearchData,
+  orchestrate_plan: orchestratePlan, orchestrate_final: orchestrateFinal,
   post_audit: (c) => (c.topic ? enrichDraft(c) : postAudit(c)), post_audit_apply: postAuditApply,
 };
 
@@ -53,7 +55,10 @@ async function runJob(job: any) {
 }
 
 async function claim() {
-  return Job.findOneAndUpdate({ status: "queued" }, { status: "running", startedAt: new Date() }, { sort: { createdAt: 1 }, new: true });
+  // việc "áp dụng" đã được người duyệt (ngắn, ghi vào WordPress) đi trước các việc phân tích dài đang xếp hàng
+  const take = (f: any) => Job.findOneAndUpdate({ status: "queued", ...f }, { status: "running", startedAt: new Date() }, { sort: { createdAt: 1 }, new: true });
+  // việc điều phối (lập kế hoạch/tổng hợp) rất ngắn: đi trước để chat phản hồi nhanh
+  return (await take({ agent: { $in: ["orchestrate_plan", "orchestrate_final"] } })) ?? (await take({ agent: { $in: ["audit_apply", "post_audit_apply", "audit_rollback", "wp_rollback"] } })) ?? (await take({}));
 }
 
 async function sweepMeasurements() {
@@ -73,7 +78,9 @@ async function main() {
   await Job.updateMany({ status: "running" }, { status: "queued" });
   console.log("Worker sẵn sàng. Đang chờ job…");
   let lastSweep = 0;
+  let lastRuns = 0;
   for (;;) {
+    if (Date.now() - lastRuns > 3000) { lastRuns = Date.now(); await sweepRuns().catch(console.error); }
     if (Date.now() - lastSweep > 10 * 60_000) { lastSweep = Date.now(); await sweepMeasurements().catch(console.error); }
     const job = await claim();
     if (!job) { await sleep(2000); continue; }

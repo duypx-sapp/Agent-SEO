@@ -218,7 +218,9 @@ export async function postAuditApply(ctx: Ctx) {
       await PostAudit.updateOne({ _id: d._id }, { status: "applied", changeLogId: change._id, error: r.failed.length ? `Chưa chèn được: ${r.failed.map((f) => f.afterHeading).join(", ")}` : "" });
     } catch (e: any) {
       log(`✗ lỗi khi cập nhật ${d.url}: ${e.message}`);
-      await PostAudit.updateOne({ _id: d._id }, { status: "failed", error: e.message });
+      // chưa có phiên /seo-worker / hết hạn chờ: giữ "approved" để bấm Thực hiện lại, không đánh failed
+      const transient = /quá thời gian chờ|chưa có phiên|timeout/i.test(String(e.message));
+      await PostAudit.updateOne({ _id: d._id }, transient ? { error: "Chưa áp dụng được: chưa có phiên Chrome (/seo-worker). Mở phiên rồi bấm Thực hiện lại." } : { status: "failed", error: e.message });
     }
   }
 }

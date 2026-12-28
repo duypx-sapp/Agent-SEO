@@ -3,6 +3,7 @@ import { matchGa4, pickSyncTargets } from "@/lib/searchSync";
 import { readGscPages, readGscQueries } from "../drivers/gsc";
 import { readGa4Pages } from "../drivers/ga4";
 import { NeedsHuman } from "@/lib/errors";
+import { categoryOf, inCategory, pathPrefixOf } from "@/lib/categories";
 import type { Ctx } from "./common";
 
 /**
@@ -11,16 +12,23 @@ import type { Ctx } from "./common";
  * GSC lỗi → job lỗi (không có dữ liệu thì Audit vô nghĩa). GA4 lỗi → chỉ cảnh báo, vẫn giữ dữ liệu GSC.
  */
 export async function syncSearchData(ctx: Ctx) {
-  const { project, log } = ctx;
+  const { project, log, job } = ctx;
   const months = 3;
+  // Chuyên mục blog (CMA, CFA…) hoặc trống = tất cả: chỉ đọc và cập nhật các trang thuộc chuyên mục đó.
+  const category = String(job.input?.category ?? "");
+  const prefix = pathPrefixOf(category);
+  const catLabel = categoryOf(category)?.label;
   const minImpr = Number(process.env.POST_AUDIT_MIN_IMPRESSIONS ?? 50) || 50;
   const maxPages = Math.max(1, Number(process.env.GSC_SYNC_MAX_PAGES ?? 20) || 20);
   const host = (() => { try { return new URL(process.env.WP_URL || "").hostname; } catch { return undefined; } })();
   const now = new Date();
 
+  log(prefix ? `Chuyên mục ${catLabel}: chỉ đọc trang có đường dẫn ${prefix}` : "Tất cả chuyên mục");
   log(`Đọc danh sách trang từ Search Console (${months} tháng)…`);
-  const pages = await readGscPages(log, months, 500);
-  if (!pages.length) throw new Error("Search Console không trả về trang nào: kiểm tra GSC_PROPERTY và việc đăng nhập Chrome");
+  const allPages = await readGscPages(log, months, 500, prefix);
+  const pages = allPages.filter((r) => inCategory(r.url, category)); // lọc lại phòng khi bộ lọc của GSC không áp dụng
+  if (pages.length < allPages.length) log(`Bỏ ${allPages.length - pages.length} trang ngoài chuyên mục`);
+  if (!pages.length) throw new Error(prefix ? `Search Console không có trang nào thuộc chuyên mục ${catLabel} (${prefix}): kiểm tra đường dẫn chuyên mục và GSC_PROPERTY` : "Search Console không trả về trang nào: kiểm tra GSC_PROPERTY và việc đăng nhập Chrome");
   for (const r of pages)
     await PageDoc.updateOne(
       { projectId: project._id, url: r.url },
@@ -52,7 +60,7 @@ export async function syncSearchData(ctx: Ctx) {
   try {
     log("Đọc GA4 (Trang và màn hình, lượng truy cập tự nhiên)…");
     const g = await readGa4Pages(log, months, 300);
-    const docs: any[] = await PageDoc.find({ projectId: project._id }).select("url").lean();
+    const docs: any[] = (await PageDoc.find({ projectId: project._id }).select("url").lean()).filter((d: any) => inCategory(d.url, category));
     const matched = matchGa4(docs.map((d) => d.url), g.rows);
     for (const [url, m] of matched)
       await PageDoc.updateOne({ projectId: project._id, url }, { $set: { ga4: { ...m, organic: g.organicApplied, at: now } } });

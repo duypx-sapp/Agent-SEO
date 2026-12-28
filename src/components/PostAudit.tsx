@@ -2,6 +2,10 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { PLACEHOLDER_RE } from "@/lib/postAudit";
+import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Textarea } from "@/components/ui/textarea";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 
 const post = (body: unknown) => fetch("/api/post-audit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
 
@@ -20,9 +24,9 @@ export function CandidateTable({ rows }: { rows: CandidateRow[] }) {
   return (
     <div>
       <div className="mb-2 flex flex-wrap items-center gap-2">
-        <button
+        <Button
+          size="sm"
           disabled={!sel.size}
-          className="rounded bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white disabled:cursor-not-allowed disabled:opacity-50"
           onClick={async () => {
             const res = await post({ action: "analyze", urls: [...sel] });
             const j = await res.json().catch(() => ({}));
@@ -31,31 +35,35 @@ export function CandidateTable({ rows }: { rows: CandidateRow[] }) {
           }}
         >
           Phân tích chi tiết {sel.size ? `${sel.size} URL đã chọn` : "(chọn URL bên dưới)"}
-        </button>
-        <button className="text-xs text-slate-500 underline" onClick={() => setSel(new Set(rows.filter((x) => !busy(x)).map((x) => x.url)))}>chọn tất cả</button>
-        {msg && <span className="text-xs text-slate-600">{msg}</span>}
+        </Button>
+        <Button size="sm" variant="ghost" className="text-muted-foreground" onClick={() => setSel(new Set(rows.filter((x) => !busy(x)).map((x) => x.url)))}>chọn tất cả</Button>
+        {msg && <span className="text-xs text-muted-foreground">{msg}</span>}
       </div>
-      <table className="w-full text-left text-sm">
-        <thead className="border-b text-xs uppercase text-slate-500"><tr><th className="p-2" /><th>URL</th><th>Từ khoá chính</th><th>Vị trí</th><th>Hiển thị</th><th>CTR</th><th>Cảnh báo</th><th>Trạng thái</th></tr></thead>
-        <tbody>
-          {rows.map((x) => (
-            <tr key={x.url} className="border-b align-top">
-              <td className="p-2"><input type="checkbox" disabled={busy(x)} checked={sel.has(x.url)} onChange={() => toggle(x.url)} aria-label={`Chọn ${x.url}`} /></td>
-              <td className="max-w-64 break-all py-2">{x.url}</td>
-              <td>{x.q}</td>
-              <td>{x.position.toFixed(1)}</td>
-              <td>{x.impressions}</td>
-              <td>{(x.ctr * 100).toFixed(1)}%</td>
-              <td className="text-xs">
-                {x.conflicts > 0 && <div className="text-red-600">Cannibalization ({x.conflicts})</div>}
-                {x.lowCtr && <div className="text-amber-700">CTR thấp (kỳ vọng ~{(x.expectedCtr * 100).toFixed(1)}%)</div>}
-              </td>
-              <td className="text-xs">{x.state === "running" ? "đang phân tích…" : x.state === "queued" ? "chờ Agent" : x.state === "done" ? "đã có kế hoạch" : "—"}</td>
-            </tr>
-          ))}
-          {!rows.length && <tr><td colSpan={8} className="p-4 text-center text-slate-400">Chưa có URL nào ở vị trí 4–15 với hiển thị đủ cao. Hãy nhập dữ liệu GSC.</td></tr>}
-        </tbody>
-      </table>
+      <div className="rounded-md border">
+        <Table>
+          <TableHeader>
+            <TableRow className="hover:bg-transparent"><TableHead className="w-8" /><TableHead>URL</TableHead><TableHead>Từ khoá chính</TableHead><TableHead>Vị trí</TableHead><TableHead>Hiển thị</TableHead><TableHead>CTR</TableHead><TableHead>Cảnh báo</TableHead><TableHead>Trạng thái</TableHead></TableRow>
+          </TableHeader>
+          <TableBody>
+            {rows.map((x) => (
+              <TableRow key={x.url}>
+                <TableCell><Checkbox disabled={busy(x)} checked={sel.has(x.url)} onCheckedChange={() => toggle(x.url)} aria-label={`Chọn ${x.url}`} /></TableCell>
+                <TableCell className="max-w-64 break-all">{x.url}</TableCell>
+                <TableCell>{x.q}</TableCell>
+                <TableCell>{x.position.toFixed(1)}</TableCell>
+                <TableCell>{x.impressions}</TableCell>
+                <TableCell>{(x.ctr * 100).toFixed(1)}%</TableCell>
+                <TableCell className="text-xs">
+                  {x.conflicts > 0 && <div className="text-destructive">Cannibalization ({x.conflicts})</div>}
+                  {x.lowCtr && <div className="text-amber-700">CTR thấp (kỳ vọng ~{(x.expectedCtr * 100).toFixed(1)}%)</div>}
+                </TableCell>
+                <TableCell className="text-xs">{x.state === "running" ? "đang phân tích…" : x.state === "queued" ? "chờ Agent" : x.state === "done" ? "đã có kế hoạch" : "—"}</TableCell>
+              </TableRow>
+            ))}
+            {!rows.length && <TableRow><TableCell colSpan={8} className="p-6 text-center text-muted-foreground">Chưa có URL nào ở vị trí 4–15 với hiển thị đủ cao. Hãy nhập dữ liệu GSC.</TableCell></TableRow>}
+          </TableBody>
+        </Table>
+      </div>
     </div>
   );
 }
@@ -67,21 +75,23 @@ export function AdditionEditor({ id, index, afterHeading, heading, html, editabl
   const [msg, setMsg] = useState("");
   const left = (val.match(PLACEHOLDER_RE) ?? []).length;
   return (
-    <div className="rounded border bg-slate-50 p-2 text-sm">
+    <div className="rounded-md border bg-muted/40 p-2 text-sm">
       <div className="text-xs text-slate-600">Chèn sau phần của heading “<b>{afterHeading}</b>” → mục mới: <b>{heading || "(không tên)"}</b></div>
-      <textarea
+      <Textarea
         value={val}
         onChange={(e) => setVal(e.target.value)}
         readOnly={!editable}
         rows={Math.min(18, Math.max(6, val.split("\n").length + 1))}
-        className="mt-1 w-full rounded border bg-white p-2 font-mono text-xs"
+        className="mt-1 bg-card font-mono text-xs"
         aria-label={`Nội dung HTML cho ${heading || afterHeading}`}
       />
       <div className="mt-1 flex flex-wrap items-center gap-2 text-xs">
         {left > 0 ? <span className="font-medium text-red-600">Còn {left} chỗ [CHÈN DỮ LIỆU THỰC TẾ] — phải điền hoặc xoá trước khi duyệt</span> : <span className="text-green-700">Không còn chỗ trống cần điền</span>}
         {editable && val !== html && (
-          <button
-            className="rounded bg-slate-700 px-2 py-0.5 text-white"
+          <Button
+            size="sm"
+            variant="secondary"
+            className="h-6 px-2 text-xs"
             onClick={async () => {
               const res = await post({ action: "save_addition", id, index, html: val });
               const j = await res.json().catch(() => ({}));
@@ -89,7 +99,7 @@ export function AdditionEditor({ id, index, afterHeading, heading, html, editabl
             }}
           >
             Lưu chỉnh sửa
-          </button>
+          </Button>
         )}
         {msg && <span className="text-slate-600">{msg}</span>}
       </div>

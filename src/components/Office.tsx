@@ -402,12 +402,12 @@ export function Office() {
         {data?.demo && <span className="rounded bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">DỮ LIỆU DEMO</span>}
         <div className="flex gap-2 text-xs" aria-live="polite">
           {(Object.keys(STATUS) as Status[]).map((k) => (
-            <span key={k} className="flex items-center gap-1 rounded bg-white px-2 py-0.5 shadow-sm">
+            <span key={k} className="flex items-center gap-1 rounded bg-card px-2 py-0.5 shadow-sm">
               <span className="inline-block h-2 w-2 rounded-full" style={{ background: STATUS[k].color }} />{STATUS[k].label}: <b>{counts[k] || 0}</b>
             </span>
           ))}
         </div>
-        <label className="ml-auto flex items-center gap-1 text-xs text-slate-600">
+        <label className="ml-auto flex items-center gap-1 text-xs text-muted-foreground">
           <input type="checkbox" checked={demo} onChange={(e) => { setDemo(e.target.checked); setData(null); }} /> Xem thử với dữ liệu demo
         </label>
       </div>
@@ -488,35 +488,35 @@ export function Office() {
         </div>
 
         <aside className="space-y-3" aria-live="polite">
-          <div className="rounded-xl border bg-white p-3 text-sm shadow-sm">
-            {!sel && <p className="text-slate-500">Bấm vào một nhân viên để xem họ đang làm gì, hàng đợi và nhật ký gần đây. Bấm vào “Bạn” để xem các việc cần bạn xử lý.</p>}
+          <div className="rounded-xl border bg-card p-3 text-sm shadow-sm">
+            {!sel && <p className="text-muted-foreground">Bấm vào một nhân viên để xem họ đang làm gì, hàng đợi và nhật ký gần đây. Bấm vào “Bạn” để xem các việc cần bạn xử lý.</p>}
 
             {selAgent && selMeta && (
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <span className="inline-block h-7 w-7 rounded-full" style={{ background: selMeta.shirt }} />
-                  <div><b>{selMeta.name}</b> <span className="text-slate-500">· {AGENT_LABEL[selMeta.key]}</span></div>
+                  <div><b>{selMeta.name}</b> <span className="text-muted-foreground">· {AGENT_LABEL[selMeta.key]}</span></div>
                   <span className="ml-auto rounded px-2 py-0.5 text-xs font-medium" style={{ background: STATUS[selAgent.status].bubble, color: "#1e293b" }}>{STATUS[selAgent.status].label}</span>
                 </div>
-                <p className="text-xs text-slate-600">{AGENT_DESC[selMeta.key]}</p>
+                <p className="text-xs text-muted-foreground">{AGENT_DESC[selMeta.key]}</p>
                 <p><b>Đang:</b> {selAgent.doing}</p>
                 {selAgent.topic && (
-                  <p><b>Chủ đề:</b> {selAgent.topic.id.startsWith("d") ? selAgent.topic.keyword : <Link className="text-indigo-700 underline" href={`/topics/${selAgent.topic.id}`}>{selAgent.topic.keyword}</Link>}</p>
+                  <p><b>Chủ đề:</b> {selAgent.topic.id.startsWith("d") ? selAgent.topic.keyword : <Link className="text-primary underline" href={`/topics/${selAgent.topic.id}`}>{selAgent.topic.keyword}</Link>}</p>
                 )}
                 {selAgent.queued > 0 && <p><b>Xếp hàng:</b> {selAgent.queued} việc</p>}
                 {!!selAgent.pile.length && (
                   <div><b>Chờ trên bàn ({selAgent.pile.length}):</b>
-                    <ul className="list-disc pl-5 text-xs">{selAgent.pile.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-indigo-700 underline" href={`/topics/${p.id}`}>{p.keyword}</Link>}</li>)}</ul>
+                    <ul className="list-disc pl-5 text-xs">{selAgent.pile.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-primary underline" href={`/topics/${p.id}`}>{p.keyword}</Link>}</li>)}</ul>
                   </div>
                 )}
-                {selMeta.link !== "/" && <Link className="inline-block rounded bg-indigo-600 px-3 py-1 text-xs font-medium text-white" href={selMeta.link}>Mở trang {selMeta.role}</Link>}
+                {selMeta.link !== "/" && <Link className="inline-block rounded bg-primary px-3 py-1 text-xs font-medium text-primary-foreground" href={selMeta.link}>Mở trang {selMeta.role}</Link>}
                 <div>
                   <b>Công việc gần đây</b>
-                  {!selAgent.recent.length && <p className="text-xs text-slate-400">Chưa có.</p>}
+                  {!selAgent.recent.length && <p className="text-xs text-muted-foreground">Chưa có.</p>}
                   {selAgent.recent.map((j, i) => (
                     <details key={i} className="mt-1 rounded border p-1.5 text-xs">
-                      <summary className="cursor-pointer"><b>{j.agent}</b> · {j.status}{j.error && <span className="text-red-600"> — {j.error.slice(0, 60)}</span>}</summary>
-                      <pre className="mt-1 max-h-32 overflow-auto whitespace-pre-wrap text-[11px] text-slate-600">{j.lines.join("\n") || "(chưa có log)"}</pre>
+                      <summary className="cursor-pointer"><b>{j.agent}</b> · {j.status}{j.error && <span className="text-destructive"> — {j.error.slice(0, 60)}</span>}</summary>
+                      <pre className="mt-1 max-h-32 overflow-auto whitespace-pre-wrap text-[11px] text-muted-foreground">{j.lines.join("\n") || "(chưa có log)"}</pre>
                     </details>
                   ))}
                 </div>
@@ -527,16 +527,16 @@ export function Office() {
               <div className="space-y-2">
                 <b>Bạn · Giám đốc</b>
                 <div><b className="text-green-700">Chờ bạn đăng ({data.boss.publish.length})</b>
-                  <ul className="list-disc pl-5 text-xs">{data.boss.publish.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-indigo-700 underline" href={`/topics/${p.id}`}>{p.keyword}</Link>}</li>)}{!data.boss.publish.length && <li className="list-none text-slate-400">Không có</li>}</ul>
+                  <ul className="list-disc pl-5 text-xs">{data.boss.publish.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-primary underline" href={`/topics/${p.id}`}>{p.keyword}</Link>}</li>)}{!data.boss.publish.length && <li className="list-none text-muted-foreground">Không có</li>}</ul>
                 </div>
                 <div><b className="text-orange-700">Cần bạn xem ({data.boss.attention.length})</b>
-                  <ul className="list-disc pl-5 text-xs">{data.boss.attention.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-indigo-700 underline" href={`/topics/${p.id}`}>{p.keyword}</Link>} — {p.why}</li>)}{!data.boss.attention.length && <li className="list-none text-slate-400">Không có</li>}</ul>
+                  <ul className="list-disc pl-5 text-xs">{data.boss.attention.map((p) => <li key={p.id}>{p.id.startsWith("d") ? p.keyword : <Link className="text-primary underline" href={`/topics/${p.id}`}>{p.keyword}</Link>} — {p.why}</li>)}{!data.boss.attention.length && <li className="list-none text-muted-foreground">Không có</li>}</ul>
                 </div>
               </div>
             )}
           </div>
 
-          <div className="rounded-xl border bg-white p-3 text-sm shadow-sm">
+          <div className="rounded-xl border bg-card p-3 text-sm shadow-sm">
             <b>Nhật ký văn phòng</b>
             <ul className="mt-1 space-y-1 text-xs">
               {(data?.feed ?? []).map((f, i) => {
@@ -548,7 +548,7 @@ export function Office() {
                   </li>
                 );
               })}
-              {!data?.feed.length && <li className="text-slate-400">Văn phòng đang yên ắng. Thử nhập một từ khoá ở Dashboard.</li>}
+              {!data?.feed.length && <li className="text-muted-foreground">Văn phòng đang yên ắng. Thử nhập một từ khoá ở Pipeline.</li>}
             </ul>
           </div>
         </aside>

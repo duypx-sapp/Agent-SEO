@@ -31,9 +31,9 @@ export async function readGscQueries(pageUrl: string, log: (m: string) => void, 
 }
 
 /** Danh sách trang (clicks, hiển thị, CTR, vị trí trung bình) của property, đọc qua Chrome. Chỉ chạy ở chế độ Chrome. */
-export async function readGscPages(log: (m: string) => void, months = 3, limit = 500): Promise<GscPageRow[]> {
+export async function readGscPages(log: (m: string) => void, months = 3, limit = 500, pathPrefix = ""): Promise<GscPageRow[]> {
   const prop = normalizeGscProperty(process.env.GSC_PROPERTY);
   if (!prop || /example\.com/.test(prop)) throw new Error("GSC_PROPERTY chưa đặt đúng (ví dụ sc-domain:sapp.edu.vn)");
   if (!isBridge()) throw new Error("Đồng bộ GSC qua Chrome cần chế độ Chrome (npm run worker:chrome + /seo-worker)");
-  return (await bridgeCall("gsc_pages", { property: prop, months, limit, url: gscUrl(prop, months, { breakdown: "page" }) }, GscPagesSchema, log, 15 * 60_000)).rows;
+  return (await bridgeCall("gsc_pages", { property: prop, months, limit, url: gscUrl(prop, months, { breakdown: "page", ...(pathPrefix ? { page: pathPrefix } : {}) }) }, GscPagesSchema, log, 15 * 60_000)).rows;
 }

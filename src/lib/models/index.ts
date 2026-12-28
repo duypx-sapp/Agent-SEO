@@ -1,10 +1,13 @@
 import { Schema, models, model, deleteModel } from "mongoose";
+import { tursoEnabled, tursoModel } from "./../turso";
 
 const opts = { timestamps: true } as const;
 const Mixed = Schema.Types.Mixed;
 
 // Trả về any có chủ đích: tránh type-instantiation quá sâu của mongoose làm tsc hết bộ nhớ.
 function def<_T = any>(name: string, schema: Schema): any {
+  // TURSO_DATABASE_URL có giá trị → lưu ở Turso (lớp tương thích Mongoose, src/lib/turso.ts); không thì dùng MongoDB như cũ.
+  if (tursoEnabled()) return tursoModel(name, schema);
   // Dev (hot reload): model đã đăng ký từ lần nạp trước giữ schema CŨ và âm thầm bỏ trường mới khi lưu → đăng ký lại.
   if (models[name] && process.env.NODE_ENV !== "production") deleteModel(name);
   return models[name] || model(name, schema);
@@ -114,6 +117,7 @@ export const LinkProposal = def<any>(
       position: Number,
       context: String, // câu chứa anchor, dùng để chèn đúng chỗ
       status: { type: String, default: "proposed" }, // proposed|approved|rejected|applied|rolled_back|failed
+      error: String, // lý do thất bại / chờ thử lại
       batch: String,
     },
     opts
@@ -264,6 +268,36 @@ export const PostAudit = def<any>(
       linkBatch: String, // LinkProposal.batch của kế hoạch internal link kèm theo
       changeLogId: Schema.Types.ObjectId,
       error: String,
+    },
+    opts
+  )
+);
+
+// Agent Điều phối: một lượt chat = một ChatRun (kế hoạch + tiến độ từng bước); ChatMessage là lịch sử hiển thị.
+export const ChatRun = def<any>(
+  "ChatRun",
+  new Schema(
+    {
+      projectId: { type: Schema.Types.ObjectId, index: true },
+      text: String,
+      status: { type: String, default: "planning" }, // planning|running|synthesizing|done|failed|cancelled
+      reply: String, // trả lời trực tiếp của bước lập kế hoạch (khi không cần chạy Agent)
+      steps: [Mixed], // {id, agent, params, reason, status, jobId?, topicId?, note?}
+      answer: String,
+      error: String,
+    },
+    opts
+  )
+);
+
+export const ChatMessage = def<any>(
+  "ChatMessage",
+  new Schema(
+    {
+      projectId: { type: Schema.Types.ObjectId, index: true },
+      role: String, // user | assistant
+      text: String,
+      runId: Schema.Types.ObjectId,
     },
     opts
   )

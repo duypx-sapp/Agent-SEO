@@ -7,6 +7,14 @@ import { setContent } from "../drivers/wordpress";
 import { isBridge, bridgeCall, WpEditSchema, WpRollbackSchema } from "@/lib/bridge";
 import { findTargets } from "@/lib/auditTargets";
 import { J, str, type Ctx } from "./common";
+import { NeedsHuman } from "@/lib/errors";
+
+/** Lỗi tạm thời (chưa có phiên Chrome nhận việc, hết hạn chờ, cần người xử lý): đề xuất giữ nguyên "approved" để thử lại, không đánh failed. */
+const isTransient = (e: any) => e instanceof NeedsHuman || /quá thời gian chờ|chưa có phiên|timeout/i.test(String(e?.message ?? e));
+
+/** Cùng website với WP_URL thì mới sửa được qua WordPress (bỏ knowledge.*, lms-pro.*…). */
+const wpHost = () => { try { return new URL(process.env.WP_URL || "").hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; } };
+const onWp = (url: string) => { const h = wpHost(); if (!h) return true; try { return new URL(url).hostname.replace(/^www\./, "").toLowerCase() === h; } catch { return false; } };
 
 const MAX_SOURCES_PER_RUN = 12;
 
@@ -25,7 +33,7 @@ export async function auditPropose(ctx: Ctx) {
 
   const pages = (await PageDoc.find({ projectId: project._id }).lean()) as any[];
   // ưu tiên đọc các bài chưa link tới nhiều đích
-  const sources = pages.slice(0, MAX_SOURCES_PER_RUN);
+  const sources = pages.filter((p) => onWp(p.url)).slice(0, MAX_SOURCES_PER_RUN);
   const loaded = new Map<string, SourcePage>();
   const batch = new Date().toISOString();
   const all: any[] = [];
@@ -76,12 +84,13 @@ export async function auditApply(ctx: Ctx) {
         const ok = new Set(r.applied);
         const done = props.filter((p) => ok.has(p.anchor));
         const bad = props.filter((p) => !ok.has(p.anchor));
+        const why = new Map(r.failed.map((f) => [f.anchor, f.reason]));
         r.failed.forEach((f) => log(`✗ không chèn được "${f.anchor}": ${f.reason}`));
         if (done.length) {
           await ChangeLog.create({ pageUrl: url, proposalId: done[0]._id, before: r.beforeHtml ?? "", after: "", viaRevision: !r.beforeHtml });
           await LinkProposal.updateMany({ _id: { $in: done.map((d) => d._id) } }, { status: "applied" });
         }
-        if (bad.length) await LinkProposal.updateMany({ _id: { $in: bad.map((d) => d._id) } }, { status: "failed" });
+        for (const d of bad) await LinkProposal.updateOne({ _id: d._id }, { status: "failed", error: why.get(d.anchor) || "Không chèn được (không thấy anchor trong bài hoặc đã nằm trong link)" });
         continue;
       }
       const r = await setContent(
@@ -101,10 +110,15 @@ export async function auditApply(ctx: Ctx) {
         await LinkProposal.updateMany({ _id: { $in: applied.map((a) => a._id) } }, { status: "applied" });
       }
       const skipped = props.filter((p) => !applied.includes(p));
-      if (skipped.length) await LinkProposal.updateMany({ _id: { $in: skipped.map((a) => a._id) } }, { status: "failed" });
+      if (skipped.length) await LinkProposal.updateMany({ _id: { $in: skipped.map((a) => a._id) } }, { status: "failed", error: "Không thấy anchor trong nội dung bài hoặc đã nằm trong link" });
     } catch (e: any) {
       log(`✗ lỗi khi sửa ${url}: ${e.message}`);
-      await LinkProposal.updateMany({ _id: { $in: props.map((a) => a._id) } }, { status: "failed" });
+      if (isTransient(e)) {
+        // chưa có phiên /seo-worker: giữ approved, ghi chú để bấm "Thực hiện" lại sau khi mở phiên
+        await LinkProposal.updateMany({ _id: { $in: props.map((a) => a._id) } }, { error: "Chưa áp dụng được: chưa có phiên Chrome (/seo-worker). Mở phiên rồi bấm Thực hiện lại." });
+      } else {
+        await LinkProposal.updateMany({ _id: { $in: props.map((a) => a._id) } }, { status: "failed", error: String(e.message).slice(0, 200) });
+      }
     }
   }
 }

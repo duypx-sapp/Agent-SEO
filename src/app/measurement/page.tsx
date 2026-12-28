@@ -16,9 +16,9 @@ export default async function MeasurementPage() {
     <div className="space-y-4">
       <AutoRefresh ms={8000} />
       <h1 className="text-xl font-bold">Measurement Agent</h1>
-      <p className="text-sm text-slate-600">Sau khi đăng, hệ thống tự lên lịch thu số liệu sau 7 / 30 / 90 ngày (worker quét mỗi 10 phút). Có thể bấm “Thu ngay”.</p>
-      <table className="w-full rounded border bg-white text-left text-sm">
-        <thead className="border-b text-xs uppercase text-slate-500">
+      <p className="text-sm text-muted-foreground">Sau khi đăng, hệ thống tự lên lịch thu số liệu sau 7 / 30 / 90 ngày (worker quét mỗi 10 phút). Có thể bấm “Thu ngay”.</p>
+      <table className="w-full rounded-lg border bg-card text-left text-sm">
+        <thead className="border-b text-xs font-medium text-muted-foreground">
           <tr><th className="p-2">Từ khoá</th><th>Mốc</th><th>Đến hạn</th><th>Trạng thái</th><th>Impression</th><th>Vị trí</th><th>CTR</th><th>Traffic</th><th>Index</th><th>Decay</th><th>AI</th><th /></tr>
         </thead>
         <tbody>
@@ -30,7 +30,7 @@ export default async function MeasurementPage() {
               <td><ActionButton className="!text-xs" url="/api/misc" body={{ action: "measure", id: m._id }}>Thu ngay</ActionButton></td>
             </tr>
           ))}
-          {!ms.length && <tr><td colSpan={12} className="p-4 text-center text-slate-400">Chưa có bài nào được đăng</td></tr>}
+          {!ms.length && <tr><td colSpan={12} className="p-4 text-center text-muted-foreground">Chưa có bài nào được đăng</td></tr>}
         </tbody>
       </table>
     </div>

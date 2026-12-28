@@ -159,7 +159,7 @@ export function describeRequest(kind: Kind, p: any): { instruction: string; resu
     case "gsc_pages":
       return {
         instruction:
-          `ĐỌC DANH SÁCH TRANG TỪ SEARCH CONSOLE (chỉ đọc). Mở link: ${p.url}. Link đã ở tab TRANG (breakdown=page) của báo cáo Hiệu suất ${p.months} tháng. ` +
+          `ĐỌC DANH SÁCH TRANG TỪ SEARCH CONSOLE (chỉ đọc). Mở link: ${p.url}. Link đã ở tab TRANG (breakdown=page) của báo cáo Hiệu suất ${p.months} tháng; link có thể đã lọc theo đường dẫn của một chuyên mục (tham số page): GIỮ NGUYÊN bộ lọc, chỉ đọc đúng những dòng bảng hiển thị. ` +
           `Đặt 'Số hàng mỗi trang' = 500 (hoặc lật trang) và đọc tối đa ${p.limit || 500} trang, theo thứ tự bảng. Mỗi dòng: url đầy đủ, clicks, impressions, ctr, position. ` +
           "Số kiểu Việt Nam: dấu . là phân cách nghìn, dấu , là thập phân (\"7,1%\" → ctr 0.071; vị trí \"18,3\" → 18.3). Không bịa dòng; không có dữ liệu thì rows rỗng. Chưa đăng nhập → fail --human.",
         resultShape: '{"rows":[{"url":"https://…","clicks":0,"impressions":0,"ctr":0.0,"position":0.0}]}',
