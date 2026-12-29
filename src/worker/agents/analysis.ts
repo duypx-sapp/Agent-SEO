@@ -5,6 +5,7 @@ import { readSerp } from "../drivers/serp";
 import { readPage } from "../drivers/pageReader";
 import { skillName, SEMANTIC_RESEARCH } from "@/lib/semanticSeo";
 import { categoryOf } from "@/lib/categories";
+import { isStale } from "@/lib/factFlag";
 import { J, brandFor, latestArtifact, lessonsFor, saveArtifact, str, strs, type Ctx } from "./common";
 
 // ───────────────────────── 1. RESEARCH ─────────────────────────
@@ -186,8 +187,8 @@ JSON: {"claims":[{"claim":"","source":"","date":"","evidence":"","confidence":0.
       }
     }
     if (flag === "ok" && (groups.get(c.conflictGroup) || 0) > 1) flag = "conflict";
-    const y = Number((c.date.match(/\d{4}/) || [])[0]);
-    if (flag === "ok" && y && year - y >= 2) flag = "stale";
+    // nguồn gốc của chuẩn mực/văn bản pháp luật mang ngày ban hành cũ thì không phải là lỗi thời (xem src/lib/factFlag.ts)
+    if (flag === "ok" && isStale(c, year)) flag = "stale";
     docs.push({ topicId: topic._id, claim: c.claim, source: c.source, date: c.date, evidence: c.evidence, confidence, flag });
   }
   const saved = await Claim.insertMany(docs);
