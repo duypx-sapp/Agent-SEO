@@ -302,3 +302,19 @@ export const ChatMessage = def<any>(
     opts
   )
 );
+
+/** Tài khoản đăng nhập (Google). role/status do Admin quản lý; xem src/lib/access.ts. */
+export const User = def<any>(
+  "User",
+  new Schema(
+    {
+      email: { type: String, unique: true, index: true }, // luôn chữ thường
+      name: String,
+      image: String,
+      role: { type: String, enum: ["admin", "editor", "viewer"], default: "viewer" },
+      status: { type: String, enum: ["pending", "active", "blocked"], default: "pending", index: true },
+      lastLoginAt: Date,
+    },
+    opts
+  )
+);
