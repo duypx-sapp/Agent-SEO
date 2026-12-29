@@ -12,6 +12,7 @@ import { postAudit, postAuditApply } from "./agents/postAudit";
 import { enrichDraft } from "./agents/enrich";
 import { syncSearchData } from "./agents/searchSync";
 import { orchestrateFinal, orchestratePlan, sweepRuns } from "./agents/orchestrator";
+import { pickNext, WRITE_AGENTS, type LaneSel } from "@/lib/lanes";
 
 const handlers: Record<string, (c: Ctx) => Promise<void>> = {
   research, competitor, content_gap: contentGap, fact_check: factCheck, writer, seo_qa: seoQa,
@@ -54,11 +55,13 @@ async function runJob(job: any) {
   }
 }
 
-async function claim() {
-  // việc "áp dụng" đã được người duyệt (ngắn, ghi vào WordPress) đi trước các việc phân tích dài đang xếp hàng
-  const take = (f: any) => Job.findOneAndUpdate({ status: "queued", ...f }, { status: "running", startedAt: new Date() }, { sort: { createdAt: 1 }, new: true });
-  // việc điều phối (lập kế hoạch/tổng hợp) rất ngắn: đi trước để chat phản hồi nhanh
-  return (await take({ agent: { $in: ["orchestrate_plan", "orchestrate_final"] } })) ?? (await take({ agent: { $in: ["audit_apply", "post_audit_apply", "audit_rollback", "wp_rollback"] } })) ?? (await take({}));
+/** Nhận việc kế tiếp cho một làn. Việc được chọn từ hàng đợi theo thứ tự ưu tiên của lanes.ts; nhận bằng cập nhật nguyên tử nên hai làn không bao giờ giữ cùng một việc. */
+async function claim(lane: LaneSel) {
+  const queued: any[] = await Job.find({ status: "queued" }).sort({ createdAt: 1 }).limit(500).lean();
+  const pick = pickNext(queued, lane);
+  if (!pick) return null;
+  // null nếu làn kia vừa nhận mất: vòng lặp sẽ thử lại ngay
+  return Job.findOneAndUpdate({ _id: pick._id, status: "queued" }, { status: "running", startedAt: new Date() }, { new: true });
 }
 
 async function sweepMeasurements() {
@@ -70,30 +73,60 @@ async function sweepMeasurements() {
   }
 }
 
+// Việc ghi vào WordPress (áp dụng, rollback, xuất bản) chạy lần lượt, kể cả khi thuộc hai làn khác nhau
+let writeChain: Promise<unknown> = Promise.resolve();
+function withWriteLock<T>(fn: () => Promise<T>): Promise<T> {
+  const run = writeChain.then(fn, fn);
+  writeChain = run.catch(() => {});
+  return run;
+}
+
+async function execute(job: any) {
+  try {
+    await (WRITE_AGENTS.has(job.agent) ? withWriteLock(() => runJob(job)) : runJob(job));
+    await Job.updateOne({ _id: job._id }, { status: "done", finishedAt: new Date() });
+  } catch (e: any) {
+    const human = e instanceof NeedsHuman;
+    console.error(`[${job.agent}] LỖI:`, e.message);
+    await Job.updateOne({ _id: job._id }, { status: human ? "needs_human" : "failed", error: e.message, finishedAt: new Date() });
+    if (job.topicId) await Topic.updateOne({ _id: job.topicId }, { status: human ? "needs_human" : "failed" });
+  }
+}
+
+async function laneLoop(lane: LaneSel) {
+  for (;;) {
+    let job: any = null;
+    try { job = await claim(lane); } catch (e) { console.error(`[làn ${lane}] lỗi nhận việc:`, e); }
+    if (!job) { await sleep(2000); continue; }
+    await execute(job);
+  }
+}
+
+/** Quét định kỳ chạy tách khỏi các làn: việc dài không còn chặn điều phối chat và lịch đo lường. */
+async function sweeper() {
+  let lastMeasure = 0;
+  for (;;) {
+    await sweepRuns().catch(console.error);
+    if (Date.now() - lastMeasure > 10 * 60_000) { lastMeasure = Date.now(); await sweepMeasurements().catch(console.error); }
+    await sleep(3000);
+  }
+}
+
+/** Số việc chạy cùng lúc: chế độ Chrome mặc định 2 làn (audit / viết bài); Playwright trực tiếp dùng chung một trình duyệt nên chỉ 1. WORKER_LANES=1 để quay về tuần tự. */
+function laneList(): LaneSel[] {
+  const want = Number(process.env.WORKER_LANES || (isBridge() ? 2 : 1));
+  return want >= 2 ? ["audit", "content"] : ["any"];
+}
+
 async function main() {
   if (process.argv.includes("--chrome")) process.env.AGENT_MODE = "chrome";
   await connectDB();
   if (isBridge()) { await cancelStaleRequests(); console.log("Chế độ CHROME: việc trình duyệt/AI giao cho phiên Claude Code (/seo-worker)."); }
   // job treo từ lần chạy trước → đưa về hàng đợi
   await Job.updateMany({ status: "running" }, { status: "queued" });
-  console.log("Worker sẵn sàng. Đang chờ job…");
-  let lastSweep = 0;
-  let lastRuns = 0;
-  for (;;) {
-    if (Date.now() - lastRuns > 3000) { lastRuns = Date.now(); await sweepRuns().catch(console.error); }
-    if (Date.now() - lastSweep > 10 * 60_000) { lastSweep = Date.now(); await sweepMeasurements().catch(console.error); }
-    const job = await claim();
-    if (!job) { await sleep(2000); continue; }
-    try {
-      await runJob(job);
-      await Job.updateOne({ _id: job._id }, { status: "done", finishedAt: new Date() });
-    } catch (e: any) {
-      const human = e instanceof NeedsHuman;
-      console.error(`[${job.agent}] LỖI:`, e.message);
-      await Job.updateOne({ _id: job._id }, { status: human ? "needs_human" : "failed", error: e.message, finishedAt: new Date() });
-      if (job.topicId) await Topic.updateOne({ _id: job.topicId }, { status: human ? "needs_human" : "failed" });
-    }
-  }
+  const lanes = laneList();
+  console.log(`Worker sẵn sàng (${lanes.length} làn: ${lanes.join(", ")}). Đang chờ job…`);
+  await Promise.all([sweeper(), ...lanes.map((l) => laneLoop(l))]);
 }
 
 process.on("SIGINT", async () => { await closeContext(); process.exit(0); });
