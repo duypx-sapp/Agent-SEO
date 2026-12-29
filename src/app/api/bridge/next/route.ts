@@ -17,8 +17,8 @@ export async function GET(req: Request) {
     const doc: any = await BridgeRequest.findOneAndUpdate(
       { status: "pending" },
       { status: "claimed", claimedAt: new Date() },
-      { sort: { createdAt: 1 }, new: true }
-    ).lean();
+      { sort: { createdAt: 1 }, new: true, lean: true }
+    );
     if (doc) {
       const d = describeRequest(doc.kind as Kind, doc.payload || {});
       return NextResponse.json({

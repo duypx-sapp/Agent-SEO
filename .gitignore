@@ -8,3 +8,4 @@ node_modules
 .bridge
 *.log
 .e2e*
+.env*.local
