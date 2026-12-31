@@ -1,6 +1,7 @@
 ---
 description: "Cài SEO Operating System lên iPhone và Android làm app điều khiển (PWA); PC luôn bật chạy worker"
 type: story
+spec: kb/specs/2026-12-31-cai-dat-pwa.md
 ---
 
 # Cài đặt trên điện thoại để điều khiển đội Agent
